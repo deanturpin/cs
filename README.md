@@ -7,8 +7,17 @@
 - Commit to run the pipe
 - Check Pages to see your generated web page
 -->
-
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
+
+## Complexity
+You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+
+{Markdown table of common complexities}
+
+### Let's compare two fundamental data structures
+{Compare the complexity of linked lists and arrays}
+
+---
 
 ## The C++ Standard Library containers
 {Why use the C++ Standard Library containers?}
@@ -25,16 +34,6 @@ Qt is a common library used in many industries.
 Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and their use can easily creep into nearby code.
 
 {Enumerate the Qt containers}
-
----
-
-## Complexity
-You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
-
-{Markdown table of common complexities}
-
-### Let's compare two fundamental data structures
-{Compare the complexity of linked lists and arrays}
 
 ---
 
@@ -72,10 +71,10 @@ But how is it implemented in C++?
 ---
 
 ## Networking
-### Please Do Not Take Salami Pizza Away
+### "Please Do Not Take Salami Pizza Away"
 See [OSI on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 
-{Markdown table of the OSI layers}
+{Markdown table of the 7 OSI layers}
 
 ### Three way handshake
 SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
