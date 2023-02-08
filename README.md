@@ -13,7 +13,7 @@
 ## The C++ Standard Library containers
 {Why use the C++ Standard Library containers?}
 
-{Enumarate the C++ Standard Library containers}
+{Enumerate the C++ Standard Library containers}
 
 ## Qt
 Qt is a common library used in many industries.
@@ -24,19 +24,21 @@ Qt is a common library used in many industries.
 ### Qt containers
 Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and their use can easily creep into nearby code.
 
-{Enumarate the Qt containers}
+{Enumerate the Qt containers}
+
+---
+
+## Complexity
+You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+
+{Markdown table of common complexities}
 
 ---
 
 ## Data structures
 It's essential to know the common data structures and their properties.
 
-{Enumarate the fundamental computer science data structures}
-
-## Complexity
-You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
-
-{Markdown table of common complexities}
+{Enumerate the fundamental computer science data structures}
 
 ### Let's compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
