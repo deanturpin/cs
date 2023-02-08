@@ -71,5 +71,8 @@ But how is it implemented?
 ---
 
 ## Networking
+> The Open Systems Interconnection model (OSI model) is a conceptual model that 'provides a common basis for the coordination of [ISO] standards development for the purpose of systems interconnection'.
+See [OS on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
+
 {Markdown table of the OSI layers}
 
