@@ -28,7 +28,7 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 Qt is a common library used in many industries.
 {What is the latest Qt version?}
 
-{Why use Qt containers?}
+{What are the benefits of using Qt containers?}
 
 ### Qt containers
 Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and their use can easily creep into nearby code.
@@ -60,7 +60,7 @@ Here's a Python implementation just for fun.
 
 But how is it implemented in C++?
 
-### std::sort is introsort
+### std::sort uses Introsort
 {Describe Introsort}
 
 - [Selection and insertion sort are actually the same thing](https://www.youtube.com/watch?v=pcJHkWwjNl4)
@@ -109,6 +109,9 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really into i
 {Describe object-oriented programming}
 
 ## Design patterns
+{Describe the objective of design patterns
+
+### Common patterns
 {Enumerate the common design patterns}
 
 ## Template metaprogramming
