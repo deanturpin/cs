@@ -11,9 +11,9 @@
 # Computer Science Fundamentals (C++)
 
 ## The C++ Standard Library containers
-{Why use Standard Library containers?}
+{Why use the C++ Standard Library containers?}
 
-{Enumerate the C++ Standard Library containers}
+{Enumarate the C++ Standard Library containers}
 
 ## Qt
 Qt is a common library used in many industries.
@@ -30,6 +30,7 @@ Qt offers similar but not drop-in replacements for the Standard Library.
 Qt also redefines a lot of the core types.
 
 {Enumerate the common Qt types}
+
 ---
 
 ## Data structures
