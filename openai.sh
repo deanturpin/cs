@@ -1,0 +1,30 @@
+# Parse each line of the markdown and fill in the answers with OpenAI
+cat README.md | while read line; do
+        if [[ $line =~ ^\{(.*)\}$ ]]; then
+
+		# Create request
+		prompt=${BASH_REMATCH[1]}
+		request="
+		  \"model\": \"text-davinci-003\",
+		  \"prompt\": \"$prompt\",
+		  \"temperature\": 0.7,
+		  \"max_tokens\": 100,
+		  \"top_p\": 1,
+		  \"frequency_penalty\": 0.0,
+		  \"presence_penalty\": 0.0
+		  "
+		# Issue the request
+		response=$(curl https://api.openai.com/v1/completions \
+		  -H "Content-Type: application/json" \
+		  -H "Authorization: Bearer $OPENAI_API_KEY" \
+		  -d "{$request}")
+
+		# Parse the response
+		[[ $response =~ \"text\":\"(.*)\",\"index\" ]] && echo -e "${BASH_REMATCH[1]}" || echo Computer says no
+
+        else
+		# If it's not a query then just print the line
+		echo $line
+	fi
+done
+
