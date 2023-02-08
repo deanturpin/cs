@@ -10,8 +10,6 @@
 
 # Computer Science Fundamentals (C++)
 
-{List the fundamental concepts in Computer Science}
-
 ## C++
 ### The Standard Library containers
 {List the C++ Standard Library containers}
@@ -54,11 +52,24 @@ It's important to be able to understand and explain the complexity of your code.
 ---
 
 ## Algorithms
+See CppCon 2018: [Jonathan Boccara: 105 STL Algorithms in Less Than an Hour](https://www.youtube.com/watch?v=2olsGf6JIkU).
+
 ### Quicksort
-{Complexity of quicksort}
+{Complexity of Quicksort}
 
 But how is it implemented?
 
 ### C++ std::sort is introsort
-{C++ std::sort is introsort}
+{Describe Introsort}
+
+## Further reading
+- [Selection and insertion sort are actually the same thing](https://www.youtube.com/watch?v=pcJHkWwjNl4)
+- [Analysis of algorithms set 3 asymptotic notations](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/)
+- [The Intuitive Guide to Data Structures And Algorithms](https://www.interviewcake.com/data-structures-and-algorithms-guide)
+- [Stony Brook Algorithm Repository](http://algorist.com/sections/Numerical_Problems.html)
+
+---
+
+## Networking
+{markdown table of the OSI layers}
 
