@@ -39,9 +39,9 @@ It's essential to know the common data structures and their properties.
 {Enumarate the fundamental computer science data structures}
 
 ## Complexity
-It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+You should be comfortable understanding and explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
-{Markdown table of the average case complexities}
+{Markdown table of common complexities}
 
 ### Let's compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
