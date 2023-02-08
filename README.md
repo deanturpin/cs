@@ -27,13 +27,13 @@ Qt is a common library used in many industries.
 #### Qt containers
 Qt offers similar but not drop-in replacements for the Standard Library.
 
-{List the Qt containers}
+{Enumarate the Qt containers}
 
 #### Qt types
 Qt also redefines a lot of the core types.
 
 ```c++
-{List common Qt types}
+{Enumerate the common Qt types}
 ```
 ---
 
@@ -59,6 +59,6 @@ It's important to be able to understand and explain the complexity of your code.
 
 But how is it implemented?
 
-### Quicksort in C++: std::sort
-{Describe the implementation of std::sort}
+### C++ std::sort is introsort
+{C++ std::sort is introsort}
 
