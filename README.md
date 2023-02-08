@@ -8,10 +8,8 @@
 - Check Pages to see your generated web page
 -->
 
-# Computer Science Fundamentals
-Primarily for C++ developers but beneficial for all.
+# Computer Science Fundamentals (C++)
 
-## Concepts
 {List the fundamental concepts in Computer Science}
 
 ## C++
@@ -28,4 +26,9 @@ Qt is a common library used in many industries.
 
 ## Data structures
 {List the computer science data structures}
+
+## Complexity
+It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+
+{Compare the complexity of std::list and std::vector}
 
