@@ -35,6 +35,7 @@ Qt also redefines a lot of the core types.
 ```c++
 {List common Qt types}
 ```
+---
 
 ## Data structures
 {List the fundamental computer science data structures}
@@ -42,9 +43,22 @@ Qt also redefines a lot of the core types.
 ## Complexity
 It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
+{markdown table of big o complexities}
+
 ### Example: compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
 
 ### Container complexities
 {markdown table of the c++ standard library containers and their complexities}
+
+---
+
+## Algorithms
+### Quicksort
+{Complexity of quicksort}
+
+But how is it implemented?
+
+### Quicksort in C++: std::sort
+{Describe the implementation of std::sort}
 
