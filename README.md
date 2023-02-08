@@ -17,6 +17,7 @@
 
 ## Qt
 Qt is a common library used in many industries.
+{What is the latest Qt version?}
 
 {Why use Qt containers?}
 
@@ -32,14 +33,16 @@ Qt also redefines a lot of the core types.
 ---
 
 ## Data structures
+It's essential to know the common data structures and their properties.
+
 {Enumarate the fundamental computer science data structures}
 
 ## Complexity
 It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
-{Markdown table of Big O complexities}
+{Markdown table of the average case complexities}
 
-### Example: compare std::list and std::vector
+### Let's compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
 
 ### Container complexities
@@ -55,7 +58,7 @@ See CppCon 2018: [Jonathan Boccara: 105 STL Algorithms in Less Than an Hour](htt
 
 But how is it implemented?
 
-### C++ std::sort is introsort
+### std::sort is introsort
 {Describe Introsort}
 
 ## Further reading
