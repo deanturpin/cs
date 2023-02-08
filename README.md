@@ -8,7 +8,7 @@
 - Check Pages to see your generated web page
 -->
 
-# Computer Science Fundamentals (C++)
+# Computer Science Essentials for C++ developers (augmented by OpenAI)
 
 ## The C++ Standard Library containers
 {Why use the C++ Standard Library containers?}
@@ -71,14 +71,13 @@ But how is it implemented in C++?
 ---
 
 ## Networking
+### Please Do Not Take Salami Pizza Away
 See [OSI on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 
-### Please Do Not Take Salami Pizza Away
 {Markdown table of the OSI layers}
 
 ### Three way handshake
-SYN stands for "synchronise". See [three-way
-handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
+SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
 
 ```
 => SYN
