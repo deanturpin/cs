@@ -19,7 +19,7 @@
 ### Why use Standard Library containers?
 {Why use Standard Library containers?}
 
-### Qt library
+### Qt
 Qt is a common library used in many industries.
 
 {Why use Qt containers?}
