@@ -24,8 +24,18 @@ Qt is a common library used in many industries.
 
 {Why use Qt containers?}
 
+#### Qt containers
+Qt offers similar but not drop-in replacements for the Standard Library.
+
+{List the Qt containers}
+
+#### Qt types
+Qt also redefines a lot of the core types.
+
+{List common Qt types}
+
 ## Data structures
-{List the computer science data structures}
+{List the fundamental computer science data structures}
 
 ## Complexity
 It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
