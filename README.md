@@ -26,3 +26,6 @@ Qt is a common library used in many industries.
 
 {Why use Qt containers?}
 
+## Data structures
+{List the computer science data structures}
+
