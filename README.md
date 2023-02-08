@@ -32,3 +32,5 @@ It's important to be able to understand and explain the complexity of your code.
 
 {Compare the complexity of std::list and std::vector}
 
+{markdown table of the c++ standard library containers and their complexities}
+
