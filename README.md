@@ -42,7 +42,9 @@ Qt also redefines a lot of the core types.
 ## Complexity
 It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
+### Example: compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
 
+### Container complexities
 {markdown table of the c++ standard library containers and their complexities}
 
