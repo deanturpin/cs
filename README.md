@@ -71,9 +71,33 @@ But how is it implemented in C++?
 ---
 
 ## Networking
-> The Open Systems Interconnection model (OSI model) is a conceptual model that 'provides a common basis for the coordination of [ISO] standards development for the purpose of systems interconnection'.
+See [OSI on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 
-See [OS on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
-
+### Please Do Not Take Salami Pizza Away
 {Markdown table of the OSI layers}
+
+### Three way handshake
+SYN stands for "synchronise". See [three-way
+handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
+
+```
+=> SYN
+<= SYN-ACK
+=> ACK
+=> HTTP (request)
+<= ACK
+<= HTTP (response)
+=> ACK
+=> FIN
+<= FIN-ACK
+=> ACK
+```
+
+### Classless Inter-Domain Routing (CIDR)
+Pronounced "cider".
+
+```
+network/mask
+192.168.109.0/24
+```
 
