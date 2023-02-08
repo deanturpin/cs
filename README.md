@@ -52,7 +52,12 @@ See CppCon 2018: [Jonathan Boccara: 105 STL Algorithms in Less Than an Hour](htt
 ### Quicksort
 {Complexity of Quicksort}
 
-But how is it implemented?
+Here's a Python implementation just for fun.
+```python
+{Implementation of Quicksort in Python}
+```
+
+But how is it implemented in C++?
 
 ### std::sort is introsort
 {Describe Introsort}
