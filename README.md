@@ -64,7 +64,6 @@ But how is it implemented in C++?
 ### std::sort is introsort
 {Describe Introsort}
 
-## Further reading
 - [Selection and insertion sort are actually the same thing](https://www.youtube.com/watch?v=pcJHkWwjNl4)
 - [Analysis of algorithms set 3 asymptotic notations](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/)
 - [The Intuitive Guide to Data Structures And Algorithms](https://www.interviewcake.com/data-structures-and-algorithms-guide)
@@ -101,4 +100,18 @@ Pronounced "cider".
 network/mask
 192.168.109.0/24
 ```
+
+### Wireshark
+Use Wireshark regularly. It's quite the rabbit hole if you want to really into it, but just firing it up and opening the IO graph is informative.
+
+{Describe Wireshark}
+
+## Object-oriented programming
+{Describe object-oriented programming}
+
+## Design patterns
+{Enumerate the common design patterns}
+
+## Template metaprogramming
+{Describe template metaprogramming}
 
