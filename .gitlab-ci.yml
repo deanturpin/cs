@@ -8,11 +8,11 @@ pages:
     - apt install --yes curl
 
     # Get the answers
-    - readonly start_lines=$(cat README.md | wc -l)
+    - readonly start_lines=$(cat README.md | wc -c)
     - bash openai.sh > /tmp/README.md
     - mv /tmp/README.md .
-    - readonly end_lines=$(cat README.md | wc -l)
-    - echo "> This document increased from $start_lines to $end_lines by using OpenAI" >> README.md
+    - readonly end_lines=$(cat README.md | wc -c)
+    - echo "> This document was augmented from $start_lines to $end_lines characters using OpenAI" >> README.md
 
     # Generate web page
     - curl -L md2html.germs.dev | bash
