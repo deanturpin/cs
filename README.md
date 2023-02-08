@@ -10,11 +10,10 @@
 
 # Computer Science Fundamentals (C++)
 
-## The Standard Library containers
-{List the C++ Standard Library containers}
-
-## Why use Standard Library containers?
+## The C++ Standard Library containers
 {Why use Standard Library containers?}
+
+{Enumerate the C++ Standard Library containers}
 
 ## Qt
 Qt is a common library used in many industries.
@@ -29,24 +28,22 @@ Qt offers similar but not drop-in replacements for the Standard Library.
 ### Qt types
 Qt also redefines a lot of the core types.
 
-```c++
 {Enumerate the common Qt types}
-```
 ---
 
 ## Data structures
-{List the fundamental computer science data structures}
+{Enumarate the fundamental computer science data structures}
 
 ## Complexity
 It's important to be able to understand and explain the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
-{markdown table of big o complexities}
+{Markdown table of Big O complexities}
 
 ### Example: compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
 
 ### Container complexities
-{markdown table of the c++ standard library containers and their complexities}
+{Markdown table of the c++ standard library containers and their complexities}
 
 ---
 
@@ -70,5 +67,5 @@ But how is it implemented?
 ---
 
 ## Networking
-{markdown table of the OSI layers}
+{Markdown table of the OSI layers}
 
