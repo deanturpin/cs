@@ -32,7 +32,9 @@ Qt offers similar but not drop-in replacements for the Standard Library.
 #### Qt types
 Qt also redefines a lot of the core types.
 
+```c++
 {List common Qt types}
+```
 
 ## Data structures
 {List the fundamental computer science data structures}
