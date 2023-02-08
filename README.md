@@ -22,14 +22,9 @@ Qt is a common library used in many industries.
 {Why use Qt containers?}
 
 ### Qt containers
-Qt offers similar but not drop-in replacements for the Standard Library.
+Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and their use can easily creep into nearby code.
 
 {Enumarate the Qt containers}
-
-### Qt types
-Qt also redefines a lot of the core types.
-
-{Enumerate the common Qt types}
 
 ---
 
@@ -39,15 +34,15 @@ It's essential to know the common data structures and their properties.
 {Enumarate the fundamental computer science data structures}
 
 ## Complexity
-You should be comfortable understanding and explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
 
 {Markdown table of common complexities}
 
 ### Let's compare std::list and std::vector
 {Compare the complexity of std::list and std::vector}
 
-### Container complexities
-{Markdown table of the c++ standard library containers and their complexities}
+### C++ Standard Library container complexities
+{Markdown table of the C++ Standard Library containers and their complexities}
 
 ---
 
@@ -72,6 +67,7 @@ But how is it implemented?
 
 ## Networking
 > The Open Systems Interconnection model (OSI model) is a conceptual model that 'provides a common basis for the coordination of [ISO] standards development for the purpose of systems interconnection'.
+
 See [OS on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 
 {Markdown table of the OSI layers}
