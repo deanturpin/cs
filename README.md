@@ -33,15 +33,15 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 
 {Markdown table of common complexities}
 
+### Let's compare two fundamental data structures
+{Compare the complexity of linked lists and arrays}
+
 ---
 
 ## Data structures
 It's essential to know the common data structures and their properties.
 
 {Enumerate the fundamental computer science data structures}
-
-### Let's compare std::list and std::vector
-{Compare the complexity of std::list and std::vector}
 
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
