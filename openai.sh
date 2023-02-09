@@ -24,24 +24,21 @@ cat README.md | while read line; do
 			echo TRY $i... >&2
 
 			# Issue the request
-			response=$(curl --max-time 20 https://api.openai.com/v1/completions \
+			response=$(curl --silent --max-time 20 https://api.openai.com/v1/completions \
 			  -H "Content-Type: application/json" \
 			  -H "Authorization: Bearer $OPENAI_API_KEY" \
 			  -d "{$request}")
 
-			# Check if it failed
-			if [[ $response =~ \"server_error\" ]]; then
-				echo RETRY $i... >&2
-				continue
-			fi
-			
-			# Parse the good response
+			# Check if it was a good response
 			if [[ $response =~ \"text\":\"(.*)\",\"index\" ]]; then
 			       	echo -e "${BASH_REMATCH[1]}"
+
+				# Get out of here!
 				break
-			else
-				echo \"$response\"
 			fi
+
+			# Try again if it was a bad response or a timeout
+			echo FAIL >&2
 		done
 
         else

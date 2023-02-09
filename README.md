@@ -204,6 +204,7 @@ There are three kinds of cache misses:
 ## SOLID
 {Enumerate the SOLID design principles}
 
+## GRASP
 {List the GRASP design principles}
 
 ## Books
