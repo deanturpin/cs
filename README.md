@@ -15,7 +15,10 @@ As an aside, I see it as beneficial for anybody who has difficulty writing -- fo
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
 
 This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
+
+```
 {Write a haiku about C++}
+```
 
 ## Complexity
 You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
@@ -66,9 +69,11 @@ std::unordered_set/map are implemented using hash tables.
 ---
 
 ## Algorithms
-See CppCon 2018: [Jonathan Boccara: 105 STL Algorithms in Less Than an Hour](https://www.youtube.com/watch?v=2olsGf6JIkU).
+The Jonathan Boccara CppCon [105 STL Algorithms in Less Than an Hour](https://www.youtube.com/watch?v=2olsGf6JIkU) is well worth a watch for a quick overview.
 
 ### Quicksort
+The posterboy of sorting algorithms.
+
 {Complexity of Quicksort}
 
 Here's a Python implementation just for fun.
@@ -130,7 +135,7 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really get it
 {Describe the types of polymorphism}
 
 ### Virtual destructors
-A standard question at interviews! You can now test this with type traits.
+A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this with type traits.
 
 {Why should C++ destructors be declared virtual}
 
