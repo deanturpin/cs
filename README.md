@@ -45,6 +45,13 @@ It's essential to know the common data structures and their properties.
 
 {Enumerate the fundamental computer science data structures}
 
+std::set/map are implemented using a red-black tree, a type of balanced binary search tree.
+
+std::unordered_set/map are implemented using hash tables.
+
+### Heaps and Red-Black trees
+{What is the difference between a heap and a binary search tree?}
+
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
 
