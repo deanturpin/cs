@@ -8,7 +8,7 @@ pages:
     - apt install --yes curl
 
     # Get the answers
-    - bash openai.sh > /tmp/README.md
+    - bash openai.sh | tee /tmp/README.md
     - mv /tmp/README.md .
 
     # Generate web page
