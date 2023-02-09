@@ -121,6 +121,11 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really get it
 ### Polymorphism
 {Describe the types of polymorphism}
 
+### Virtual destructors
+A standard question at interviews! You can now test this with type traits.
+
+{Why should C++ destructors be declared virtual}
+
 ## Design patterns
 {Describe the objective of design patterns}
 
@@ -129,6 +134,9 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really get it
 
 ## Template metaprogramming
 {Describe template metaprogramming}
+
+## Interview questions
+{Enumerate five C++ interview questions}
 
 {Describe the use of templates in the C++ Standard Library}
 
