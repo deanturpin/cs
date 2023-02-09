@@ -1,5 +1,7 @@
 # Parse each line of the markdown and fill in the answers with OpenAI
 cat README.md | while read line; do
+	
+	# If the line starts and ends with {curly braces} then the contents will be sent as a prompt
         if [[ $line =~ ^\{(.*)\}$ ]]; then
 
 		# Create request
