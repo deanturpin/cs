@@ -1,3 +1,6 @@
+# Check if there's an API key in the environment
+[[ -z $OPENAI_API_KEY ]] && echo OPENAI_API_KEY not set && exit 1
+
 # Parse each line of the markdown and fill in the answers with OpenAI
 cat README.md | while read line; do
 	
@@ -15,17 +18,29 @@ cat README.md | while read line; do
 		  \"frequency_penalty\": 0.0,
 		  \"presence_penalty\": 0.0
 		  "
-		# Issue the request
-		response=$(curl https://api.openai.com/v1/completions \
-		  -H "Content-Type: application/json" \
-		  -H "Authorization: Bearer $OPENAI_API_KEY" \
-		  -d "{$request}")
+		# Request a few times
+		for i in {1..10}; do
 
-		# Parse the response
-		[[ $response =~ \"text\":\"(.*)\",\"index\" ]] && echo -e "${BASH_REMATCH[1]}" || echo Computer says no
+			# Issue the request
+			response=$(curl --silent https://api.openai.com/v1/completions \
+			  -H "Content-Type: application/json" \
+			  -H "Authorization: Bearer $OPENAI_API_KEY" \
+			  -d "{$request}")
 
-		# Give the computer a breather
-		sleep 2
+			# Check if it failed
+			if [[ $response =~ \"server_error\" ]]; then
+				echo RETRY $i... >&2
+				continue
+			fi
+			
+			# Parse the good response
+			if [[ $response =~ \"text\":\"(.*)\",\"index\" ]]; then
+			       	echo -e "${BASH_REMATCH[1]}"
+				break
+			else
+				echo $response
+			fi
+		done
 
         else
 		# If it's not a query then just print the line

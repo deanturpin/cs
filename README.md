@@ -1,4 +1,8 @@
 <!--
+There's the usual concerns about computers taking our jobs, but the computers don't know how to tailor the response for your target audience. I see it as a complementary technology: spend your time writing the things that only you know how to write and let the AI fill in the established/easy bits. 
+
+As an aside, I see it as beneficial for anybody who has difficulty writing -- for whatever reason, be it physical or mental. 
+
 - Create OpenAI account
 - Create API key in preferences
 - Fork this repo
@@ -7,7 +11,11 @@
 - Commit to run the pipe
 - Check Pages to see your generated web page
 -->
+
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
+
+This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
+{Write a haiku about C++}
 
 ## Complexity
 You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
