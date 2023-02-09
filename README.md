@@ -16,6 +16,7 @@ As an aside, I see it as beneficial for anybody who has difficulty writing -- fo
 
 This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
 
+## An ode to C++
 ```
 {Write a haiku about C++}
 ```
@@ -137,7 +138,7 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really get it
 ### Virtual destructors
 A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this with type traits.
 
-{Why should C++ destructors be declared virtual}
+{In C++, when should destructors be declared virtual?}
 
 ## Design patterns
 {Describe the objective of design patterns}
