@@ -21,8 +21,10 @@ cat README.md | while read line; do
 		# Request a few times
 		for i in {1..10}; do
 
+			echo TRY $i... >&2
+
 			# Issue the request
-			response=$(curl --silent https://api.openai.com/v1/completions \
+			response=$(curl https://api.openai.com/v1/completions \
 			  -H "Content-Type: application/json" \
 			  -H "Authorization: Bearer $OPENAI_API_KEY" \
 			  -d "{$request}")
