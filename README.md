@@ -24,6 +24,9 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 
 {Enumerate the C++ Standard Library containers}
 
+### Categories of containers
+{Describe sequence versus associative containers.}
+
 ## Qt
 Qt is a common library used in many industries.
 {What is the latest Qt version?}
@@ -31,7 +34,7 @@ Qt is a common library used in many industries.
 {What are the benefits of using Qt containers?}
 
 ### Qt containers
-Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and their use can easily creep into nearby code.
+Qt offers similar but not drop-in replacements for the Standard Library. Qt also redefines a lot of the core types and they can easily creep into nearby code.
 
 {Enumerate the Qt containers}
 
@@ -101,19 +104,21 @@ network/mask
 ```
 
 ### Wireshark
-Use Wireshark regularly. It's quite the rabbit hole if you want to really into it, but just firing it up and opening the IO graph is informative.
-
 {Describe Wireshark}
+
+Use Wireshark regularly. It's quite the rabbit hole if you want to really get it, but just firing it up and opening the IO graph is informative.
 
 ## Object-oriented programming
 {Describe object-oriented programming}
 
 ## Design patterns
-{Describe the objective of design patterns
+{Describe the objective of design patterns}
 
 ### Common patterns
 {Enumerate the common design patterns}
 
 ## Template metaprogramming
 {Describe template metaprogramming}
+
+{Describe the use of templates in the C++ Standard Library}
 
