@@ -120,6 +120,11 @@ the worst case.
 - clang is 30 for trivially constructible objects, otherwise 6
 - Integrate conditionals to avoid branches: `+ (vec.size() & 1)`
 
+{Compare the complexities of various sorting algorithms}
+
+- [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)
+- [Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019](https://www.youtube.com/watch?v=FJJTYQYB1JQ).
+- [Sorting animation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 - [Selection and insertion sort are actually the same thing](https://www.youtube.com/watch?v=pcJHkWwjNl4)
 - [Analysis of algorithms set 3 asymptotic notations](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/)
 - [The Intuitive Guide to Data Structures And Algorithms](https://www.interviewcake.com/data-structures-and-algorithms-guide)
