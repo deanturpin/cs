@@ -12,7 +12,7 @@ pages:
     - bash openai.sh > /tmp/README.md
     - mv /tmp/README.md .
     - readonly end_lines=$(ls -l README.md | cut -d" " -f5)
-    - echo "> This document was augmented from $start_lines to $end_lines characters using OpenAI" >> README.md
+    - echo "> This document was augmented from $start_lines to $end_lines bytes using OpenAI" >> README.md
 
     # Generate web page
     - curl -L md2html.germs.dev | bash
