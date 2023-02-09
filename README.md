@@ -103,6 +103,8 @@ See [OSI on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 ### Three way handshake
 SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
 
+{Describe the TCP three way handshake}
+
 ```
 => SYN
 <= SYN-ACK
@@ -115,19 +117,6 @@ SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org
 <= FIN-ACK
 => ACK
 ```
-
-### Classless Inter-Domain Routing (CIDR)
-Pronounced "cider".
-
-```
-network/mask
-192.168.109.0/24
-```
-
-### Wireshark
-{Describe Wireshark}
-
-Use Wireshark regularly. It's quite the rabbit hole if you want to really get it, but just firing it up and opening the IO graph is informative.
 
 ## Object-oriented programming
 {Describe object-oriented programming}
@@ -147,12 +136,19 @@ A standard question at interviews! A very nuanced feature of OOP in C++ and you 
 {Enumerate the common design patterns}
 
 ## Template metaprogramming
+"Generic programming is why we can't have nice things"
+-- [Andrei Alexandrescu](https://en.wikipedia.org/wiki/Andrei_Alexandrescu)
+
+- Move computations from run-time to compile-time, with run-time performance benefits
+- `constexpr` -- find undefined behaviour at compile time
+- The template rabbit hole goes deep!
+
 {Describe template metaprogramming}
 
 {Describe the use of templates in the C++ Standard Library}
 
-> "Generic programming is why we can't have nice things"
--- [Andrei Alexandrescu](https://en.wikipedia.org/wiki/Andrei_Alexandrescu)
+### SFINAE
+{Describe SFINAE}
 
 ## Caches
 {Describe processor caches}
@@ -178,6 +174,41 @@ There are three kinds of cache misses:
 
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
 - [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs&feature=youtu.be)
+
+## Important speeds you should be aware of
+```
+           0.5 ns - CPU L1 dCACHE reference
+           1   ns - speed-of-light (a photon) travel a 1 ft (30.5cm) distance
+           5   ns - CPU L1 iCACHE Branch mispredict
+           7   ns - CPU L2  CACHE reference
+          71   ns - CPU cross-QPI/NUMA best  case on XEON E5-46*
+         100   ns - MUTEX lock/unlock
+         100   ns - own DDR MEMORY reference
+         135   ns - CPU cross-QPI/NUMA best  case on XEON E7-*
+         202   ns - CPU cross-QPI/NUMA worst case on XEON E7-*
+         325   ns - CPU cross-QPI/NUMA worst case on XEON E5-46*
+      10,000   ns - Compress 1K bytes with Zippy PROCESS
+      20,000   ns - Send 2K bytes over 1 Gbps NETWORK
+     250,000   ns - Read 1 MB sequentially from MEMORY
+     500,000   ns - Round trip within a same DataCenter
+  10,000,000   ns - DISK seek
+  10,000,000   ns - Read 1 MB sequentially from NETWORK
+  30,000,000   ns - Read 1 MB sequentially from DISK
+ 150,000,000   ns - Send a NETWORK packet CA -> Netherlands
+|   |   |   |
+|   |   | ns|
+|   | us|
+| ms|
+```
+
+## SOLID
+{Enumerate the SOLID design principles}
+
+{List the GRASP design principles}
+
+## Books
+- [A Complete Guide to Standard C++ Algorithms](https://leanpub.com/cpp-algorithms-guide)
+- [C++ Best Practices](https://leanpub.com/cppbestpractices)
 
 ## To round things off, let's have some interview questions
 {Enumerate ten C++ interview questions}
