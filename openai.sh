@@ -24,7 +24,7 @@ cat README.md | while read line; do
 			echo TRY $i... >&2
 
 			# Issue the request
-			response=$(curl https://api.openai.com/v1/completions \
+			response=$(curl --max-time 20 https://api.openai.com/v1/completions \
 			  -H "Content-Type: application/json" \
 			  -H "Authorization: Bearer $OPENAI_API_KEY" \
 			  -d "{$request}")
@@ -40,7 +40,7 @@ cat README.md | while read line; do
 			       	echo -e "${BASH_REMATCH[1]}"
 				break
 			else
-				echo $response
+				echo \"$response\"
 			fi
 		done
 

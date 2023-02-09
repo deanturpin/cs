@@ -77,9 +77,9 @@ The posterboy of sorting algorithms.
 
 {Complexity of Quicksort}
 
-Here's a Python implementation just for fun.
+Here's a Haskell implementation just for fun.
 ```python
-{Implementation of Quicksort in Python}
+{Implementation of Quicksort in Haskell}
 ```
 
 But how is it implemented in C++?
