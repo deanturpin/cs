@@ -135,8 +135,8 @@ A standard question at interviews! You can now test this with type traits.
 ## Template metaprogramming
 {Describe template metaprogramming}
 
-## Interview questions
-{Enumerate five C++ interview questions}
-
 {Describe the use of templates in the C++ Standard Library}
+
+## To round things off, let's have some interview questions
+{Enumerate ten C++ interview questions}
 
