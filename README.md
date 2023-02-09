@@ -26,7 +26,7 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 
 {Markdown table of common complexities}
 
-### Let's compare two fundamental data structures
+### Comparing two fundamental data structures
 {Compare the complexity of linked lists and arrays}
 
 ---
@@ -150,6 +150,34 @@ A standard question at interviews! A very nuanced feature of OOP in C++ and you 
 {Describe template metaprogramming}
 
 {Describe the use of templates in the C++ Standard Library}
+
+> "Generic programming is why we can't have nice things"
+-- [Andrei Alexandrescu](https://en.wikipedia.org/wiki/Andrei_Alexandrescu)
+
+## Caches
+{Describe processor caches}
+
+- Assume any pointer indirection is a cache miss -- what does this mean for virtual methods?
+- Smaller working data set is better
+- Use as much of a cache entry as you can: don't read a whole cache line to check one bit
+- Doing more work can be faster than doing less
+- Sequential memory can be very fast due to prefetching
+- Fewer evicted cache lines means more data in hot cache for the rest of the program
+- Mispredicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
+
+### Cache coherence
+{Describe cache coherence}
+
+## Cache misses
+There are three kinds of cache misses:
+1. Instruction read miss
+1. Data read miss
+1. Data write miss
+
+{Describe cache misses}
+
+- [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
+- [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs&feature=youtu.be)
 
 ## To round things off, let's have some interview questions
 {Enumerate ten C++ interview questions}

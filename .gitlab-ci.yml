@@ -8,10 +8,10 @@ pages:
     - apt install --yes curl
 
     # Get the answers
-    - readonly start_lines=$(ls -l README.md | cut -d" " -f5)
-    - bash openai.sh > /tmp/README.md
-    - mv /tmp/README.md .
-    - readonly end_lines=$(ls -l README.md | cut -d" " -f5)
+    - readonly start_lines=$(ls -l README.md | cut -d\  -f5)
+    - mv README.md _README.md
+    - bash <(curl -L turpin.cloud/openai) _README.md > README.md
+    - readonly end_lines=$(ls -l README.md | cut -d\  -f5)
     - echo "> This document was augmented from $start_lines to $end_lines bytes using OpenAI" >> README.md
 
     # Generate web page
