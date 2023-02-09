@@ -111,6 +111,9 @@ Use Wireshark regularly. It's quite the rabbit hole if you want to really get it
 ## Object-oriented programming
 {Describe object-oriented programming}
 
+### Polymorphism
+{Describe the types of polymorphism}
+
 ## Design patterns
 {Describe the objective of design patterns}
 
