@@ -24,6 +24,9 @@ cat README.md | while read line; do
 		# Parse the response
 		[[ $response =~ \"text\":\"(.*)\",\"index\" ]] && echo -e "${BASH_REMATCH[1]}" || echo Computer says no
 
+		# Give the computer a breather
+		sleep 2
+
         else
 		# If it's not a query then just print the line
 		echo $line
