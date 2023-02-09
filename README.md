@@ -25,7 +25,7 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 
 {Markdown table of common complexities}
 
-### Let's compare two fundamental data structures
+### Comparing two fundamental data structures
 {Compare the complexity of linked lists and arrays}
 
 ---
