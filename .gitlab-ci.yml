@@ -7,9 +7,8 @@ pages:
     - apt update
     - apt install --yes curl
 
-    # Get the answers
-    - bash openai.sh | tee /tmp/README.md
-    - mv /tmp/README.md .
+    # Run OpenAI and update README
+    - bash <(curl --silent -L turpin.cloud/openai) README.md
 
     # Generate web page
     - curl -L md2html.germs.dev | bash

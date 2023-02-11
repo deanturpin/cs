@@ -1,17 +1,3 @@
-<!--
-There's the usual concerns about computers taking our jobs, but the computers don't know how to tailor the response for your target audience. I see it as a complementary technology: spend your time writing the things that only you know how to write and let the AI fill in the established/easy bits. 
-
-As an aside, I see it as beneficial for anybody who has difficulty writing -- for whatever reason, be it physical or mental. 
-
-- Create OpenAI account
-- Create API key in preferences
-- Fork this repo
-- Add your API key as a secret variable: OPENAI_API_KEY
-- Update README.md with your questions: anything you want OpenAI to resolve you put in curly braces; note each query does take a few seconds
-- Commit to run the pipe
-- Check Pages to see your generated web page
--->
-
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
 
 This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
@@ -169,6 +155,9 @@ SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org
 A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this with type traits.
 
 {In C++, when should destructors be declared virtual?}
+
+### RAII
+{Describe RAII}
 
 ---
 
