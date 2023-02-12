@@ -1,3 +1,3 @@
 ## OpenAI interview questions
-{Enumerate ten C++ interview questions}
+{Enumerate five C++ interview questions}
 
