@@ -52,6 +52,10 @@ std::unordered_set/map are implemented using hash tables.
 ### Heaps and Red-Black trees
 {What is the difference between a heap and a binary search tree?}
 
+Support of random access iterators is required to keep a heap structure internally at all times
+
+A [B-heap](https://en.wikipedia.org/wiki/B-heap) is a binary heap implemented to keep subtrees in a single page.
+
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
 
