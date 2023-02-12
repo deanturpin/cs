@@ -1,19 +1,11 @@
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
 
-This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
+This documentation has been augmented by OpenAI. Each day the chapters are shuffled and the OpenAI bits are regenerated, just to keep it fresh. Let's start with a haiku written by a computer.
 
 ## An ode to C++
 ```
 {Write a haiku about C++}
 ```
-
-## Complexity
-You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
-
-{Markdown table of common complexities}
-
-### Comparing two fundamental data structures
-{Compare the average complexity of linked lists and arrays}
 
 ---
 
@@ -218,101 +210,6 @@ A standard question at interviews! A very nuanced feature of OOP in C++ and you 
 
 ---
 
-## Template metaprogramming
-"Generic programming is why we can't have nice things"
--- [Andrei Alexandrescu](https://en.wikipedia.org/wiki/Andrei_Alexandrescu)
-
-- Move computations from run-time to compile-time, with run-time performance benefits
-- `constexpr` -- find undefined behaviour at compile time
-- The template rabbit hole goes deep!
-
-{Describe template metaprogramming}
-
-{Describe the use of templates in the C++ Standard Library}
-
-### SFINAE
-{Describe SFINAE}
-
----
-
-## Caches
-{Describe processor caches}
-
-- Assume any pointer indirection is a cache miss -- what does this mean for virtual methods?
-- Smaller working data set is better
-- Use as much of a cache entry as you can: don't read a whole cache line to check one bit
-- Doing more work can be faster than doing less
-- Sequential memory can be very fast due to prefetching
-- Fewer evicted cache lines means more data in hot cache for the rest of the program
-- Mispredicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
-
-### Cache coherence
-{Describe cache coherence}
-
-
-### Cache misses
-There are three kinds of cache misses:
-
-1. Instruction read miss
-1. Data read miss
-1. Data write miss
-
-{Describe cache misses}
-
-### Data cache
-- Straight line code (no branches)
-- Linear array traversal
-- Integrate conditionals to avoid branches: `+ (vec.size() & 1)`
-
-### Instruction cache
-- Avoid iteration over heterogeneous sequences with virtual calls (sort first)
-- Make "fast paths" - branch-free sequences
-- Inline cautiously
-- Take advantage of PGO and WPO
-
-### Virtual functions
-1. Load vtable pointer -- potential data cache miss
-1. Load virtual function pointer -- potential data cache miss
-1. Then code of function is called -- potential instruction cache miss
-
-Can use CRTP to avoid first two.
-
-- [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
-- [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs&feature=youtu.be)
-
----
-
-## Important speeds you should be aware of
-
-| Speed | Description |
-|---|---|
-|            0.5 ns | CPU L1 dCACHE reference |
-|            1   ns | speed-of-light (a photon) travel a 1 ft (30.5cm) distance |
-|            5   ns | CPU L1 iCACHE Branch mispredict |
-|            7   ns | CPU L2  CACHE reference |
-|          100   ns | MUTEX lock/unlock |
-|          100   ns | own DDR MEMORY reference |
-|       20,000   ns | Send 2K bytes over 1 Gbps NETWORK |
-|      250,000   ns | Read 1 MB sequentially from MEMORY |
-|   10,000,000   ns | Read 1 MB sequentially from NETWORK |
-|  150,000,000   ns | Send a NETWORK packet CA -> Netherlands |
-
----
-
-## SOLID
-{Enumerate the SOLID design principles}
-
-### GRASP
-Less common but another set of principles to consider.
-
-{List the GRASP design principles}
-
----
-
-## Let's have some interview questions
-{Enumerate ten C++ interview questions}
-
----
 ## Books
 - [A Complete Guide to Standard C++ Algorithms](https://leanpub.com/cpp-algorithms-guide)
 - [C++ Best Practices](https://leanpub.com/cppbestpractices)
