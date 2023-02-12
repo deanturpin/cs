@@ -13,7 +13,7 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 {Markdown table of common complexities}
 
 ### Comparing two fundamental data structures
-{Compare the complexity of linked lists and arrays}
+{Compare the average complexity of linked lists and arrays}
 
 ---
 
@@ -23,12 +23,13 @@ You should be comfortable explaining the complexity of your code. See the [Big O
 {Enumerate the C++ Standard Library containers}
 
 ### Categories of containers
-{Describe sequence versus associative containers.}
+{Describe sequence versus associative containers}
 
 ---
 
 ## Qt
 Qt is a common library used in many industries.
+
 {What is the latest Qt version?}
 
 {What are the benefits of using Qt containers?}
@@ -53,27 +54,26 @@ time/program = instructions/program * clockCycles/instruction * time/clockCycles
 
 Also see [Iron Law of processor performance](https://en.wikipedia.org/wiki/Iron_law_of_processor_performance).
 
-
 {Enumerate the fundamental computer science data structures}
 
-### Red-black trees
+### Binary search trees
 `std::set/map` are implemented using a red-black tree, a type of balanced binary search tree.
 
-### Hash tables
-`std::unordered_set/map` are implemented using hash tables.
-
-### Self-balancing binary search trees
+#### Self-balancing binary search trees
 A balanced tree is one of height O(log n), where n is the number of nodes in
 the tree.
 
 - [Red Black tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
 - [B-Tree](https://en.wikipedia.org/wiki/B-tree)
+- AVL tree
 - [k-d tree](https://en.wikipedia.org/wiki/K-d_tree)
 
+### Features
 - Sorted hierarchy of data
-- A root node
 - Left most node is the smallest, right most node is the largest
-- Adding nodes that already exist: add to the right (larger)
+
+### Hash tables
+`std::unordered_set/map` are implemented using hash tables.
 
 ### Heaps
 > A heap is a useful data structure when it is necessary to repeatedly remove
