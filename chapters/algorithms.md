@@ -53,6 +53,14 @@ the worst case.
 ### Complexities of common sorting algorithms
 {Compare the complexities of various sorting algorithms}
 
+### Parallelism in the Standard Library
+Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise legacy code.
+
+- `std::execution::seq`
+- `std::execution::par`
+- `std::execution::par_unseq`
+- `std::execution::unseq`
+
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)
 - [Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019](https://www.youtube.com/watch?v=FJJTYQYB1JQ).
 - [Sorting animation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)

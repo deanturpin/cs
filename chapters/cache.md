@@ -48,6 +48,9 @@ Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-obli
 Design to get the most value out of every single cacheline that is read. Split
 apart the functions and data.
 
+### Cache locality
+{Describe cache locality}
+
 ### Further reading
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
