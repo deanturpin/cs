@@ -210,23 +210,6 @@ A standard question at interviews! A very nuanced feature of OOP in C++ and you 
 
 ---
 
-## Template metaprogramming
-"Generic programming is why we can't have nice things"
--- [Andrei Alexandrescu](https://en.wikipedia.org/wiki/Andrei_Alexandrescu)
-
-- Move computations from run-time to compile-time, with run-time performance benefits
-- `constexpr` -- find undefined behaviour at compile time
-- The template rabbit hole goes deep!
-
-{Describe template metaprogramming}
-
-{Describe the use of templates in the C++ Standard Library}
-
-### SFINAE
-{Describe SFINAE}
-
----
-
 ## Caches
 {Describe processor caches}
 
@@ -240,7 +223,6 @@ A standard question at interviews! A very nuanced feature of OOP in C++ and you 
 
 ### Cache coherence
 {Describe cache coherence}
-
 
 ### Cache misses
 There are three kinds of cache misses:
@@ -288,8 +270,6 @@ Can use CRTP to avoid first two.
 |      250,000   ns | Read 1 MB sequentially from MEMORY |
 |   10,000,000   ns | Read 1 MB sequentially from NETWORK |
 |  150,000,000   ns | Send a NETWORK packet CA -> Netherlands |
-
----
 
 ---
 ## Books
