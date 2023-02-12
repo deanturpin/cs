@@ -41,4 +41,5 @@ Can use CRTP to avoid first two.
 
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
 - [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs&feature=youtu.be)
+- [The Effect of Speculative Execution on Cache Performance](http://tnm.engin.umich.edu/wp-content/uploads/sites/353/2017/12/1994.04.The-Effect-Of-Speculative-Execution-On-Cache-Performance_Int_Parallel_Processing_Comp_Arch.pdf)
 
