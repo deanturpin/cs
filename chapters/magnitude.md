@@ -14,17 +14,7 @@ The ones in common usage are emboldened.
 1 000 000 000 000 000 000 000 zetta | zepto .000 000 000 000 000 000 001
 ~~~
 
-You might find it easier to think of them in multiples of 1000. And you may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary_prefix) to be precise (kibi, mebi, gibi) but most people won't know what you're talking about. Also, everybody uses 1000^<sup>3</sup> rather than 2^<sup>20</sup> because it makes your performance look better.
-
-| | 1000^ | | 1000^ |
-| ----- | ----- | ----- | ----- |
-| kilo | 1 | milli | -1 |
-| mega | 2 | micro | -2 |
-| giga | 3 | nano | -3 |
-| tera | 4 | pico | -4 |
-| peta | 5 | femto | -5 |
-| exa | 6 | atto | -6 |
-| zetta | 7 | zepto | -7 |
+You may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary_prefix) to be precise (kibi, mebi, gibi) but most people won't know what you're talking about. Also, everybody uses 1000^<sup>3</sup> rather than 2^<sup>20</sup> because it makes your performance look better.
 
 ### Important speeds you should be aware of
 https://norvig.com/21-days.html

@@ -1,14 +1,6 @@
 ## Data structures
 It's essential to know the common data structures and their properties.
 
-The conventional wisdom for when to use a linked list over contiguous storage
-hasn't applied for years: you have to test. If everything is in a cache, a
-vector might outperform a linked list for insertion.
-
-```
-time/program = instructions/program * clockCycles/instruction * time/clockCycles
-```
-
 Also see [Iron Law of processor performance](https://en.wikipedia.org/wiki/Iron_law_of_processor_performance).
 
 {Enumerate the fundamental computer science data structures}
@@ -40,18 +32,26 @@ Hash tables have an amortized complexity of O(1) unless there are collisions. Wo
 
 {What is the difference between a heap and a binary search tree?}
 
-Support of random access iterators is required to keep a heap structure internally at all times
+Support of random access iterators is required to keep a heap structure internally at all times.
 
 A [B-heap](https://en.wikipedia.org/wiki/B-heap) is a binary heap implemented to keep subtrees in a single page.
 
-### Singly linked lists
+### Singly linked lists -- `std::forward_list`
 Adding/removing at the beginning is O(1), but adding at the end means search the whole list, therefore O(n). Searching is also O(n).
 
-### Doubly linked lists
+### Doubly linked lists -- `std::list`
 Store a pointer to the beginning and end. Therefore operations on the end are also O(1).
 
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
+
+The conventional wisdom for when to use a linked list over contiguous storage
+hasn't applied for years: you have to test. If everything is in a cache, a
+vector might outperform a linked list for insertion.
+
+```
+time/program = instructions/program * clockCycles/instruction * time/clockCycles
+```
 
 - [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/).
 - [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c).
