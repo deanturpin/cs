@@ -5,6 +5,21 @@ Also see [Iron Law of processor performance](https://en.wikipedia.org/wiki/Iron_
 
 {Enumerate the fundamental computer science data structures}
 
+### `std::vector`
+How many times is the destructor for the "fax" class called below after
+populating a five element STL vector?
+
+```cpp
+std::vector<fax> y;
+
+for (size_t i = 0; i < 5; ++i)
+  y.push_back(fax());
+```
+
+Remarkably it's _17 times_!
+
+For each push we call the default constructor to create a transient object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case but what if the class were large? Additionally if there's a bug in the copy constructor and pushing a new element exceeds the underlying vector capacity then we could be corrupting existing valid data just by quietly copying it around.
+
 ### Binary search trees
 `std::set/map` are implemented using a red-black tree, a type of balanced binary search tree.
 

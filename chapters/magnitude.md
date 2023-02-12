@@ -2,8 +2,6 @@
 
 In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated that Google stores 10 exabytes of data across all of its operations. See [list of SI prefixes](https://en.wikipedia.org/wiki/Metric_prefix#List_of_SI_prefixes). If CPUs are topping out at gigahertz then single operations aren't going to subceed the order of nanoseconds.
 
-The ones in common usage are emboldened.
-
 ~~~
                         1 000  kilo | milli .001
                     1 000 000  mega | micro .000 001
