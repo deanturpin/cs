@@ -1,19 +1,11 @@
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
 
-This documentation has been augmented by OpenAI; so let's start with a haiku written by a computer.
+This documentation has been augmented by OpenAI. Each day the chapters are shuffled and the OpenAI bits are regenerated, just to keep it fresh. Let's start with a haiku written by a computer.
 
 ## An ode to C++
 ```
 {Write a haiku about C++}
 ```
-
-## Complexity
-You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
-
-{Markdown table of common complexities}
-
-### Comparing two fundamental data structures
-{Compare the average complexity of linked lists and arrays}
 
 ---
 
@@ -298,19 +290,6 @@ Can use CRTP to avoid first two.
 |  150,000,000   ns | Send a NETWORK packet CA -> Netherlands |
 
 ---
-
-## SOLID
-{Enumerate the SOLID design principles}
-
-### GRASP
-Less common but another set of principles to consider.
-
-{List the GRASP design principles}
-
----
-
-## Let's have some interview questions
-{Enumerate ten C++ interview questions}
 
 ---
 ## Books
