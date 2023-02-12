@@ -256,22 +256,6 @@ Can use CRTP to avoid first two.
 
 ---
 
-## Important speeds you should be aware of
-
-| Speed | Description |
-|---|---|
-|            0.5 ns | CPU L1 dCACHE reference |
-|            1   ns | speed-of-light (a photon) travel a 1 ft (30.5cm) distance |
-|            5   ns | CPU L1 iCACHE Branch mispredict |
-|            7   ns | CPU L2  CACHE reference |
-|          100   ns | MUTEX lock/unlock |
-|          100   ns | own DDR MEMORY reference |
-|       20,000   ns | Send 2K bytes over 1 Gbps NETWORK |
-|      250,000   ns | Read 1 MB sequentially from MEMORY |
-|   10,000,000   ns | Read 1 MB sequentially from NETWORK |
-|  150,000,000   ns | Send a NETWORK packet CA -> Netherlands |
-
----
 ## Books
 - [A Complete Guide to Standard C++ Algorithms](https://leanpub.com/cpp-algorithms-guide)
 - [C++ Best Practices](https://leanpub.com/cppbestpractices)
