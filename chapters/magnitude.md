@@ -4,7 +4,7 @@ In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated 
 
 The ones in common usage are emboldened.
 
-```
+~~~
                         1 000  __kilo__ | __milli__ .001
                     1 000 000  __mega__ | __micro__ .000 001
                 1 000 000 000  __giga__ | __nano__ .000 000 001
@@ -12,7 +12,7 @@ The ones in common usage are emboldened.
         1 000 000 000 000 000  __peta__ | femto .000 000 000 000 001
     1 000 000 000 000 000 000   exa | atto  .000 000 000 000 000 001
 1 000 000 000 000 000 000 000 zetta | zepto .000 000 000 000 000 000 001
-```
+~~~
 
 You might find it easier to think of them in multiples of 1000. And you may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary_prefix) to be precise (kibi, mebi, gibi) but most people won't know what you're talking about. Also, everybody uses 1000^<sup>3</sup> rather than 2^<sup>20</sup> because it makes your performance look better.
 
