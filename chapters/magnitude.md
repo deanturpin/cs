@@ -5,11 +5,11 @@ In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated 
 The ones in common usage are emboldened.
 
 ~~~
-                        1 000  __kilo__ | __milli__ .001
-                    1 000 000  __mega__ | __micro__ .000 001
-                1 000 000 000  __giga__ | __nano__ .000 000 001
-            1 000 000 000 000  __tera__ | pico .000 000 000 001
-        1 000 000 000 000 000  __peta__ | femto .000 000 000 000 001
+                        1 000  kilo | milli .001
+                    1 000 000  mega | micro .000 001
+                1 000 000 000  giga | nano  .000 000 001
+            1 000 000 000 000  tera | pico  .000 000 000 001
+        1 000 000 000 000 000  peta | femto .000 000 000 000 001
     1 000 000 000 000 000 000   exa | atto  .000 000 000 000 000 001
 1 000 000 000 000 000 000 000 zetta | zepto .000 000 000 000 000 000 001
 ~~~

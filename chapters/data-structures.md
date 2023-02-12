@@ -30,6 +30,8 @@ the tree.
 - Left most node is the smallest, right most node is the largest
 
 ### Hash tables
+Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n).
+
 `std::unordered_set/map` are implemented using hash tables.
 
 ### Heaps
@@ -42,14 +44,10 @@ Support of random access iterators is required to keep a heap structure internal
 
 A [B-heap](https://en.wikipedia.org/wiki/B-heap) is a binary heap implemented to keep subtrees in a single page.
 
-Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n).
-
-Unordered maps and set are implemented using hash tables.
-
 ### Singly linked lists
 Adding/removing at the beginning is O(1), but adding at the end means search the whole list, therefore O(n). Searching is also O(n).
 
-### Doubly Linked Lists
+### Doubly linked lists
 Store a pointer to the beginning and end. Therefore operations on the end are also O(1).
 
 ### C++ Standard Library container complexities
@@ -58,6 +56,4 @@ Store a pointer to the beginning and end. Therefore operations on the end are al
 - [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/).
 - [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c).
 - Where does O(nlogn) comes from? [Stirling's approximation](https://en.wikipedia.org/wiki/Stirling%27s_approximation) is where.
-
----
 

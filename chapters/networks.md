@@ -5,9 +5,9 @@ See [OSI on Wikipedia](https://en.wikipedia.org/wiki/OSI_model).
 {Markdown table of the 7 OSI layers}
 
 ### Three way handshake
-SYN stands for "synchronise". See [three-way handshake](https://en.wikipedia.org/wiki/Handshaking#TCP_three-way_handshake).
-
 {Describe the TCP three way handshake}
+
+SYN stands for "synchronise".
 
 ```
 => SYN

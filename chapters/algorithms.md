@@ -18,7 +18,7 @@ Below is a Python implementation just for fun. But how is it implemented in C++?
 Introsort is in place but not stable. The Standard Library has `stable_` versions of various sorting algorithms.
 
 > If additional memory is available, `stable_sort` remains O(n ∗ logn). However, if it fails to allocate, it will degrade to an O(n ∗ logn ∗ logn) algorithm.
-https://leanpub.com/cpp-algorithms-guide
+-- https://leanpub.com/cpp-algorithms-guide
 
 #### Small array threshold
 The threshold for switching to insertion sort varies for each compiler.
@@ -41,7 +41,7 @@ carefully but an example could be constructed where the chosen pivot is always
 the worst case.
 
 - Mergesort breaks the problem into smallest units then combine adjacent
-- Timsort finds runs of already sorted elements and then use mergesort. O(n) if already sorted
+- Timsort finds runs of already sorted elements and then use mergesort, O(n) if already sorted
 - Heapsort can be thought of as an improved selection sort
 - Radix sort is a completely different solution to the problem
 - A sorted array is already a heap
@@ -50,6 +50,7 @@ the worst case.
 - Size of input
 - Type of input (partially sorted, random)
 
+### Complexities of common sorting algorithms
 {Compare the complexities of various sorting algorithms}
 
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)

@@ -11,6 +11,7 @@ Qt is a common library used in many industries.
 
 {What is the latest Qt version?}
 
+### Benefits of using Qt containers
 {What are the benefits of using Qt containers?}
 
 ### Qt containers

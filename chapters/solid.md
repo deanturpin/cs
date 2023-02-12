@@ -1,7 +1,7 @@
 ## SOLID
 {Enumerate the SOLID design principles}
 
-### GRASP
+## GRASP
 Less common but another set of principles to consider.
 
 {List the GRASP design principles}
