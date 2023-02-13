@@ -6,6 +6,13 @@
 - Data (DLP/SIMD)
 - Task parallelism (TLP/MIMD)
 
+### The iron law of performance!
+See [wikipedia](https://en.wikipedia.org/wiki/Iron_law_of_processor_performance).
+
+```
+time/program = instructions/program * clockCycles/instruction * time/clockCycles
+```
+
 ### Amdahl's law
 {Describe Amdahl's law}
 
@@ -22,5 +29,4 @@ Extra cores are great but making use of them is difficult.
 - [Moore's law hits the roof](https://www.agner.org/optimize/blog/read.php?i=417)
 - [Accelerated Massive Parallelism](https://en.wikipedia.org/wiki/C%2B%2B_AMP)
 - [Pluralsight - High-performance Computing in C++](https://app.pluralsight.com/library/courses/cpp-high-performance-computing/table-of-contents)
-- [Amdahl's law](https://en.wikipedia.org/wiki/Amdahl%27s_law)
 

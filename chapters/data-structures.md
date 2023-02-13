@@ -1,8 +1,6 @@
 ## Data structures
 It's essential to know the common data structures and their properties.
 
-Also see [Iron Law of processor performance](https://en.wikipedia.org/wiki/Iron_law_of_processor_performance).
-
 {Enumerate the fundamental computer science data structures}
 
 ### `std::vector`
@@ -63,10 +61,6 @@ Store a pointer to the beginning and end. Therefore operations on the end are al
 The conventional wisdom for when to use a linked list over contiguous storage
 hasn't applied for years: you have to test. If everything is in a cache, a
 vector might outperform a linked list for insertion.
-
-```
-time/program = instructions/program * clockCycles/instruction * time/clockCycles
-```
 
 - [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/).
 - [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c).
