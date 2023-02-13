@@ -4,7 +4,7 @@ It's essential to know the common data structures and their properties.
 {Enumerate the fundamental computer science data structures}
 
 ### `std::vector`
-`std::vector` is the go-to container, so let's give it some special attention. It has contiguous storage -- therefore cache friendly -- and uses the RAII paradigm: whilst the data are created on the heap, the allocation and deallocation (new/delete) are handled for you. Interestingly, `std::string` exhibits many of the same characteristics, but is not quite containery enough to qualify.
+`std::vector` is the go-to container, so let's give it some special attention. It has contiguous storage -- therefore cache friendly -- and uses the [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) paradigm: the data are created on the heap and the allocation and deallocation (new/delete) are handled for you. Interestingly, `std::string` exhibits many of the same characteristics, but is not quite containery enough to qualify.
 
 #### How does my vector grow?
 Estimate how many times the `fax` destructor is called below.
