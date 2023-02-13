@@ -4,26 +4,39 @@ It's essential to know the common data structures and their properties.
 {Enumerate the fundamental computer science data structures}
 
 ### `std::vector`
-How many times is the destructor for the "fax" class called below after
-populating a five element STL vector?
+`std::vector` is the go-to container, so let's give it some special attention. It has contiguous storage -- therefore cache friendly -- and uses the RAII paradigm: whilst the data are created on the heap, the allocation and deallocation (new/delete) are handled for you. Interestingly, `std::string` exhibits many of the same characteristics, but is not quite containery enough to qualify.
+
+#### How does my vector grow?
+Estimate how many times the `fax` destructor is called below.
 
 ```cpp
-std::vector<fax> y;
+#include <iostream>
+#include <vector>
 
-for (size_t i = 0; i < 5; ++i)
-  y.push_back(fax());
+int main() {
+    struct fax {
+        ~fax() { std::cout << "dtor\n"; }
+    };
+
+    std::vector<fax> y;
+
+    for (size_t i = 0; i < 5; ++i) {
+        y.push_back(fax());
+    }
+}
 ```
 
-Remarkably it's _17 times_!
+Maybe five, one for each iteration? Remarkably it's _17 times_!
 
-For each push we call the default constructor to create a transient object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case but what if the class were large? Additionally if there's a bug in the copy constructor and pushing a new element exceeds the underlying vector capacity then we could be corrupting existing valid data just by quietly copying it around.
+For each push we call the default constructor to create a temporary object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case, but if the class is expensive to copy there could be trouble ahead. Additionally, if there's a bug in the copy constructor, we may be corrupting existing _valid_ data simply by copying it around.
 
 ### Binary search trees
 `std::set/map` are implemented using a red-black tree, a type of balanced binary search tree.
 
+{Describe binary search trees}
+
 #### Self-balancing binary search trees
-A balanced tree is one of height O(log n), where n is the number of nodes in
-the tree.
+A balanced tree is one of height O(log n), where n is the number of nodes in the tree.
 
 - [Red Black tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
 - [B-Tree](https://en.wikipedia.org/wiki/B-tree)
@@ -49,10 +62,10 @@ Support of random access iterators is required to keep a heap structure internal
 
 A [B-heap](https://en.wikipedia.org/wiki/B-heap) is a binary heap implemented to keep subtrees in a single page.
 
-### Singly linked lists -- `std::forward_list`
+### Singly linked lists: `std::forward_list`
 Adding/removing at the beginning is O(1), but adding at the end means search the whole list, therefore O(n). Searching is also O(n).
 
-### Doubly linked lists -- `std::list`
+### Doubly linked lists: `std::list`
 Store a pointer to the beginning and end. Therefore operations on the end are also O(1).
 
 ### C++ Standard Library container complexities
