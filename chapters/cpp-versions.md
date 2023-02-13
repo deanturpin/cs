@@ -4,25 +4,28 @@
 From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
 
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
-- Deducing this (wtf)
+- Deducing this -- wtf
 - `constevel` -- immediate functions: only execute at compile time
 - `uz` literals
 - Unicode assigned name
-- `std::print`
+- `std::print` -- not supported in gcc 12.2
 - `import std;` -- modules
 - New container adapters: `std::flat_map` `std::flat_set`
 - A standard coroutine generator defined in `<generator>`
 - `basic_string::contains()`
-- `.contains` for strings and containers | 23 |
+- `.contains` for strings and containers
 - `<stack_trace>`
 - `std::expected`
 - `std::byteswap`
-- Extended `constexpr` for optional and variant
+- Extended `constexpr` for `std::optional` and `std::variant`
+
+### Ranges and views (part two)
+A lot of effort has gone into ranges and views C++23.
 
 #### std::ranges
 - `starts_with`
 - `shift_left`
-- `ranges::to`
+- `ranges::to` -- not supported in gcc 12.2
 - `find_if`
 - `contains`
 - `contains_subrange`
@@ -40,26 +43,20 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - `repeat`
 - `iota` -- infinite views may be more performant as no boundary check
 
-### What's missing?
-In the standard but not supported yet.
-
-- `ranges::to`
-- `<print>`
-
 ### C++20
-- ranges and views (part one)
+- Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
 
 #### Big news but haven't tried them
-- coroutines
-- modules
-- concepts
+- coroutines -- an alternative threading interface
+- modules -- seemed like it wasn't good enough in C++20, try again in '23
+- concepts -- lot of template study to do
 
 ### C++17
-- Structured bindings
-- Execution policy (although slow to be supported)
-- `std::filesystem`
+- Structured bindings -- hard to go back when you've used them!
+- Execution policy -- slow to be supported
+- `std::filesystem` -- from Boost
 - `std::string_view`
 - `std::clamp`
 
