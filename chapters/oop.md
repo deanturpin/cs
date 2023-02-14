@@ -1,6 +1,15 @@
 ## Object-oriented programming
 {Describe object-oriented programming}
 
+- Encapsulation: tie the data and the functions that are acting together in a class.
+- Composition
+- [Delegation](https://en.wikipedia.org/wiki/Delegation_(computing)) is calling a routine "in another context", for instance calling a base class member
+function from an instance of a derived class.
+- Open recursion
+- Abstraction: providing only essential information to the outside world and hiding their background details, separation of interface and implementation.
+- Decoupling: removing dependencies on external computations/data.
+- Low coupling, high cohesion
+
 ### Polymorphism
 {Describe the types of polymorphism}
 

@@ -70,7 +70,9 @@ See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
 See the [Standard Library concurrency support library](https://en.cppreference.com/w/cpp/thread).
 
 ## Exercise: write a producer-consumer solution in C++
+```cpp
 {Write a producer-consumer solution in C++}
+```
 
 ### `std::async`
 `std::async` runs the function f asynchronously (potentially in a separate thread which might be a part of a thread pool) and returns a `std::future` that will eventually hold the result of that function call. Not entirely intuitive, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
