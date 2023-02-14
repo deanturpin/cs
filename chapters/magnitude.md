@@ -29,5 +29,5 @@ https://norvig.com/21-days.html
 | Read 1MB sequentially from memory| 250,000 nanosec |
 | Fetch from new disk location (seek)| 8,000,000 nanosec |
 | Read 1MB sequentially from disk| 20,000,000 nanosec |
-| Send packet US to Europe and back| 150 milliseconds = 150,000,000 nanosec |
+| Send packet US to Europe and back| 150,000,000 nanosec |
 

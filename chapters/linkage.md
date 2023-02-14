@@ -28,7 +28,7 @@
 - [Double-Checked Locking Pattern](https://preshing.com/20130930/double-checked-locking-is-fixed-in-cpp11/)
 - [Internal and external linkage](http://www.goldsborough.me/c/c++/linker/2016/03/30/19-34-25-internal_and_external_linkage_in_c++/).
 
-## Anonymous namepsaces
+### Anonymous namepsaces
 Use to declare many things with internal linkage.
 
 ```cpp
@@ -38,5 +38,4 @@ namespace {
   int c = 0;
 }
 ```
-
 
