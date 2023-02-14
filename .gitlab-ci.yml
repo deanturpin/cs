@@ -1,6 +1,8 @@
+# Only generate this once a day because it uses a lot of pipe minutes
 pages:
   image: ubuntu:devel
   stage: deploy
+  only: [schedules]
   script:
 
     # Deps
@@ -8,7 +10,7 @@ pages:
     - apt install --yes curl
 
     # Shuffle the chapters
-    - ls chapters/*.md | shuf | while read file; do echo ___; cat $file; done >> README.md
+    - ls chapters/*.md | shuf | while read file; do echo "___\n"; cat $file; done >> README.md
 
     # Run OpenAI and update README
     - bash <(curl --silent -L turpin.cloud/openai) README.md
