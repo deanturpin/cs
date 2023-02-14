@@ -39,7 +39,7 @@ struct A {
 };
 ```
 
-If the data contains an invariant -- i.e., not all values are valid -- use a class.
+If the data require an invariant -- i.e., not all values are valid -- use a class.
 
 ```cpp
 class B {

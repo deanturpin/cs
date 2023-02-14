@@ -5,9 +5,9 @@
 {Describe the types of polymorphism}
 
 ### Virtual destructors
-A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this with type traits.
+A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this at compile time with type traits.
 
-{In C++, when should destructors be declared virtual?}
+Destructors should be declared virtual when the class contains virtual functions or is part of a polymorphic hierarchy. This ensures that the destructor of the most derived class is called when an object of the polymorphic base class is deleted.
 
 ### Virtual function specifier
 > The virtual specifier specifies that a non-static member function is virtual
