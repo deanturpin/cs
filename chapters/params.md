@@ -29,8 +29,9 @@ void func(int& p) {
 ```
 
 ### class or struct?
+{What is the difference between a class and struct in C++?}
 
-For plain old data, use a struct.
+For plain old data, use a struct. Similarly for memory-mapped data (you don't want vtables getting in the way.)
 
 ```cpp
 struct A {
@@ -39,7 +40,7 @@ struct A {
 };
 ```
 
-If the data require an invariant -- i.e., not all values are valid -- use a class.
+If the data are constrained by an invariant -- i.e., not all values are valid -- use a class.
 
 ```cpp
 class B {

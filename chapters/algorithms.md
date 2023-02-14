@@ -48,7 +48,7 @@ the worst case.
 
 ### Considerations
 - Size of input
-- Type of input (partially sorted, random)
+- Type of input: e.g., partially sorted, random
 
 ### Complexities of common sorting algorithms
 {Compare the complexities of various sorting algorithms}

@@ -46,10 +46,10 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 ### Avoiding deadlocks
 {How to avoid deadlocks}
 
+#### Additionally
 - Try to avoid calling out to external code while holding a lock
-- Try to avoid holding locks for longer than you need to
-- If you ever need to acquire two locks at once, document the ordering thoroughly and make sure you always use the same order
-- Immutability is great for multi-threading: immutable means thread safety; functional programming works well concurrently partly due to the emphasis on immutability
+- If you ever need to acquire two locks at once, document the ordering thoroughly and make sure you always use the same order -- or use `std::scoped_lock`
+- Immutability is great for multi-threading: immutable means thread safety (functional programming works well concurrently partly due to the emphasis on immutability)
 
 ### Synchronising threads
 {Compare mutex and semaphore}
@@ -78,9 +78,11 @@ See the [Standard Library concurrency support library](https://en.cppreference.c
 ### Threads versus processes
 A thread is a branch of execution. A process can consist of multiple threads.
 
-### Thread best practice
-- Don't try to go lock-free unless you really have to. Locks are expensive, but rarely the bottleneck
-- Document the thread-safety of your types. Most types don't need to be thread-safe, they just need to not be thread hostile: i.e., "You can use them from multiple threads, but it's your responsibility for taking out locks if you want to share them
+{Compare threads and processes}
+
+### Thread bests practice
+- Don't try to go lock-free unless you really have to: locks are expensive, but rarely the bottleneck
+- Document the thread-safety of your types: most types don't need to be thread-safe, they just need to not be thread hostile; i.e., "You can use them from multiple threads, but it's your responsibility for taking out locks if you want to share them
 - Don't access the UI (except in documented thread-safe ways) from a non-UI thread
 - Use locks when you access mutable shared data, both for reads and writes
 
