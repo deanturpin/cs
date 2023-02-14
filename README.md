@@ -6,7 +6,7 @@ Let's start with a haiku written by a computer.
 ```
 {Write a haiku about C++}
 ```
-__Note: to keep it fresh, the order of the following chapters are shuffled every night.__
+__Note: of an evening -- late at night -- the order of the following chapters are shuffled, just to keep it fresh.__
 
 <!-- Chapters are appended here by the build pipe, see the chapters/ dir -->
 
