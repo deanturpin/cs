@@ -1,5 +1,6 @@
 ---
-title:
+title: Computer Science Essentials for C++ developers
+author: Dean Turpin with a little help from OpenAI 
 ---
 
 # Computer Science Essentials for C++ developers (augmented by OpenAI)
