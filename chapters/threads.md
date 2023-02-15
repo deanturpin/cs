@@ -23,7 +23,7 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 ### DCLP
 - Singleton isn’t thread safe
 
-### Deadlock and livelocks
+### Deadlocks and livelocks
 {Compare deadlocks and livelocks}
 
 - [Deadlocks](https://en.wikipedia.org/wiki/Deadlock)
