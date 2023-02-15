@@ -12,17 +12,17 @@ In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated 
 1 000 000 000 000 000 000 000 zetta | zepto .000 000 000 000 000 000 001
 ~~~
 
-You may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary_prefix) to be precise (kibi, mebi, gibi) but most people won't know what you're talking about. Also, everybody uses 1000^<sup>3</sup> rather than 2^<sup>20</sup> because it makes your performance look better.
+You may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary_prefix) to be precise -- kibi, mebi, gibi -- but most people won't know what you're talking about. Manufacturers uses 1000^<sup>3</sup> rather than 2^<sup>20</sup> because it makes your performance look better.
 
 ### Important speeds you should be aware of
-https://norvig.com/21-days.html
+See [Why is everyone in such a rush?](https://norvig.com/21-days.html)
 
-| Action | Duration |
+| Action | Duration (nanoseconds) |
 | --- | --- |
-| Execute typical instruction | 1/1,000,000,000 sec = 1 nanosec |
-| Fetch from L1 cache memory| 0.5 nanosec |
-| Branch misprediction| 5 nanosec |
-| Fetch from L2 cache memory| 7 nanosec |
+| Execute typical instruction | 1/1,000,000,000 sec = 1 |
+| Fetch from L1 cache memory| 0.5 |
+| Branch misprediction| 5 |
+| Fetch from L2 cache memory| 7 |
 | Mutex lock/unlock| 25 nanosec |
 | Fetch from main memory| 100 nanosec |
 | Send 2K bytes over 1Gbps network| 20,000 nanosec |
@@ -30,4 +30,3 @@ https://norvig.com/21-days.html
 | Fetch from new disk location (seek)| 8,000,000 nanosec |
 | Read 1MB sequentially from disk| 20,000,000 nanosec |
 | Send packet US to Europe and back| 150,000,000 nanosec |
-

@@ -9,6 +9,7 @@
 
 ### Unit testing
 A test is not a unit test if:
+
 - It talks to the database
 - It communicates across the network
 - It touches the file system
