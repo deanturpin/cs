@@ -13,20 +13,72 @@ Estimate how many times the `fax` destructor is called below.
 #include <iostream>
 #include <vector>
 
+auto x = 0uz;
+
 int main() {
     struct fax {
-        ~fax() { std::cout << "dtor\n"; }
+        // Default constructor and destructor
+        fax() { std::cout << x << " ctor\n"; }
+        ~fax() { std::cout << "\t" << x << " dtor\n"; }
+
+        // Copy constructors
+        fax(const fax&) { std::cout << x << " copy ctor\n"; };
+        fax(fax&&) { std::cout << x << " move ctor\n"; };
+
+        // Assignment constructors
+        fax& operator=(const fax&) {
+            std::cout << x << " copy assignment ctor\n";
+            return *this;
+        }
+        fax& operator=(fax&&) {
+            std::cout << x << " move assignment ctor\n";
+            return *this;
+        };
+
+        const size_t id = x++;
     };
 
     std::vector<fax> y;
 
-    for (size_t i = 0; i < 5; ++i) {
-        y.push_back(fax());
+    // Reduce copies by allocating up front
+    // y.reserve(3);
+
+    for (size_t i = 0; i < 3; ++i) {
+        y.push_back(fax{});
+	std::cout << "-- capacity " << y.capacity() << " --\n";
     }
+
+    // fax f1 = fax{};
+    // fax f2 = std::move(fax{});
+}
 }
 ```
 
-Maybe five, one for each iteration? Remarkably it's _17 times_!
+See the program output (below), note how the capacity is growing exponentially (doubling each time).
+
+```
+1 ctor
+2 move ctor
+	2 dtor
+-- capacity 1 --
+3 ctor
+4 move ctor
+5 copy ctor
+	5 dtor
+	5 dtor
+-- capacity 2 --
+6 ctor
+7 move ctor
+8 copy ctor
+9 copy ctor
+	9 dtor
+	9 dtor
+	9 dtor
+-- capacity 4 --
+	9 dtor
+	9 dtor
+	9 dtor
+```
 
 For each push we call the default constructor to create a temporary object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case, but if the class is expensive to copy there could be trouble ahead. Additionally, if there's a bug in the copy constructor, we may be corrupting existing _valid_ data simply by copying it around.
 
