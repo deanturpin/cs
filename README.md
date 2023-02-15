@@ -9,8 +9,9 @@ Let's start with a haiku written by a computer.
 {Write a haiku about C++}
 ```
 
-[Raise a ticket](https://gitlab.com/germs-dev/cs/-/issues/new) on this repo.
+Raise a ticket on this repo [here](https://gitlab.com/germs-dev/cs/-/issues/new).
 
-__[Late at night](https://gitlab.com/germs-dev/cs/-/pipeline_schedules) the order of the following chapters are shuffled, and generated responses are refreshed using an [OpenAI wrapper script](https://turpin.cloud/).__
+__[Late at night](https://gitlab.com/germs-dev/cs/-/pipeline_schedules) the chapter order is shuffled and the responses are refreshed using an [OpenAI wrapper script](https://turpin.cloud/).__
 
 <!-- Chapters are appended here by the build pipe, see the chapters/ dir -->
+

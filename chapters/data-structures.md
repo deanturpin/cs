@@ -53,20 +53,21 @@ Hash tables have an amortized complexity of O(1) unless there are collisions. Wo
 `std::unordered_set/map` are implemented using hash tables.
 
 ### Heaps
-> A heap is a useful data structure when it is necessary to repeatedly remove
-> the object with the highest (or lowest) priority.
+> A heap is a useful data structure when it is necessary to repeatedly remove the object with the highest (or lowest) priority.
 
 {What is the difference between a heap and a binary search tree?}
 
 Support of random access iterators is required to keep a heap structure internally at all times.
 
-A [B-heap](https://en.wikipedia.org/wiki/B-heap) is a binary heap implemented to keep subtrees in a single page.
-
-### Singly linked lists: `std::forward_list`
+### Singly linked lists
 Adding/removing at the beginning is O(1), but adding at the end means search the whole list, therefore O(n). Searching is also O(n).
 
-### Doubly linked lists: `std::list`
-Store a pointer to the beginning and end. Therefore operations on the end are also O(1).
+`std::forward_list` is a singly linked list.
+
+### Doubly linked lists
+Like a singly linked list but we can iterate boths ways. It stores a pointer to both the beginning and end, therefore operations on the end are also O(1).
+
+`std::forward_list` is a doubly linked list.
 
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
