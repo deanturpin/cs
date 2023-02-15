@@ -61,6 +61,7 @@ Many of the Standard Library algorithms can take an execution policy, which is q
 - `std::execution::par_unseq`
 - `std::execution::unseq`
 
+- [Hacking Cpp -- a nice breakdown of Standard Library algorithms](https://hackingcpp.com/cpp/std/algorithms/finding.html)
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)
 - [Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019](https://www.youtube.com/watch?v=FJJTYQYB1JQ).
 - [Sorting animation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
