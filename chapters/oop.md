@@ -24,6 +24,8 @@ Destructors should be declared virtual when the class contains virtual functions
 > of the initial declaration of a non-static member function (i.e., when it is
 > declared in the class definition).
 
+In derived classes you should mark overridden methods as `override` to express intention and also protect from the base class being changed unwittingly.
+
 ### Virtual tables
 A non-virtual class has a size of 1 because in C++ classes can’t have zero size (objects declared consecutively can't have the same address.)
 
