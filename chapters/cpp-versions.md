@@ -47,6 +47,7 @@ A lot of effort has gone into ranges and views C++23.
 - Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
+- `std::jthread` -- thread you don't have to explicitly join
 
 #### Big news but haven't tried them
 - coroutines -- an alternative threading interface
