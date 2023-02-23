@@ -1,6 +1,8 @@
 ---
-title: Computer Science Essentials for C++ developers (augmented by OpenAI)
----
+title: Survival Guide for C++ developers
+author: Dean Turpin (with a little help from my OpenAI friends)
+date: 1677175227 (epoch seconds)
+...
 
 ## An ode to C++
 Let's start with a haiku written by a computer.
