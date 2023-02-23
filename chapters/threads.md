@@ -20,9 +20,6 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 - Threads versus processes
 - STO: strict timestamp ordering (younger transactions wait for older transactions)
 
-### DCLP
-- Singleton isn’t thread safe
-
 ### Deadlocks and livelocks
 {Compare deadlocks and livelocks}
 
@@ -37,7 +34,9 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 - [Wait-for graph](https://en.wikipedia.org/wiki/Wait-for_graph)
 - [Banker's algorithm](https://en.wikipedia.org/wiki/Banker%27s_algorithm)
 
-### Execution policy
+### Parallelism in the Standard Library
+Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise legacy code.
+
 - `std::execution::seq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and require that a parallel algorithm's execution may not be parallelized
 - `std::execution::par`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized
 - `std::execution::par_unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized, vectorized, or migrated across threads (such as by a parent-stealing scheduler)
@@ -89,6 +88,8 @@ A thread is a branch of execution. A process can consist of multiple threads.
 - Use locks when you access mutable shared data, both for reads and writes
 
 ### C++ algorithms that can take an execution policy
+Some of these have an `_if` version that takes a additional predicate: e.g., `std::replace` and `std::replace_if`.
+
 1. `std::sort`
 1. `std::copy`
 1. `std::transform`
@@ -98,15 +99,10 @@ A thread is a branch of execution. A process can consist of multiple threads.
 1. `std::inclusive_scan`
 1. `std::exclusive_scan`
 1. `std::transform_reduce`
-1. `std::replace_if`
-1. `std::replace`
-1. `std::remove_if`
 1. `std::remove`
-1. `std::count_if`
 1. `std::count`
 1. `std::max_element`
 1. `std::min_element`
-1. `std::find_if`
 1. `std::find`
 1. `std::generate`
 

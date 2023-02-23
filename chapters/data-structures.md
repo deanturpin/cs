@@ -1,5 +1,5 @@
 ## Data structures
-It's essential to know the common data structures and their properties.
+It's important to know the common data structures and their properties.
 
 {Enumerate the fundamental computer science data structures}
 
