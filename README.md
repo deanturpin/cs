@@ -1,7 +1,6 @@
 ---
 title: Survival Guide for C++ developers
-author: Dean Turpin (with a little help from my OpenAI friends)
-date: 1677175227 (epoch seconds)
+author: Dean Turpin, with a little help from my (OpenAI) friends
 ...
 
 ## An ode to C++

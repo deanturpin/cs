@@ -9,11 +9,8 @@ See [how to undo almost anything with git](https://github.blog/2015-06-08-how-to
 ### Send a string to an IP/port
 ```bash
 telnet 127.0.0.1 80
-
 (echo hello; sleep 1) | telnet 127.0.0.1 80
-
 echo hello > /dev/tcp/127.0.0.1/80
-
 echo hello | nc localhost 80
 ```
 
@@ -64,7 +61,7 @@ stress --cpu 8
 
 ### Print number of processors
 ```
-make -j $(nproc)
+echo $(nproc)
 ```
 
 ### Synonyms for localhost
@@ -93,7 +90,4 @@ cd ~/deanturpin.gitlab.io/content/post
 # Return whence you came
 cd -
 ```
-
-### Last argument
-I've used `esc shift -` to get the last argument from the previous command for a long time. But it's a little unweildy and you can do the same with `alt .`.
 
