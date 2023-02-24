@@ -1,0 +1,11 @@
+## Agile/scrum
+This is not a comprehensive scrum guide, but a list of the important things having done it a few times.
+
+### Sprint planning
+Choose a sprint goal and then find all the related tickets. It's much more efficient to complete a bunch of similir tickets as a group.
+
+### Estimation
+Use complexity rather than time based estimation. Humans are much better at comparing the size of tasks than how long they will take. And if you make it about complexity you don't get into the craziness of weighting tasks depending on who is doing it (which should be anybody.)
+
+A good baseline for a one complexity is "editing a markdown file".
+
