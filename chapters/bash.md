@@ -81,6 +81,11 @@ localhost
 mv {,_}.bash_history
 ```
 
+### Repeat a command
+```bash
+watch -d ip a
+```
+
 ### pushd equivalent
 I use this all the time. Rather than `pushd` and `popd` to navigate around the file system:
 ```bash

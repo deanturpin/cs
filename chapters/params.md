@@ -35,7 +35,7 @@ For plain old data, use a struct. Similarly for memory-mapped data (you don't wa
 
 ```cpp
 struct A {
-  // public: -- implicit
+  // public: <-- default for structs
   int x_;
 };
 ```
@@ -44,7 +44,7 @@ If the data are constrained by an invariant -- i.e., not all values are valid --
 
 ```cpp
 class B {
-  private:
+  private: // <-- default for classes
   int x_; // must be between 0-1000
 };
 ```
