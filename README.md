@@ -1,5 +1,5 @@
 ---
-title: Survival Guide for C++ developers
+title: Survival Guide for C++/Linux developers
 subtitle: ... with a little help from our (OpenAI) friends
 author: Dean Turpin
 ---

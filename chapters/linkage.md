@@ -29,7 +29,7 @@
 - [Internal and external linkage](http://www.goldsborough.me/c/c++/linker/2016/03/30/19-34-25-internal_and_external_linkage_in_c++/).
 
 ### Anonymous namepsaces
-Use to declare many things with internal linkage.
+Used to declare many things with internal linkage.
 
 ```cpp
 namespace {
