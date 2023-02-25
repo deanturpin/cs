@@ -18,5 +18,8 @@ pages:
     # Generate web page
     - curl -L md2html.germs.dev | bash
 
+    # Generate daily random page
+    - pandoc $(ls chapters/*.md | shuf -n 1) --metadata date="$(date)" --css=style.css --standalone --toc --toc-depth=2 --highlight-style=tango -o public/daily.html
+
   artifacts:
     paths: [public/]
