@@ -83,21 +83,17 @@ See the program output (below), note how the capacity is growing exponentially (
 For each push we call the default constructor to create a temporary object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case, but if the class is expensive to copy there could be trouble ahead. Additionally, if there's a bug in the copy constructor, we may be corrupting existing _valid_ data simply by copying it around.
 
 ### Binary search trees
-`std::set/map` are implemented using a red-black tree, a type of balanced binary search tree.
+`std::set` and `std::map` are implemented using a red-black tree, a type of balanced binary search tree. C++23 introduces `std::flat_map` which is implemented using contiguous storage to make it more cache-friendly.
 
 {Describe binary search trees}
 
 #### Self-balancing binary search trees
-A balanced tree is one of height O(log n), where n is the number of nodes in the tree.
+A balanced tree is one of height O(log n), where n is the number of nodes in the tree. It is a sorted hierarchy of data where the left most node is the smallest, and the right most node is the largest.
 
 - [Red Black tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree)
 - [B-Tree](https://en.wikipedia.org/wiki/B-tree)
 - AVL tree
 - [k-d tree](https://en.wikipedia.org/wiki/K-d_tree)
-
-### Features
-- Sorted hierarchy of data
-- Left most node is the smallest, right most node is the largest
 
 ### Hash tables
 Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n).
