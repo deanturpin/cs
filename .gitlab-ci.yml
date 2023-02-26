@@ -19,7 +19,9 @@ pages:
     - curl -L md2html.germs.dev | bash
 
     # Generate daily random page
-    - pandoc $(ls chapters/*.md | shuf -n 1) --metadata date="$(date)" --css=style.css --standalone --highlight-style=tango -o public/daily.html
+    - readonly random_page=$(ls chapters/*.md | shuf -n 1)
+    - bash <(curl --silent -L turpin.cloud/openai) $random_page
+    - pandoc $random_page --metadata date="$(date)" --css=style.css --standalone --highlight-style=tango -o public/daily.html
 
   artifacts:
     paths: [public/]
