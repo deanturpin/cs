@@ -15,9 +15,10 @@ Below is a Python implementation just for fun. But how is it implemented in C++?
 ### std::sort uses Introsort
 {Describe Introsort}
 
-Introsort is in place but not stable. The Standard Library has `stable_` versions of various sorting algorithms.
+Introsort is in place but _not_ stable: i.e., equivalent elements are not guaranteed to remain in the same order. However, the Standard Library offers `stable_` versions of various sorting algorithms.
 
 > If additional memory is available, `stable_sort` remains O(n ∗ logn). However, if it fails to allocate, it will degrade to an O(n ∗ logn ∗ logn) algorithm.
+
 -- https://leanpub.com/cpp-algorithms-guide
 
 #### Small array threshold
@@ -33,25 +34,17 @@ sort method, but it still (approximately) conforms to O(n log n). It can be
 implemented with merge sort as moving elements is cheap with a linked list.
 
 ### Other sorting algorithms
-All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and
-Quicksort has a terrible O(n^2) (if we happen to always pick the worst pivot).
-Quicksort is a good all rounder with O(n log n) average case. But it does have
-a O(n^2) worst case. It is said that this can be avoided by picking the pivot
-carefully but an example could be constructed where the chosen pivot is always
-the worst case.
+Considerations for choosing an alorithm: size of input, Ype of input: e.g., partially sorted, random.
 
-- Mergesort breaks the problem into smallest units then combine adjacent
-- Timsort finds runs of already sorted elements and then use mergesort, O(n) if already sorted
+{Compare the complexities of various sorting algorithms}
+
+All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Quicksort has a terrible O(n^2) (if we happen to always pick the worst pivot).  Quicksort is a good all rounder with O(n log n) average case. But it does have a O(n^2) worst case. It is said that this can be avoided by picking the pivot carefully but an example could be constructed where the chosen pivot is always the worst case.
+
+- Mergesort breaks the problem into smallest units then combines adjacent
+- Timsort finds runs of already sorted elements and then use mergesort; O(n) if already sorted
 - Heapsort can be thought of as an improved selection sort
 - Radix sort is a completely different solution to the problem
-- A sorted array is already a heap
-
-### Considerations
-- Size of input
-- Type of input: e.g., partially sorted, random
-
-### Complexities of common sorting algorithms
-{Compare the complexities of various sorting algorithms}
+- A sorted array is already a min heap
 
 - [Hacking Cpp -- a nice breakdown of Standard Library algorithms](https://hackingcpp.com/cpp/std/algorithms/finding.html)
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)

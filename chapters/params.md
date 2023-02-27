@@ -29,9 +29,11 @@ void func(int& p) {
 ```
 
 ### class or struct?
-{What is the difference between a class and struct in C++?}
+The only difference between a class and a struct is the default access level: public, protected, private.
 
-For plain old data, use a struct. Similarly for memory-mapped data (you don't want vtables getting in the way.)
+But typcially a struct is used for "plain old data" or memory-mapped data where you don't want the members to align in a predictable way (virtuals/ineritance adds the complication of a vtable pointer.)
+
+Either way, you can test your assertions at compile time with `static_assert` and the [type traits header](https://en.cppreference.com/w/cpp/types/has_virtual_destructor).
 
 ```cpp
 struct A {

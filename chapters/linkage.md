@@ -3,6 +3,7 @@
 
 > Dependencies on static variables in different translation units are, in
 > general, a code smell and should be a reason for refactoring.
+
 -- http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
 
 <!--
