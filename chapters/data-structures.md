@@ -96,9 +96,9 @@ A balanced tree is one of height O(log n), where n is the number of nodes in the
 - [k-d tree](https://en.wikipedia.org/wiki/K-d_tree)
 
 ### Hash tables
-Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n).
+Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n). Additionally, if the proportion of slots -- known as "load factor" or "fill ratio" -- exceeds a threshold, then the hash table must be resized/rebuilt.
 
-`std::unordered_set/map` are implemented using hash tables.
+`std::unordered_set` and `std::unordered_map` are implemented using hash tables.
 
 ### Heaps
 > A heap is a useful data structure when it is necessary to repeatedly remove the object with the highest (or lowest) priority.
