@@ -1,15 +1,19 @@
 ## Multi-threading
 
-Multi-threaded concepts are important: e.g., atomics, locks, issues with
-different designs, how to make things thread safe. Cache locality is another
-huge thing these days. Asynchronous architectures and callbacks are what you
-will be dealing with every day.
-
-"A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
-
-"Race condition: an unfortunate order of execution causes undesirable behaviour."
+Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe. Cache locality is another
+huge thing these days. Asynchronous architectures and callbacks are what you will be dealing with every day.
 
 Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behavior.
+
+### Rentrancy
+__tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
+
+{describe reentrancy}
+
+### Race conditions
+__tl;dr__ "Race condition: an unfortunate order of execution causes undesirable behaviour."
+
+{describe race conditions in computer science}
 
 ### Issues
 - Ensure critical sections are as small as possible
