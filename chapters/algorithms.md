@@ -19,7 +19,7 @@ Introsort is in place but _not_ stable: i.e., equivalent elements are not guaran
 
 > If additional memory is available, `stable_sort` remains O(n ∗ logn). However, if it fails to allocate, it will degrade to an O(n ∗ logn ∗ logn) algorithm.
 
--- https://leanpub.com/cpp-algorithms-guide
+https://leanpub.com/cpp-algorithms-guide
 
 #### Small array threshold
 The threshold for switching to insertion sort varies for each compiler.
