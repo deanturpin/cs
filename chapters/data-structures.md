@@ -95,6 +95,26 @@ A balanced tree is one of height O(log n), where n is the number of nodes in the
 - AVL tree
 - [k-d tree](https://en.wikipedia.org/wiki/K-d_tree)
 
+Below each node of a binary search tree is a mini tree. The top of the tree is the middle element.
+
+```
+e|            /e          
+d|           d            
+c|          / \c          
+b|         b              
+a|        / \ /a          
+9|-----  /   9            
+8|      /     \8          
+7|     7                  
+6|      \     /6          
+5|-----  \   5            
+4|        \ / \4          
+3|         3              
+2|          \ /2          
+1|           1            
+0|            \0          
+```
+
 ### Hash tables
 Hash tables have an amortized complexity of O(1) unless there are collisions. Worst case, if everything is in the same bin, then it is O(n). Additionally, if the proportion of slots -- known as "load factor" or "fill ratio" -- exceeds a threshold, then the hash table must be resized/rebuilt.
 
@@ -103,9 +123,42 @@ Hash tables have an amortized complexity of O(1) unless there are collisions. Wo
 ### Heaps
 > A heap is a useful data structure when it is necessary to repeatedly remove the object with the highest (or lowest) priority.
 
-{What is the difference between a heap and a binary search tree?}
+Support of random access iterators is required to keep a heap structure internally at all times. A min heap is also a sorted list.
 
-Support of random access iterators is required to keep a heap structure internally at all times.
+```
+123456789abcedef
+```
+
+```
+1
+23
+4567
+89abcdef
+```
+
+Project down, the top of the tree is a smallest element.
+
+```
+       1
+   2       3
+ 4   5   6   7  
+8 9 a b c d e f
+```
+
+```
+       1
+      / \   
+     /   \  
+    /     \ 
+   2       3
+  / \     / \
+ 4   5   6   7  
+/ \ / \ / \ / \
+8 9 a b c d e f
+```
+
+### Comparison of heaps and binary search trees
+{What is the difference between a heap and a binary search tree?}
 
 ### Singly linked lists
 Adding/removing at the beginning is O(1), but adding at the end means search the whole list, therefore O(n). Searching is also O(n).
