@@ -1,10 +1,10 @@
 ## Data structures
-It's important to know the common data structures and their properties.
+It's important to know the common data structures and their characteristics.
 
-{Enumerate the fundamental computer science data structures}
+{markdown list of the fundamental computer science data structures}
 
 ### `std::vector`
-`std::vector` is the go-to container, so let's give it some special attention. It has contiguous storage -- therefore cache friendly -- and uses the [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) paradigm: the data are created on the heap and the allocation and deallocation (new/delete) are handled for you. Interestingly, `std::string` exhibits many of the same characteristics, but is not quite containery enough to qualify.
+`std::vector` is the go-to container, so let's give it some special attention. It has contiguous storage -- therefore cache friendly -- and uses the [RAII](https://en.wikipedia.org/wiki/Resource_acquisition_is_initialization) paradigm: the data are created on the heap and the allocation and deallocation (new/delete) are handled for you. Interestingly, `std::string` exhibits many of the same characteristics, but it's not quite containery enough to qualify.
 
 #### How does my vector grow?
 Estimate how many times the `fax` destructor is called below.
@@ -120,9 +120,7 @@ Like a singly linked list but we can iterate boths ways. It stores a pointer to 
 ### C++ Standard Library container complexities
 {Markdown table of the C++ Standard Library containers and their complexities}
 
-The conventional wisdom for when to use a linked list over contiguous storage
-hasn't applied for years: you have to test. If everything is in a cache, a
-vector might outperform a linked list for insertion.
+However, the conventional CS wisdom for when to use a linked list over contiguous storage hasn't applied for years: you have to measure. E.g., if a container fits in the cache, a vector might outperform everything.
 
 - [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/).
 - [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c).

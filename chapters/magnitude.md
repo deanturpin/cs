@@ -18,22 +18,21 @@ You may be tempted to use [binary prefixes](https://en.wikipedia.org/wiki/Binary
 
 ### Important speeds you should be aware of
 
-See [Why is everyone in such a rush?](https://norvig.com/21-days.html)
+See [why is everyone in such a rush?](https://norvig.com/21-days.html)
 
 ```
 1/1000000000 second == 1 nanosecond 
 ```
 
+Approximate durations of typical events (rounded to help remember.)
+
 | Action | Duration (nanoseconds) |
 | --- | --- |
-| Execute typical instruction | 1 |
-| Fetch from L1 cache memory | 0.5 |
+| L1 cache read | 1 |
 | Branch misprediction | 5 |
-| Fetch from L2 cache memory | 7 |
+| L2 cache read | 10 |
 | Mutex lock/unlock | 25 |
 | Fetch from main memory | 100 |
-| Send 2K bytes over 1Gbps network | 20,000 |
-| Read 1MB sequentially from memory | 200,000 |
-| Read 1MB sequentially from disk | 20,000,000 |
+| Send 2KiB over 1Gbps network | 20,000 |
 | Send packet from US to Europe and back | 200,000,000 |
 

@@ -23,27 +23,12 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 ### Deadlocks and livelocks
 {Compare deadlocks and livelocks}
 
-- [Deadlocks](https://en.wikipedia.org/wiki/Deadlock)
-- "Livelock is a risk with some algorithms that detect and recover from deadlock"
-- [Resource starvation](https://en.wikipedia.org/wiki/Starvation_(computer_science))
-- [Spinlock](https://en.wikipedia.org/wiki/Spinlock) -- busy waiting, but
-  useful in situations where the lock will become available in a very short time
+### Avoiding deadlocks
+{How to avoid deadlocks}
 
-### Detecting deadlocks
 - [Chandy–Misra–Haas algorithm resource model](https://en.wikipedia.org/wiki/Chandy%E2%80%93Misra%E2%80%93Haas_algorithm_resource_model)
 - [Wait-for graph](https://en.wikipedia.org/wiki/Wait-for_graph)
 - [Banker's algorithm](https://en.wikipedia.org/wiki/Banker%27s_algorithm)
-
-### Parallelism in the Standard Library
-Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise legacy code.
-
-- `std::execution::seq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and require that a parallel algorithm's execution may not be parallelized
-- `std::execution::par`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized
-- `std::execution::par_unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized, vectorized, or migrated across threads (such as by a parent-stealing scheduler)
-- `std::execution::unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be vectorized, e.g., executed on a single thread using instructions that operate on multiple data items
-
-### Avoiding deadlocks
-{How to avoid deadlocks}
 
 #### Additionally
 - Try to avoid calling out to external code while holding a lock
@@ -54,7 +39,7 @@ Many of the Standard Library algorithms can take an execution policy, which is q
 {Compare mutex and semaphore}
 
 - A mutex is a locking mechanism used to synchronize access to a resource
-- A semaphore is signaling mechanism: "I am done, you can carry on" kind of signal
+- A semaphore is signaling mechanism: "I am done, you can carry on"
 
 See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
 
@@ -74,10 +59,10 @@ See the [Standard Library concurrency support library](https://en.cppreference.c
 ```
 
 ### `std::async`
-`std::async` runs the function f asynchronously (potentially in a separate thread which might be a part of a thread pool) and returns a `std::future` that will eventually hold the result of that function call. Not entirely intuitive, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
+`std::async` executes a function asynchronously (potentially in a separate thread which might be a part of a thread pool) and returns a `std::future` that will eventually hold the result of that function call. Quite nice in the simple case, but less intuitive for multiple background operations, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
 
 ### Threads versus processes
-A thread is a branch of execution. A process can consist of multiple threads.
+__tl;dr__ A thread is a branch of execution. A process can consist of multiple threads.
 
 {Compare threads and processes}
 
@@ -87,7 +72,15 @@ A thread is a branch of execution. A process can consist of multiple threads.
 - Don't access the UI (except in documented thread-safe ways) from a non-UI thread
 - Use locks when you access mutable shared data, both for reads and writes
 
-### C++ algorithms that can take an execution policy
+### Parallelism in the Standard Library
+Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise legacy code.
+
+- `std::execution::seq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and require that a parallel algorithm's execution may not be parallelized
+- `std::execution::par`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized
+- `std::execution::par_unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized, vectorized, or migrated across threads (such as by a parent-stealing scheduler)
+- `std::execution::unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be vectorized, e.g., executed on a single thread using instructions that operate on multiple data items
+
+#### C++ algorithms that can take an execution policy
 Some of these have an `_if` version that takes a additional predicate: e.g., `std::replace` and `std::replace_if`.
 
 1. `std::sort`
@@ -106,7 +99,7 @@ Some of these have an `_if` version that takes a additional predicate: e.g., `st
 1. `std::find`
 1. `std::generate`
 
-- [ A Fast General Purpose Lock-Free Queue for C++](https://moodycamel.com/blog/2014/a-fast-general-purpose-lock-free-queue-for-c++.htm)
+- [A Fast General Purpose Lock-Free Queue for C++](https://moodycamel.com/blog/2014/a-fast-general-purpose-lock-free-queue-for-c++.htm)
 - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety)
 - [Memory barrier](https://en.wikipedia.org/wiki/Memory_barrier)
 - https://stackoverflow.com/questions/26013650/threadsafe-lazy-initialization-static-vs-stdcall-once-vs-double-checked-locki/

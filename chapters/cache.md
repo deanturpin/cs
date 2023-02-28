@@ -1,15 +1,14 @@
 ## Caches
 {Describe processor caches}
 
-- __Assume any pointer indirection is a cache miss__ -- what does this mean for virtual methods?
+- __Assume any pointer indirection is a cache miss__
 - Smaller working data set is better
 - Use as much of a cache entry as you can: don't read a whole cache line to check one bit
 - Doing more work can be faster than doing less
 - Sequential memory can be very fast due to prefetching
 - Fewer evicted cache lines means more data in hot cache for the rest of the program
 - Mispredicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
-- Hyper-threading
-- Dirty cache not a problem for read-only
+- A dirty cache not a problem for read-only data
 
 ### Cache coherence
 {Describe cache coherence}
@@ -26,11 +25,10 @@ There are three kinds of cache misses:
 ### Data cache
 - Straight line code (no branches)
 - Linear array traversal
-- Integrate conditionals to avoid branches: `+ (vec.size() & 1)`
 
 ### Instruction cache
 - Avoid iteration over heterogeneous sequences with virtual calls (sort first)
-- Make "fast paths": branch-free sequences
+- Make "fast paths": branch-free sequences; integrate conditionals to avoid branches: `+ (vec.size() & 1)`
 - Inline cautiously
 - Take advantage of PGO and WPO
 
@@ -45,8 +43,7 @@ We can use CRTP to avoid the first two.
 Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm) works by a recursive divide and conquer algorithm, where the problem is divided into smaller and smaller sub-problems. Eventually, one reaches a sub-problem size that fits into cache, regardless of the cache size.
 
 ### Data-oriented design
-Design to get the most value out of every single cacheline that is read. Split
-apart the functions and data.
+Design to get the most value out of every single cacheline that is read. Split apart the functions and data.
 
 ### Cache locality
 {Describe cache locality}

@@ -14,17 +14,14 @@ function from an instance of a derived class.
 {Describe the types of polymorphism}
 
 ### Virtual destructors
-A standard question at interviews! A very nuanced feature of OOP in C++ and you can now test this at compile time with type traits.
+A standard question at interviews! A very nuanced feature of OOP in C++ but you can now test this at compile time with type traits.
 
-Destructors should be declared virtual when the class contains virtual functions or is part of a polymorphic hierarchy. This ensures that the destructor of the most derived class is called when an object of the polymorphic base class is deleted.
+Destructors must be declared virtual when the class contains virtual functions or is part of a polymorphic hierarchy. This ensures that the destructor of a derived class is called if it is deleted via a pointer to the polymorphic base class.
 
 ### Virtual function specifier
-> The virtual specifier specifies that a non-static member function is virtual
-> and supports dynamic dispatch. It may only appear in the decl-specifier-seq
-> of the initial declaration of a non-static member function (i.e., when it is
-> declared in the class definition).
+> The virtual specifier specifies that a non-static member function is virtual and supports dynamic dispatch. It may only appear in the decl-specifier-seq of the initial declaration of a non-static member function (i.e., when it is declared in the class definition).
 
-In derived classes you should mark overridden methods as `override` to express intention and also protect from the base class being changed unwittingly.
+In derived classes, you should mark overridden methods as `override` to express intention and also protect from the base class being changed unwittingly.
 
 ### Virtual tables
 A non-virtual class has a size of 1 because in C++ classes can’t have zero size (objects declared consecutively can't have the same address.)
