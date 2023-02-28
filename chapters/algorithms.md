@@ -46,10 +46,10 @@ All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Qui
 - Radix sort is a completely different solution to the problem
 - A sorted array is already a min heap
 
+- [Interactive sorting animations](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 - [Hacking Cpp -- a nice breakdown of Standard Library algorithms](https://hackingcpp.com/cpp/std/algorithms/finding.html)
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)
 - [Sorting Algorithms: Speed Is Found In The Minds of People - Andrei Alexandrescu - CppCon 2019](https://www.youtube.com/watch?v=FJJTYQYB1JQ).
-- [Sorting animation](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 - [Selection and insertion sort are actually the same thing](https://www.youtube.com/watch?v=pcJHkWwjNl4)
 - [Analysis of algorithms set 3 asymptotic notations](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/)
 - [The Intuitive Guide to Data Structures And Algorithms](https://www.interviewcake.com/data-structures-and-algorithms-guide)
