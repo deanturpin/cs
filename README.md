@@ -1,6 +1,6 @@
 ---
-title: Survival Guide for C++/Linux developers
-subtitle: ... with a little help from our (OpenAI) friends
+title: Teach yourself C++ in 45 years
+subtitle: Computer Science survival guide for C++/Linux developers
 author: Dean Turpin
 ---
 
