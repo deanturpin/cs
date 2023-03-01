@@ -16,7 +16,7 @@ pages:
     - bash <(curl --silent -L turpin.cloud/openai) README.md
 
     # Generate web page
-    - curl -L md2html.germs.dev | bash
+    - curl -L turpin.cloud/md2html | bash
 
     # Generate daily random page
     - readonly random_page=$(ls chapters/*.md | shuf -n 1)
