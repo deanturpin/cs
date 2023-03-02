@@ -34,5 +34,6 @@ Approximate durations of typical events (rounded to help remember.)
 | Mutex lock/unlock | 25 |
 | Fetch from main memory | 100 |
 | Send 2KiB over 1Gbps network | 20,000 |
+| Create a `std::thread` | 20,000 |
 | Send packet from US to Europe and back | 200,000,000 |
 
