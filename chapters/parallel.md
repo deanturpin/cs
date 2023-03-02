@@ -1,4 +1,5 @@
 ## Parallelism
+Typically parallelism makes you think "threads within a process" but it's worth considering different points in the processing that could be executed/calculated in parallel.
 
 ### Kinds of parallelism
 - Bit level
@@ -16,7 +17,7 @@ time/program = instructions/program * clockCycles/instruction * time/clockCycles
 ### Amdahl's law
 {Describe Amdahl's law}
 
-Extra cores are great but making use of them is difficult.
+It's very easy to optimise the bits your are familiar with but not obvious how much your efforts will benefit the overall process: spend your time on the bottlenecks.
 
 - [YouTube/MIT - parallel processing](https://www.youtube.com/watch?v=aZqPLM0wrlY).
 - [Out-of-order execution - OoO](https://en.wikipedia.org/wiki/Out-of-order_execution) of multiple instructions simultaneously
