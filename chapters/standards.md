@@ -1,4 +1,5 @@
-## C++ features
+## C++ standards
+Features of note from the last few versions.
 
 ### C++23
 From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
@@ -47,16 +48,14 @@ A lot of effort has gone into ranges and views C++23.
 - Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
-- `std::jthread` -- thread you don't have to explicitly join
-
-#### Big news but haven't tried them
+- `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor)
 - coroutines -- an alternative threading interface
 - modules -- seemed like it wasn't good enough in C++20, try again in '23
-- concepts -- lot of template study to do
+- concepts -- templates becoming easier each time
 
 ### C++17
-- Structured bindings -- hard to go back when you've used them!
-- Execution policy -- slow to be supported
+- Structured bindings -- hard to go back when you've used them
+- Execution policy -- slow to be supported but an interesting option for parallelising existing code
 - `std::filesystem` -- from Boost
 - `std::string_view`
 - `std::clamp`
