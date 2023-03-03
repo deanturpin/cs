@@ -24,7 +24,7 @@ See [why is everyone in such a rush?](https://norvig.com/21-days.html)
 1/1000000000 second == 1 nanosecond 
 ```
 
-Approximate durations of typical events (rounded to help remember.)
+Approximate durations of typical operations (rounded to help remember.)
 
 | Action | Duration (nanoseconds) |
 | --- | --- |
