@@ -2,8 +2,6 @@
 
 Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe. Cache locality is another huge thing these days. Asynchronous architectures and callbacks are what you will be dealing with every day.
 
-Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behavior.
-
 ### Rentrancy
 __tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
 
@@ -29,6 +27,7 @@ __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable 
 ### Avoiding deadlocks
 {How to avoid deadlocks}
 
+#### See also
 - [Chandy–Misra–Haas algorithm resource model](https://en.wikipedia.org/wiki/Chandy%E2%80%93Misra%E2%80%93Haas_algorithm_resource_model)
 - [Wait-for graph](https://en.wikipedia.org/wiki/Wait-for_graph)
 - [Banker's algorithm](https://en.wikipedia.org/wiki/Banker%27s_algorithm)
@@ -46,24 +45,6 @@ __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable 
 
 See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
 
-### Standard library threading classes
-- `std::mutex`
-- `std::atomic`
-- `std::scoped_lock`
-- `std::lock_guard`
-- `std::thread` and `std::join`
-- `std::jthread` (auto join)
-
-See the [Standard Library concurrency support library](https://en.cppreference.com/w/cpp/thread).
-
-## Exercise: write a producer-consumer solution in C++
-```cpp
-{Write a producer-consumer solution in C++}
-```
-
-### `std::async`
-`std::async` executes a function asynchronously (potentially in a separate thread which might be a part of a thread pool) and returns a `std::future` that will eventually hold the result of that function call. Quite nice in the simple case, but less intuitive for multiple background operations, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
-
 ### Threads versus processes
 __tl;dr__ A thread is a branch of execution. A process can consist of multiple threads.
 
@@ -75,37 +56,8 @@ __tl;dr__ A thread is a branch of execution. A process can consist of multiple t
 - Don't access the UI (except in documented thread-safe ways) from a non-UI thread
 - Use locks when you access mutable shared data, both for reads and writes
 
-### Parallelism in the Standard Library
-Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise legacy code.
-
-- `std::execution::seq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and require that a parallel algorithm's execution may not be parallelized
-- `std::execution::par`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized
-- `std::execution::par_unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be parallelized, vectorized, or migrated across threads (such as by a parent-stealing scheduler)
-- `std::execution::unseq`: The execution policy type used as a unique type to disambiguate parallel algorithm overloading and indicate that a parallel algorithm's execution may be vectorized, e.g., executed on a single thread using instructions that operate on multiple data items
-
-#### C++ algorithms that can take an execution policy
-Some of these have an `_if` version that takes a additional predicate: e.g., `std::replace` and `std::replace_if`.
-
-1. `std::sort`
-1. `std::copy`
-1. `std::transform`
-1. `std::accumulate`
-1. `std::for_each`
-1. `std::reduce`
-1. `std::inclusive_scan`
-1. `std::exclusive_scan`
-1. `std::transform_reduce`
-1. `std::remove`
-1. `std::count`
-1. `std::max_element`
-1. `std::min_element`
-1. `std::find`
-1. `std::generate`
-
-- [A Fast General Purpose Lock-Free Queue for C++](https://moodycamel.com/blog/2014/a-fast-general-purpose-lock-free-queue-for-c++.htm)
 - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety)
 - [Memory barrier](https://en.wikipedia.org/wiki/Memory_barrier)
-- https://stackoverflow.com/questions/26013650/threadsafe-lazy-initialization-static-vs-stdcall-once-vs-double-checked-locki/
 - https://devblogs.microsoft.com/oldnewthing/20040308-00/?p=40363#:~:text=Starting%20in%20C%2B%2B11,time%20execution%20reaches%20their%20declaration
 - [The Amazing Performance of C++17 Parallel Algorithms, is it Possible?](https://www.bfilipek.com/2018/11/parallel-alg-perf.html)
 
