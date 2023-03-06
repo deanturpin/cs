@@ -4,7 +4,7 @@
 > Dependencies on static variables in different translation units are, in
 > general, a code smell and should be a reason for refactoring.
 
--- http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
+http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
 
 <!--
 - Functions have external linkage by default
