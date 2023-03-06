@@ -21,7 +21,7 @@ A standard way to protect access to something, but there are multiple ways to un
 #### Acquiring multiple resources
 Here be dragons! In the shape of deadlocks. There are several strategies to improve your chances of not become stuck, see the deadlock chapter for more.
 
-You can use scoped locks with multiple resources or single, but I think they express intention better, by virtue of having "scope" in the name.
+You can use `std::scoped_lock` with multiple resources or single, but I think they express intention better, by virtue of having "scope" in the name.
 
-- `std::scoped_lock`
+- [Concurrency in C++: A Programmer’s Overview (part 1 of 2) - Fedor Pikus - CppNow 2022](https://www.youtube.com/watch?v=ywJ4cq67-uc)
 
