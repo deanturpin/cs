@@ -1,21 +1,20 @@
 ---
 title: Teach yourself C++ in 45 years
-subtitle: Computer Science survival guide for C++/Linux developers
+subtitle: A Computer Science survival guide for C++/Linux developers
 author: Dean Turpin
 ---
 
-## An ode to C++
+## Forward
+### An ode to C++
 Let's start with a haiku written by a computer.
 
 ```
 {Write a haiku about C++}
 ```
 
-Raise a ticket on this repo [here](https://gitlab.com/germs-dev/cs/-/issues/new) if you so wish.
+This is a distillation of [15+ years of online logbook notes](https://turpin.one/) into the essentials that have continued to remain relevant as a senior software developer today. Just for fun -- and where the topic is readily available or established -- I have [reached out to OpenAI](https://turpin.cloud/) to provide a paragraph or two. Consequently, the exact content and the chapter order will vary [each night](https://gitlab.com/germs-dev/cs/-/pipeline_schedules). Hopefully this will keep repeat visits interesting and also prevents me focusing all my attention on the first few chapters.
 
-This guide is a distillation of [20+ years of online logbook notes](https://turpin.one/) into the essentials that have remained relevant as a senior software developer. Just for fun -- and where the topic is readily available or established -- I have [reached out to OpenAI](https://turpin.cloud/) to provide a paragraph or two. Consequently, the exact content will vary [each night](https://gitlab.com/germs-dev/cs/-/pipeline_schedules) and the chapter order will shuffle [this is my doing, nothing to do with AI.] Hopefully this will keep repeated visits interesting and also prevents me focusing all my attention on the first few chapters.
-
-And if time is tight, try the [random daily chapter](daily.html).
+If time is tight, try the [random daily chapter](daily.html). And you can also [raise a ticket](https://gitlab.com/germs-dev/cs/-/issues/new) on this repo.
 
 <!-- Chapters are appended here by the build pipe, see the chapters/ dir -->
 
