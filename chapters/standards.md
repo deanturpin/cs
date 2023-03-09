@@ -52,6 +52,7 @@ A lot of effort has gone into ranges and views C++23.
 - coroutines -- an alternative threading interface
 - modules -- seemed like it wasn't good enough in C++20, try again in '23
 - concepts -- templates becoming easier each time
+- `std::barrier` for thread synchronisation (like `std::latch` but reusable)
 
 ### C++17
 - Structured bindings -- hard to go back when you've used them
