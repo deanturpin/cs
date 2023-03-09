@@ -25,6 +25,8 @@ __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable 
 {Compare deadlocks and livelocks}
 
 ### Avoiding deadlocks
+Run your code on different numbers of CPUs. It's interesting how the bottlenecks move around depending on the available resources; and it's really easy to write software that doesn't run on one core.
+
 {How to avoid deadlocks}
 
 #### See also
