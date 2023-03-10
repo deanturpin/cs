@@ -5,19 +5,27 @@ This is all a lot easier since `std::thread` was introduced in C++11. Now we hav
 Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behavior.
 -->
 
-However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then it will take longer overall to parallelise it. You need to profile: how long does it take to create a thread?
+However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then could it actually take longer to parallelise it? You need to profile: how long does it take to just create a thread?
 
 ### Ways to create a thread
 #### `std::async`
 Think of it like pushing something into the background.
 
-`std::async` executes a function asynchronously (potentially in a separate thread which might be a part of a thread pool) and returns a `std::future` that will eventually hold the result of that function call. Quite nice in the simple case, but less intuitive for multiple background operations, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
+`std::async` executes a function asynchronously and returns a `std::future` that will eventually hold the result of that function call.
+
+<!--
+Quite nice in the simple case, but less intuitive for multiple background operations, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).
+-->
 
 #### `std::thread`
 You will definitely forget to call `join()`.
 
 #### `std::jthread`
-Like a regular thread but you don't have to join it in the caller. It actually joins for you in the destructor; I do like this but it could also be a convenient synchronisation point.
+Like a regular thread but you don't have to join it in the caller. It actually joins for you in the destructor.
+
+<!--
+; I do like this but it could also be a convenient synchronisation point.
+-->
 
 #### Execution policies
 Many of the Standard Library algorithms can take an execution policy, which is really nice way to parallelise existing code. 
@@ -43,7 +51,7 @@ You can use `std::scoped_lock` with multiple resources or single, but I think th
 
 See the [Standard Library concurrency support library](https://en.cppreference.com/w/cpp/thread).
 
-### Exercise: write a producer-consumer solution in C++
+### Let's ask OpenAI to write a producer-consumer solution in C++
 ```cpp
 {Write a producer-consumer solution in C++}
 ```
