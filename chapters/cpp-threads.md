@@ -1,7 +1,11 @@
 ## Creating threads in C++
-This is all a lot easier since `std::thread` was introduced in C++11. No we have a platform dependent interface.
+This is all a lot easier since `std::thread` was introduced in C++11. Now we have a platform dependent interface.
 
+<!--
 Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behavior.
+-->
+
+However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then it will take longer overall to parallelise it. You need to profile: how long does it take to create a thread?
 
 ### Ways to create a thread
 #### `std::async`
@@ -16,7 +20,7 @@ You will definitely forget to call `join()`.
 Like a regular thread but you don't have to join it in the caller. It actually joins for you in the destructor; I do like this but it could also be a convenient synchronisation point.
 
 #### Execution policies
-Many of the Standard Library algorithms can take an execution policy, which is really nice way to parallelise existing code. However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then it will take longer overall to parallelise it.
+Many of the Standard Library algorithms can take an execution policy, which is really nice way to parallelise existing code. 
 
 ### Acquiring resources
 #### `std::mutex`
