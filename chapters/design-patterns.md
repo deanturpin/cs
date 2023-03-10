@@ -1,21 +1,21 @@
 ## Design patterns
 {Describe the objective of design patterns}
 
-## Categories
+### Categories
 - Structural
 - Behavioural
 - Creational
 
-## Common patterns
+### Common patterns
 {Enumerate the common design patterns}
 
-### Factory pattern
+#### Factory pattern
 {Describe the factory design pattern}
 
-#### Example
+##### Example
 Store a system configuration in an external text file and construct at runtime using the factory pattern.
 
-### Visitor pattern
+#### Visitor pattern
 {Describe the visitor design pattern}
 
 #### Double dispatch
@@ -23,7 +23,7 @@ The visitor pattern exploits a feature of subtype polymorphism named "double dis
 
 {Describe double dispatch in subtype polymorphism}
 
-#### Example
+##### Example
 Create a class hierarchy of shapes and define methods that operate on those shapes in a visitor class.
 
 ### Flyweight / singleton / memento
