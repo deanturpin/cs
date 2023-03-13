@@ -46,6 +46,7 @@ All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Qui
 - Radix sort is a completely different solution to the problem
 - A sorted array is already a min heap
 
+- [Comprehensive list of C++ standard library container complexities](https://users.cs.northwestern.edu/~riesbeck/programming/c++/stl-summary.html)
 - [Interactive sorting animations](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 - [Hacking Cpp -- a nice breakdown of Standard Library algorithms](https://hackingcpp.com/cpp/std/algorithms/finding.html)
 - [Sorting Algorithms on Wikipedia](https://en.wikipedia.org/wiki/Sorting_algorithm)

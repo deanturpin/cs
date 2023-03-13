@@ -33,11 +33,13 @@ There are three kinds of cache misses:
 - Take advantage of PGO and WPO
 
 ### Virtual functions
-We can use CRTP to avoid the first two.
+The way virtual functions work may cause issues with caching.  
 
 1. Load vtable pointer: potentially data cache miss
 1. Load virtual function pointer: potentially data cache miss
 1. Then code of function is called: potential instruction cache miss
+
+But we may be able to use [CRTP](https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern) to avoid the first two.
 
 ### Cache oblivious algorithm design
 Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm) works by a recursive divide and conquer algorithm, where the problem is divided into smaller and smaller sub-problems. Eventually, one reaches a sub-problem size that fits into cache, regardless of the cache size.

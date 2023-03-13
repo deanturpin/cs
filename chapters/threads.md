@@ -1,6 +1,6 @@
 ## Multi-threading
 
-Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe. Cache locality is another huge thing these days. Asynchronous architectures and callbacks are what you will be dealing with every day.
+Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe.
 
 ### Rentrancy
 __tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
@@ -12,7 +12,7 @@ __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable 
 
 {describe race conditions in computer science}
 
-### Issues
+### Considerations
 - Ensure critical sections are as small as possible
 - Only a problem for multiple writers (multiple readers OK)
 - Too few threads: algorithm is sub-optimal

@@ -61,6 +61,15 @@ A lot of effort has gone into ranges and views C++23.
 - `std::string_view`
 - `std::clamp`
 
+### C++14
+C++14 is an extension and improvement of C++11.
+
+- Binary literals: `0b1111000`
+- Return type deduction: `auto` return type
+- Generic lambda expressions: `auto` in lambda parameters
+- Variable templates: `template <class T> constexpr T bins = T{24'576};`
+- `decltype(auto)`
+
 ### C++11
 - Range-based for loops
 - Brace initialisers
