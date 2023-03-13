@@ -7,7 +7,7 @@ void func(const int p) {
 }
 ```
 
-For complex readonly types, pass by const reference.
+For large readonly types -- i.e., larger than a pointer -- pass by const reference. You should also consider if the type is trivially copyable: requiring a shallow or deep copy.
 
 ```cpp
 void func(const big_type& p) {
