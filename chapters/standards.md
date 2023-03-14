@@ -1,5 +1,5 @@
 ## C++ standards
-Features of note from the last few versions.
+Features of note since C++11.
 
 ### C++23
 From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
@@ -48,7 +48,7 @@ A lot of effort has gone into ranges and views C++23.
 - Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
-- `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor)
+- `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor), and also has a built-in stop token
 - coroutines -- an alternative threading interface
 - modules -- seemed like it wasn't good enough in C++20, try again in '23
 - concepts -- templates becoming easier each time
