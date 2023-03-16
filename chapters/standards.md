@@ -20,6 +20,13 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - `std::byteswap`
 - Extended `constexpr` for `std::optional` and `std::variant`
 
+#### Not implemented yet
+- `std::ranges::fold_left`
+- `flat_map` -- contiguous map
+- `import <iostream>;` -- modules
+- `ranges_to<>` -- convert a range to a vector (say)
+- `<print>` header
+
 ### Ranges and views (part two)
 A lot of effort has gone into ranges and views C++23.
 
