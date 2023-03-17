@@ -6,7 +6,7 @@ _tl;dr: only implement the things you need to do the job_
 This is not a comprehensive scrum guide -- see [scrum.org](https://www.scrum.org/) -- but a list of the important things having done it a few times.
 
 ### Sprint planning
-- Choose your sprint goals and then find all the related tickets: it's much more efficient to complete a bunch of similir tickets as a group
+- Choose your sprint goals and then find all the related tickets: it's much more efficient to complete a bunch of similar tickets as a group
 - If a ticket is not ready or blocked then it doesn't go in the sprint
 
 ### Estimation
@@ -24,7 +24,7 @@ If you haven't finished a ticket, no points are claimed; you shouldn't splitting
 - Annual leave
 - Meetings!
 
-## List the important takehomes
+## List the important take-homes
 - Strict start/stop date
 - Don't split tasks just so you can claim a bit: no cooking the books!
 
@@ -54,7 +54,7 @@ Velocity is a measure of how well you define and complete tasks, not the inextri
 ## Complexity-based estimation
 It's incredibly difficult to get people out of the habit of time-based estimation. You often get into a discussion during planning about whether a task should be weighted because a junior is going to do it. So not only have you pre-assigned a task, but if a senior picks it up do they claim twice the points? Complexity makes it task-based and removes all that craziness.
 
-When breaking down a story I quite like to start with a minimal complexity sub-task and break down the remaining work relative to it. And I think a good minimal complexity task is editing a standalone text file.
+When breaking down a story I quite like to start with a minimal complexity sub-task and break down the remaining work relative to it. And I think a good minimal complexity task is editing a stand-alone text file.
 
 Low complexity tasks are less likely to hit anything unexpected.
 
@@ -127,7 +127,7 @@ Not critical that they occur on the same day.
 - The `product owner` is the only one who sets the direction of the team.
 
 ## Sprint Review
-The sprint review is not the PO's chance to review work done during the Sprint. It gives stakeholders the opportunity to give feeback on the
+The sprint review is not the PO's chance to review work done during the Sprint. It gives stakeholders the opportunity to give feedback on the
 state and direction of the product. And collaborate on the goals for the next
 sprint.
 

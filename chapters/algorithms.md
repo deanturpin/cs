@@ -2,7 +2,7 @@
 The Jonathan Boccara CppCon [105 STL Algorithms in Less Than an Hour](https://www.youtube.com/watch?v=2olsGf6JIkU) is well worth a watch for a quick overview.
 
 ### Sorting
-Quicksort is the posterboy of sorting algorithms.
+Quicksort is the poster boy of sorting algorithms.
 
 {Complexity of Quicksort}
 
@@ -34,7 +34,7 @@ sort method, but it still (approximately) conforms to O(n log n). It can be
 implemented with merge sort as moving elements is cheap with a linked list.
 
 ### Other sorting algorithms
-Considerations for choosing an alorithm: size of input, Ype of input: e.g., partially sorted, random.
+Considerations for choosing an algorithm: size of input, Type of input: e.g., partially sorted, random.
 
 {Compare the complexities of various sorting algorithms}
 

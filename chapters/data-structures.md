@@ -166,7 +166,7 @@ Adding/removing at the beginning is O(1), but adding at the end means search the
 `std::forward_list` is a singly linked list.
 
 ### Doubly linked lists
-Like a singly linked list but we can iterate boths ways. It stores a pointer to both the beginning and end, therefore operations on the end are also O(1).
+Like a singly linked list but we can iterate both ways. It stores a pointer to both the beginning and end, therefore operations on the end are also O(1).
 
 `std::forward_list` is a doubly linked list.
 

@@ -4,7 +4,7 @@ This is all a lot easier since `std::thread` was introduced in C++11. Now we hav
 See the [C++ concurrency support library examples](https://cpp.run/).
 
 <!--
-Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behavior.
+Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behaviour.
 -->
 
 However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then could it actually take longer to parallelise it? You need to profile: how long does it take to just create a thread?
@@ -21,10 +21,10 @@ Quite nice in the simple case, but less intuitive for multiple background operat
 You need to call `join()` for every thread created with `std::thread`. Typically it's done by storing your threads as a vector and joining each of them in a loop.
 
 #### `std::jthread`
-Like a regular thread but you don't have to join it in the caller: it actually joins for you in the destructor. Quite nice to not have to remeber to join, but joining all your threads can be a convenient sychonisation point.
+Like a regular thread but you don't have to join it in the caller: it actually joins for you in the destructor. Quite nice to not have to remember to join, but joining all your threads can be a convenient synchronisation point.
 
 #### Execution policies
-Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise xisting code. But remember it offers no protection of shared data: it's still just a bunch of threads. 
+Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise existing code. But remember it offers no protection of shared data: it's still just a bunch of threads. 
 
 - `std::execution::seq`: execution may not be parallelized
 - `std::execution::par`: execution may be parallelized

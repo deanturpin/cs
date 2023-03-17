@@ -2,7 +2,7 @@
 
 Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe.
 
-### Rentrancy
+### Reentrancy
 __tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
 
 {describe reentrancy}
@@ -17,7 +17,7 @@ __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable 
 - Only a problem for multiple writers (multiple readers OK)
 - Too few threads: algorithm is sub-optimal
 - Too many threads: overhead of creating/managing and partitioning the data is greater than processing advantage; software threads outnumber the available hardware threads and the OS must intervene
-- Data races, deadlocks and livelocks -- unsynchonised access to shared memory can introduce race conditions and undefined behaviour (program results depend non-deterministically on the relative timings of two or more threads)
+- Data races, deadlocks and livelocks -- unsynchronised access to shared memory can introduce race conditions and undefined behaviour (program results depend non-deterministically on the relative timings of two or more threads)
 - Threads versus processes
 - STO: strict timestamp ordering (younger transactions wait for older transactions)
 
@@ -43,7 +43,7 @@ Run your code on different numbers of CPUs. It's interesting how the bottlenecks
 {Compare mutex and semaphore}
 
 - A mutex is a locking mechanism used to synchronize access to a resource
-- A semaphore is signaling mechanism: "I am done, you can carry on"
+- A semaphore is signalling mechanism: "I am done, you can carry on"
 
 See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
 
