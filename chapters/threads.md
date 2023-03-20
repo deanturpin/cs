@@ -58,8 +58,8 @@ __tl;dr__ A thread is a branch of execution. A process can consist of multiple t
 - Don't access the UI (except in documented thread-safe ways) from a non-UI thread
 - Use locks when you access mutable shared data, both for reads and writes
 
+### References
 - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety)
 - [Memory barrier](https://en.wikipedia.org/wiki/Memory_barrier)
-- https://devblogs.microsoft.com/oldnewthing/20040308-00/?p=40363#:~:text=Starting%20in%20C%2B%2B11,time%20execution%20reaches%20their%20declaration
 - [The Amazing Performance of C++17 Parallel Algorithms, is it Possible?](https://www.bfilipek.com/2018/11/parallel-alg-perf.html)
 
