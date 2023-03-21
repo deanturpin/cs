@@ -66,4 +66,5 @@ Design to get the most value out of every single cacheline that is read. Split a
 - [Gallery of processor cache effects by Igor Ostrovsky](http://igoro.com/archive/gallery-of-processor-cache-effects/)
 - [CPU cache flushing fallacy](https://mechanical-sympathy.blogspot.com/2013/02/cpu-cache-flushing-fallacy.html)
 - [Cache miss penalty on branching](https://stackoverflow.com/questions/22584961/cache-miss-penalty-on-branching)
+- [Trading at the speed of light](https://www.youtube.com/watch?v=8uAW5FQtcvE)
 
