@@ -5,15 +5,14 @@ Features of note since C++11.
 From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
 
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
-- Deducing this -- wtf
-- `constevel` -- immediate functions: only execute at compile time
+- Deducing this -- simplify a lot of const ref overloads
+- `consteval` -- immediate functions: only execute at compile time
 - `uz` literals
 - Unicode assigned name
 - `std::print` -- not supported in gcc 12.2
 - `import std;` -- modules
 - New container adapters: `std::flat_map` `std::flat_set`
 - A standard coroutine generator defined in `<generator>`
-- `basic_string::contains()`
 - `.contains` for strings and containers
 - `<stack_trace>`
 - `std::expected`
@@ -22,9 +21,9 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 
 #### Not implemented yet
 - `std::ranges::fold_left`
-- `flat_map` -- contiguous map
+- `flat_map` -- map implemented with contiguous storage (vector)
 - `import <iostream>;` -- modules
-- `ranges_to<>` -- convert a range to a vector (say)
+- `ranges_to<>` -- convert a range to a vector (for instance)
 - `<print>` header
 
 ### Ranges and views (part two)
@@ -37,7 +36,6 @@ A lot of effort has gone into ranges and views C++23.
 - `find_if`
 - `contains`
 - `contains_subrange`
-- `fold_left`
 
 #### std::views
 - `zip`
@@ -55,8 +53,8 @@ A lot of effort has gone into ranges and views C++23.
 - Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
-- `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor), and also has a built-in stop token
-- coroutines -- an alternative threading interface
+- `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor), also has a built-in stop token
+- coroutines
 - modules -- seemed like it wasn't good enough in C++20, try again in '23
 - concepts -- templates becoming easier each time
 - `std::barrier` for thread synchronisation (like `std::latch` but reusable)
@@ -80,5 +78,5 @@ C++14 is an extension and improvement of C++11.
 ### C++11
 - Range-based for loops
 - Brace initialisers
-- `constexpr` (catching UB)
+- `constexpr`
 
