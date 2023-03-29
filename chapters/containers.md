@@ -6,3 +6,9 @@
 ### Categories of containers
 {Describe sequence versus associative containers}
 
+### Choosing a container
+- Number of elements
+- Usage patterns: how often add/read/delete/traverse/rearrange?
+- Where in the sequence will you add most often: end, beginning, middle?
+- Do the elements need to be sorted? Do you even care if they're sorted?
+
