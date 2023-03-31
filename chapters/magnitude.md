@@ -28,10 +28,9 @@ Approximate durations of typical operations (rounded to help remember.)
 
 | Action | Duration (nanoseconds) |
 | --- | --- |
-| L1 cache read / variable increment | <1 |
-| Branch misprediction | 5 |
-| L2 cache read / `std::atomic` increment | 10 |
-| Mutex lock/unlock / `std::scoped_lock` | 20 |
+| L1 cache read, variable increment | <1 |
+| Branch misprediction (how do you measure this?) | 5 |
+| L2 cache read, `std::atomic/mutex/scoped_lock` | 10 |
 | Fetch from main memory | 100 |
 | Send 2KiB over 1Gbps network | 20,000 |
 | Create a `std::thread` | 20,000 |
