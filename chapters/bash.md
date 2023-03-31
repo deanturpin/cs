@@ -2,9 +2,7 @@
 As a Linux developer you need a strong command line game. `bash` is ubiquitous, and a powerful language in itself, without resorting to something like Python.
 
 ### git
-`git` is awesome on the command line and pretty much essential. Use it to manage your chores.
-
-See [how to undo almost anything with git](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/).
+`git` is awesome on the command line and pretty much essential. Use it to manage your chores. See [how to undo almost anything with git](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/).
 
 ### Send a string to an IP/port
 ```bash

@@ -1,5 +1,5 @@
 ## Complexity
-You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/)
+You should be comfortable explaining the complexity of your code. See the [Big O Cheatsheet](https://www.bigocheatsheet.com/).
 
 {Markdown table of common complexities}
 
