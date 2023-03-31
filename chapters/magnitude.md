@@ -33,6 +33,7 @@ Approximate durations of typical operations (rounded to help remember.)
 | L2 cache read, `std::atomic` | 10 |
 | `std::mutex/scoped_lock` | 20 |
 | Fetch from main memory | 100 |
+| Semaphore acquire | 200 |
 | Send 2KiB over 1Gbps network | 20,000 |
 | Create a `std::thread` | 20,000 |
 | Send packet from US to Europe and back | 200,000,000 |
