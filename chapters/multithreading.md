@@ -1,6 +1,8 @@
-## Multi-threading
+## Multithreading
 
-Multi-threaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe.
+Multithreaded concepts are important: e.g., atomics, locks, issues with different designs, how to make things thread safe.
+
+Why use multithreading? For performance and/or separation of concerns.
 
 ### Reentrancy
 __tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
@@ -37,7 +39,7 @@ Run your code on different numbers of CPUs. It's interesting how the bottlenecks
 #### Additionally
 - Try to avoid calling out to external code while holding a lock
 - If you ever need to acquire two locks at once, document the ordering thoroughly and make sure you always use the same order -- or use `std::scoped_lock`
-- Immutability is great for multi-threading: immutable means thread safety (functional programming works well concurrently partly due to the emphasis on immutability)
+- Immutability is great for multithreading: immutable means thread safety (functional programming works well concurrently partly due to the emphasis on immutability)
 
 ### Synchronising threads
 {Compare mutex and semaphore}
