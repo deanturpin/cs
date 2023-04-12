@@ -2,7 +2,7 @@
 
 In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated that Google stores 10 exabytes of data across all of its operations. However, as a C++ developer, you will only come across at most petabytes of _storage_; and if CPUs are topping out at gigahertz, then you won't see anything much _faster_ than a nanosecond.
 
-~~~
+```
                         1 000  kilo | milli .001
                     1 000 000  mega | micro .000 001
                 1 000 000 000  giga | nano  .000 000 001
@@ -10,7 +10,7 @@ In 2014 [Randall Munroe](https://www.youtube.com/watch?v=I64CQp6z0Pk) estimated 
         1 000 000 000 000 000  peta | femto .000 000 000 000 001
     1 000 000 000 000 000 000   exa | atto  .000 000 000 000 000 001
 1 000 000 000 000 000 000 000 zetta | zepto .000 000 000 000 000 000 001
-~~~
+```
 
 See [list of SI prefixes](https://en.wikipedia.org/wiki/Metric_prefix#List_of_SI_prefixes).
 
@@ -37,4 +37,3 @@ Approximate durations of typical operations (rounded to help remember.)
 | Send 2KiB over 1Gbps network | 20,000 |
 | Create a `std::thread` | 20,000 |
 | Send packet from US to Europe and back | 200,000,000 |
-

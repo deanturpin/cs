@@ -1,7 +1,9 @@
 ## Algorithms
+
 The Jonathan Boccara CppCon [105 STL Algorithms in Less Than an Hour](https://www.youtube.com/watch?v=2olsGf6JIkU) is well worth a watch for a quick overview.
 
 ### Sorting
+
 Quicksort is the poster boy of sorting algorithms.
 
 {Complexity of Quicksort}
@@ -13,6 +15,7 @@ Below is a Python implementation just for fun. But how is it implemented in C++?
 ```
 
 ### std::sort uses Introsort
+
 {Describe Introsort}
 
 Introsort is in place but _not_ stable: i.e., equivalent elements are not guaranteed to remain in the same order. However, the Standard Library offers `stable_` versions of various sorting algorithms.
@@ -22,6 +25,7 @@ Introsort is in place but _not_ stable: i.e., equivalent elements are not guaran
 https://leanpub.com/cpp-algorithms-guide
 
 #### Small array threshold
+
 The threshold for switching to insertion sort varies for each compiler.
 
 - Visual Studio 32
@@ -29,11 +33,13 @@ The threshold for switching to insertion sort varies for each compiler.
 - Clang is 30 for trivially constructible objects, otherwise 6
 
 ### `std::list`
+
 `std::sort` requires random access to the elements, so `std::list` has its own
 sort method, but it still (approximately) conforms to O(n log n). It can be
 implemented with merge sort as moving elements is cheap with a linked list.
 
 ### Other sorting algorithms
+
 Considerations for choosing an algorithm: size of input, Type of input: e.g., partially sorted, random.
 
 {Compare the complexities of various sorting algorithms}
@@ -46,6 +52,8 @@ All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Qui
 - Radix sort is a completely different solution to the problem
 - A sorted array is already a min heap
 
+## References
+
 - [Comprehensive list of C++ standard library container complexities](https://users.cs.northwestern.edu/~riesbeck/programming/c++/stl-summary.html)
 - [Interactive sorting animations](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 - [Hacking Cpp -- a nice breakdown of Standard Library algorithms](https://hackingcpp.com/cpp/std/algorithms/finding.html)
@@ -55,4 +63,3 @@ All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Qui
 - [Analysis of algorithms set 3 asymptotic notations](https://www.geeksforgeeks.org/analysis-of-algorithms-set-3asymptotic-notations/)
 - [The Intuitive Guide to Data Structures And Algorithms](https://www.interviewcake.com/data-structures-and-algorithms-guide)
 - [Stony Brook Algorithm Repository](http://algorist.com/sections/Numerical_Problems.html)
-

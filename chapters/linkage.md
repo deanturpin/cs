@@ -1,4 +1,5 @@
 ## C++ linkage
+
 {Describe internal and external linkage in C++}
 
 > Dependencies on static variables in different translation units are, in
@@ -30,6 +31,7 @@ http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
 - [Internal and external linkage](http://www.goldsborough.me/c/c++/linker/2016/03/30/19-34-25-internal_and_external_linkage_in_c++/).
 
 ### Anonymous namepsaces
+
 Used to declare many things with internal linkage.
 
 ```cpp
