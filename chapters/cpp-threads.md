@@ -1,4 +1,5 @@
 ## Creating threads in C++
+
 This is all a lot easier since `std::thread` was introduced in C++11. Now we have a platform dependent interface.
 
 See the [C++ concurrency support library examples](https://cpp.run/).
@@ -10,7 +11,9 @@ Starting in C++11, scoped static initialization is now thread-safe, but it comes
 However, remember there is an overhead in creating a thread: if the operation you're repeating is quick then could it actually take longer to parallelise it? You need to profile: how long does it take to just create a thread?
 
 ### Ways to create a thread
+
 #### `std::async`
+
 Think of it like pushing a calculation into the background. `std::async` executes a function asynchronously and returns a `std::future` that will eventually hold the result of that function call. Quite a nice way to reference the result of calculation executed in another thread.
 
 <!--
@@ -18,12 +21,15 @@ Quite nice in the simple case, but less intuitive for multiple background operat
 -->
 
 #### `std::thread`
+
 You need to call `join()` for every thread created with `std::thread`. Typically it's done by storing your threads as a vector and joining each of them in a loop.
 
 #### `std::jthread`
+
 Like a regular thread but you don't have to join it in the caller: it actually joins for you in the destructor. Quite nice to not have to remember to join, but joining all your threads can be a convenient synchronisation point.
 
 #### Execution policies
+
 Many of the Standard Library algorithms can take an execution policy, which is quite an exciting way to parallelise existing code. But remember it offers no protection of shared data: it's still just a bunch of threads. 
 
 - `std::execution::seq`: execution may not be parallelized
@@ -32,6 +38,7 @@ Many of the Standard Library algorithms can take an execution policy, which is q
 - `std::execution::unseq`: execution may be vectorized, e.g., executed on a single thread using instructions that operate on multiple data items
 
 ##### C++ algorithms that can take an execution policy
+
 Some of these have an `_if` version that takes a additional predicate: e.g., `std::replace` and `std::replace_if`.
 
 1. `std::sort`
@@ -51,10 +58,13 @@ Some of these have an `_if` version that takes a additional predicate: e.g., `st
 1. `std::generate`
 
 ### Acquiring resources
+
 #### `std::mutex`
+
 A standard way to protect access to something, but there are multiple ways to unlock it.
 
 #### Acquiring multiple resources
+
 Here be dragons! In the shape of deadlocks. There are several strategies to improve your chances of not become stuck, see the deadlock chapter for more.
 
 You can use `std::scoped_lock` with multiple resources or single, but I think they express intention better, by virtue of having "scope" in the name.
@@ -62,6 +72,7 @@ You can use `std::scoped_lock` with multiple resources or single, but I think th
 - [Concurrency in C++: A Programmer’s Overview (part 1 of 2) - Fedor Pikus - CppNow 2022](https://www.youtube.com/watch?v=ywJ4cq67-uc)
 
 ### Standard library threading types
+
 - `std::mutex`
 - `std::atomic`
 - `std::scoped_lock`
@@ -72,6 +83,7 @@ You can use `std::scoped_lock` with multiple resources or single, but I think th
 See the [Standard Library concurrency support library](https://en.cppreference.com/w/cpp/thread).
 
 ### Let's ask OpenAI to write a producer-consumer solution in C++
+
 ```cpp
 {Write a producer-consumer solution in C++}
 ```

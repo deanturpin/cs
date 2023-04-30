@@ -1,7 +1,9 @@
 ## C++ standards
+
 Features of note since C++11.
 
 ### C++23
+
 From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
 
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
@@ -20,7 +22,7 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 
 Not supported in gcc 12.2.
 
-- `std::print` -- 
+- `std::print`
 - `std::ranges::fold_left`
 - `flat_map` -- map implemented with contiguous storage (vector)
 - New container adapters: `std::flat_map` `std::flat_set`
@@ -32,6 +34,7 @@ Not supported in gcc 12.2.
 A lot of effort has gone into ranges and views C++23.
 
 #### std::ranges
+
 - `starts_with`
 - `shift_left`
 - `ranges::to` -- not supported in gcc 12.2
@@ -40,6 +43,7 @@ A lot of effort has gone into ranges and views C++23.
 - `contains_subrange`
 
 #### std::views
+
 - `zip`
 - `adjacent`
 - `pairwise`
@@ -52,6 +56,7 @@ A lot of effort has gone into ranges and views C++23.
 - `iota` -- infinite views may be more performant as no boundary check
 
 ### C++20
+
 - Ranges and views -- part one
 - `.contains` for maps
 - `.starts_with` for strings
@@ -62,13 +67,19 @@ A lot of effort has gone into ranges and views C++23.
 - `std::barrier` for thread synchronisation (like `std::latch` but reusable)
 
 ### C++17
+
 - Structured bindings -- hard to go back when you've used them
 - Execution policy -- slow to be supported but an interesting option for parallelising existing code
 - `std::filesystem` -- from Boost
 - `std::string_view`
 - `std::clamp`
+- `[[maybe_unused]]`
+- `<string_view>`
+
+Also see [cppreference](https://en.cppreference.com/w/cpp/17).
 
 ### C++14
+
 C++14 is an extension and improvement of C++11.
 
 - Binary literals: `0b1111000`
@@ -78,6 +89,7 @@ C++14 is an extension and improvement of C++11.
 - `decltype(auto)`
 
 ### C++11
+
 - Range-based for loops
 - Brace initialisers
 - `constexpr`

@@ -1,6 +1,6 @@
 ## Argument dependent lookup (aka Koenig lookup)
 
-> Argument-dependent lookup, also known as ADL, or Koenig lookup [1], is the
+> Argument-dependent lookup, also known as ADL, or Koenig lookup, is the
 > set of rules for looking up the unqualified function names in function-call
 > expressions, including implicit function calls to overloaded operators. These
 > function names are looked up in the namespaces of their arguments in addition
