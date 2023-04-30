@@ -1,4 +1,5 @@
 ## Caches
+
 {Describe processor caches}
 
 - __Assume any pointer indirection is a cache miss__
@@ -11,9 +12,11 @@
 - A dirty cache not a problem for read-only data
 
 ### Cache coherence
+
 {Describe cache coherence}
 
 ### Cache misses
+
 There are three kinds of cache misses:
 
 1. Instruction read miss
@@ -23,16 +26,19 @@ There are three kinds of cache misses:
 {Describe cache misses}
 
 ### Data cache
+
 - Straight line code (no branches)
 - Linear array traversal
 
 ### Instruction cache
+
 - Avoid iteration over heterogeneous sequences with virtual calls (sort first)
 - Make "fast paths": branch-free sequences; integrate conditionals to avoid branches: `+ (vec.size() & 1)`
 - Inline cautiously
 - Take advantage of PGO and WPO
 
 ### Virtual functions
+
 The way virtual functions work may cause issues with caching.  
 
 1. Load vtable pointer: potentially data cache miss
@@ -42,15 +48,19 @@ The way virtual functions work may cause issues with caching.
 But we may be able to use [CRTP](https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern) to avoid the first two.
 
 ### Cache oblivious algorithm design
+
 Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm) works by a recursive divide and conquer algorithm, where the problem is divided into smaller and smaller sub-problems. Eventually, one reaches a sub-problem size that fits into cache, regardless of the cache size.
 
 ### Data-oriented design
+
 Design to get the most value out of every single cacheline that is read. Split apart the functions and data.
 
 ### Cache locality
+
 {Describe cache locality}
 
 ### Further reading
+
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
 - [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs)

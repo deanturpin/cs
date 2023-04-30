@@ -1,4 +1,5 @@
 ## Move semantics
+
 This a large, complicated topic. See [C++ Move Semantics - The Complete Guide by Nicolai M. Josuttis](https://www.amazon.co.uk/Move-Semantics-Complete-Guide-First/dp/3967309002/).
 
 - You cannot move from a const thing: not allowed to mutate

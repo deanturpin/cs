@@ -7,13 +7,10 @@
 
 http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
 
-<!--
 - Functions have external linkage by default
 - const and static variables have internal linkage
 - Non-const global variables have external linkage
-- const global variables have internal linkage by default
 - Variables with static storage duration are zero initialised
--->
 
 > If an object or function inside such a translation unit has internal linkage,
 > then that specific symbol is only visible to the linker within that
@@ -24,9 +21,9 @@ http://www.modernescpp.com/index.php/c-20-static-initialization-order-fiasco
 
 - [Always use auto](https://herbsutter.com/2013/08/12/gotw-94-solution-aaa-style-almost-always-auto/)
 - [What’s the “static initialization order ‘fiasco’ (problem)”?](https://isocpp.org/wiki/faq/ctors#static-init-order)
-- [C++ scoped static initialization is not thread-safe, on purpose!  (pre-C++11)](https://devblogs.microsoft.com/oldnewthing/20040308-00/?p=40363#:~:text=Starting%20in%20C%2B%2B11,time%20execution%20reaches%20their%20declaration.)
+- [C++ scoped static initialization is not thread-safe, on purpose! (pre-C++11)](https://devblogs.microsoft.com/oldnewthing/20040308-00/?p=40363#:~:text=Starting%20in%20C%2B%2B11,time%20execution%20reaches%20their%20declaration.)
 - [constinit](https://www.youtube.com/watch?v=o0z3KT4gW7k)
-- [static vs std::call_once vs double checked locking](https://stackoverflow.com/questions/26013650/threadsafe-lazy-initialization-static-vs-stdcall-once-vs-double-checked-locki/27206650#:~:text=The%20tradeoff%20is%20that%20statics,call_once%20on%20these%20higher%20platforms)
+- [static vs `std::call_once` vs double checked locking](https://stackoverflow.com/questions/26013650/threadsafe-lazy-initialization-static-vs-stdcall-once-vs-double-checked-locki/27206650#:~:text=The%20tradeoff%20is%20that%20statics,call_once%20on%20these%20higher%20platforms)
 - [Double-Checked Locking Pattern](https://preshing.com/20130930/double-checked-locking-is-fixed-in-cpp11/)
 - [Internal and external linkage](http://www.goldsborough.me/c/c++/linker/2016/03/30/19-34-25-internal_and_external_linkage_in_c++/).
 
@@ -41,4 +38,3 @@ namespace {
   int c = 0;
 }
 ```
-

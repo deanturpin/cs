@@ -8,6 +8,7 @@
 1. Unit testing is awesome and will almost certainly catch on
 
 ### Unit testing
+
 A test is not a unit test if:
 
 - It talks to the database
