@@ -9,9 +9,6 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - `consteval` -- immediate functions: only execute at compile time
 - `uz` literals
 - Unicode assigned name
-- `std::print` -- not supported in gcc 12.2
-- `import std;` -- modules
-- New container adapters: `std::flat_map` `std::flat_set`
 - A standard coroutine generator defined in `<generator>`
 - `.contains` for strings and containers
 - `<stack_trace>`
@@ -20,13 +17,18 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - Extended `constexpr` for `std::optional` and `std::variant`
 
 #### Not implemented yet
+
+Not supported in gcc 12.2.
+
+- `std::print` -- 
 - `std::ranges::fold_left`
 - `flat_map` -- map implemented with contiguous storage (vector)
+- New container adapters: `std::flat_map` `std::flat_set`
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
-- `<print>` header
 
 ### Ranges and views (part two)
+
 A lot of effort has gone into ranges and views C++23.
 
 #### std::ranges

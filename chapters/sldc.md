@@ -1,6 +1,7 @@
 ## The Software Development Life cycle (SDLC)
 
 ### Waterfall versus agile
+
 Construction of a building is often used to describe the software design
 process. But the analogy breaks down the building designer only has one attempt
 to compile the building. You can't swap out the foundation halfway through.
@@ -9,6 +10,7 @@ Actually, in Royce's later revisions of the model, he stated that the whole
 process should be done "twice if possible".
 
 ### Software validation versus verification
+
 Validation is concerned with checking that the system will meet the customer’s
 actual needs. Verification will help to determine whether the software is of
 high quality, but it will not ensure that the system is useful.
@@ -22,6 +24,7 @@ software meets the specification.
 See [difference between verification and validation](https://www.easterbrook.ca/steve/2010/11/the-difference-between-verification-and-validation/).
 
 ### Waterfall sequence
+
 - Conception
 - Initiation
 - Analysis
@@ -31,7 +34,8 @@ See [difference between verification and validation](https://www.easterbrook.ca/
 - Implementation
 - Maintenance
 
-### RADCTO
+### RADCTDM
+
 - Requirements capture
 - Analysis
 - Design
@@ -41,6 +45,7 @@ See [difference between verification and validation](https://www.easterbrook.ca/
 - Maintain
 
 ### Advantages
+
 - The waterfall methodology stresses meticulous record keeping. Having such
 records allows for the ability to improve upon the existing program in the
 future.
@@ -51,6 +56,7 @@ definite idea of what their program will do in the end.
 minimal project impact.
 
 ### Disadvantages
+
 - You don't know if you really need something until you use it to do a job.
 - Once a step has been completed, developers can’t go back to a previous stage
 and make changes.
@@ -67,6 +73,7 @@ realizes that they need more than they initially thought, and demand change,
 the project will come in late and impact budget.
 
 ### When should you use waterfall methodology?
+
 - When there is a clear picture of what the final product should be. I think
 software engineers work better within an Agile framework. The short bursts of
 work help you keep your focus but I think the empowerment is where you see the
@@ -76,12 +83,14 @@ it has begun.
 - When definition, not speed, is key to success.
 
 ### Agile
+
 - TDD - Test driven design
 - BDD - behavioural driven design
 - CI - continuous integration
 - CD - continuous deployment
 
 ### BDD
+
 What to call your test is easy -- it’s a sentence describing the next behaviour
 in which you are interested. How much to test becomes moot -- you can only
 describe so much behaviour in a single sentence. When a test fails, simply work
@@ -93,10 +102,12 @@ behaviour moved, or the test is no longer relevant.
 - Then ensure some outcomes
 
 ### Resources
+
 - [Introducing BDD](https://dannorth.net/introducing-bdd/)
 - [https://lizkeogh.com/2009/11/06/translating-tdd-to-bdd/](Translating TDD to BDD)
 
 ### TDD
+
 Test-driven development (TDD) is a software development process that relies on
 the repetition of a short development cycle: requirements are turned into
 specific test cases, then the software is improved to pass the new tests, only.
@@ -106,11 +117,13 @@ is not proven to meet requirements.
 > As a [X] I want [Y] in order to [Z]
 
 #### Title: Customer withdraws cash
+
 - As a customer,
 - I want to withdraw cash from an ATM,
 - so that I don’t have to wait in line at the bank.
 
 #### Scenario 1: Account is in credit
+
 - Given the account is in credit
 - And the card is valid
 - And the dispenser contains cash
