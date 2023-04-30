@@ -29,6 +29,7 @@ void func(int& p) {
 ```
 
 ### class or struct?
+
 The only difference between a class and a struct is the default access level: public, protected, private.
 
 But typically a struct is used for "plain old data" or memory-mapped data where you don't want the members to align in a predictable way (virtuals/inheritance adds the complication of a vtable pointer.)
@@ -50,4 +51,3 @@ class B {
   int x_; // must be between 0-1000
 };
 ```
-

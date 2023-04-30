@@ -19,4 +19,3 @@ int main() {
     std::copy(cbegin(v), cend(v), std::ostream_iterator<int>(std::cout, "n"));
 }
 ```
-

@@ -98,6 +98,7 @@ watch -d ip a
 ### `pushd` equivalent
 
 I use this all the time. Rather than `pushd` and `popd` to navigate around the file system:
+
 ```bash
 # Navigate to new dir
 cd ~/deanturpin.gitlab.io/content/post
@@ -105,4 +106,3 @@ cd ~/deanturpin.gitlab.io/content/post
 # Return whence you came
 cd -
 ```
-

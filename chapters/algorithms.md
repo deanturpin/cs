@@ -44,7 +44,7 @@ Considerations for choosing an algorithm: size of input, Type of input: e.g., pa
 
 {Compare the complexities of various sorting algorithms}
 
-All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Quicksort has a terrible O(n^2) (if we happen to always pick the worst pivot).  Quicksort is a good all rounder with O(n log n) average case. But it does have a O(n^2) worst case. It is said that this can be avoided by picking the pivot carefully but an example could be constructed where the chosen pivot is always the worst case.
+All of these are Θ(n log n) in all cases apart from Timsort has a Ω(n) and Quicksort has a terrible O(n^2) (if we happen to always pick the worst pivot). Quicksort is a good all rounder with O(n log n) average case. But it does have a O(n^2) worst case. It is said that this can be avoided by picking the pivot carefully but an example could be constructed where the chosen pivot is always the worst case.
 
 - Mergesort breaks the problem into smallest units then combines adjacent
 - Timsort finds runs of already sorted elements and then use mergesort; O(n) if already sorted
