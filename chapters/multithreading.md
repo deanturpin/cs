@@ -82,3 +82,4 @@ __tl;dr__ A thread is a branch of execution. A process can consist of multiple t
 - [Memory barrier](https://en.wikipedia.org/wiki/Memory_barrier)
 - [The Amazing Performance of C++17 Parallel Algorithms, is it Possible?](https://www.bfilipek.com/2018/11/parallel-alg-perf.html)
 - [C++ Concurrency in Action](https://www.manning.com/books/c-plus-plus-concurrency-in-action-second-edition)
+
