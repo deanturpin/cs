@@ -28,6 +28,7 @@ Not supported in gcc 12.2.
 - New container adapters: `std::flat_map` `std::flat_set`
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
+- `std::views::slide`
 
 ### Ranges and views (part two)
 
