@@ -17,18 +17,18 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - `std::expected`
 - `std::byteswap`
 - Extended `constexpr` for `std::optional` and `std::variant`
+- `std::ranges::fold_left` (gcc 13.1)
+- `std::views::slide`
 
 #### Not implemented yet
 
 Not supported in gcc 12.2.
 
 - `std::print`
-- `std::ranges::fold_left`
 - `flat_map` -- map implemented with contiguous storage (vector)
 - New container adapters: `std::flat_map` `std::flat_set`
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
-- `std::views::slide`
 
 ### Ranges and views (part two)
 

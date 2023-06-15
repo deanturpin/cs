@@ -15,3 +15,4 @@
 - Where in the sequence will you add most often: end, beginning, middle?
 - Do the elements need to be sorted? Do you even care if they're sorted?
 - Do you need to iterate over the elements in a particular order?
+
