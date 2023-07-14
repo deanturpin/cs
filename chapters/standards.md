@@ -29,6 +29,7 @@ Not supported in gcc 12.2.
 - New container adapters: `std::flat_map` `std::flat_set`
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
+- `join/join_with` -- I've had no luck with these outside of a trivial example
 
 ### Ranges and views (part two)
 
@@ -51,7 +52,6 @@ A lot of effort has gone into ranges and views C++23.
 - `chunk`
 - `slide`
 - `chunk_by`
-- `join_with`
 - `stride` -- take every nth element
 - `repeat`
 - `iota` -- infinite views may be more performant as no boundary check
