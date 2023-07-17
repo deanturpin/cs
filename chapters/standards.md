@@ -63,7 +63,7 @@ A lot of effort has gone into ranges and views C++23.
 - `.starts_with` for strings
 - `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor), also has a built-in stop token
 - coroutines
-- modules -- seemed like it wasn't good enough in C++20, try again in '23
+- modules -- still not available in g++ 13.1
 - concepts -- templates becoming easier each time
 - `std::barrier` for thread synchronisation (like `std::latch` but reusable)
 
