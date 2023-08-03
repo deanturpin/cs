@@ -22,7 +22,7 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 
 #### Not implemented yet
 
-Not supported in gcc 12.2.
+Not supported in gcc 13.2.
 
 - `std::print`
 - `flat_map` -- map implemented with contiguous storage (vector)
@@ -39,7 +39,7 @@ A lot of effort has gone into ranges and views C++23.
 
 - `starts_with`
 - `shift_left`
-- `ranges::to` -- not supported in gcc 12.2
+- `ranges::to` -- not supported in gcc 13.2
 - `find_if`
 - `contains`
 - `contains_subrange`
