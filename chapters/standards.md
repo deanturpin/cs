@@ -19,6 +19,7 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 - Extended `constexpr` for `std::optional` and `std::variant`
 - `std::ranges::fold_left` (gcc 13.1)
 - `std::views::slide`
+- `std::views::enumerate` (gcc 13.2) -- easily enumerate your range-based for loops, you get a pair of index and the element
 
 #### Not implemented yet
 
