@@ -2,7 +2,7 @@
 
 This is all a lot easier since `std::thread` was introduced in C++11. Now we have a platform dependent interface.
 
-See the [C++ concurrency support library examples](https://cpp.run/).
+See the [C++ concurrency support library examples](https://threads.cpp.run/).
 
 <!--
 Starting in C++11, scoped static initialization is now thread-safe, but it comes with a cost: reentrancy now invokes undefined behaviour.
