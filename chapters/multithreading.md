@@ -6,21 +6,25 @@ Why use multithreading? For performance and/or separation of concerns.
 
 ### Reentrancy
 
-__tl;dr__ "A computer program or subroutine is called [reentrant](https://en.wikipedia.org/wiki/Reentrancy_(computing)) if multiple invocations can safely run concurrently on a single processor system."
+A routine can be described as reentrant if it can be interrupted without an not leave the operation partially complete: the invariants remain true.
 
-{describe reentrancy}
+### Invariants
+
+A good way to reason about your code is to consider the invariants that must be true at any given point in time. For a linked list, node A's next pointer must point to node B and node B's previous pointer must point to node A. However, if you are deleting an element from a linked list there will be a period where this invariant does not hold, and you must acquire mutual access to both nodes whilst the list is being updated; otherwise another thread may see the list in an invalid state.
+
+OpenAI:
+{describe invariants}
+
+### Idempotence
+
+A function is idempotent if it can be applied multiple time without changing the outcome. E.g., repeatedly pressing the "on" switch of an "on/off" pair: it's still on. See [Wikipedia](https://en.wikipedia.org/wiki/Idempotence).
 
 ### Race conditions
 
 __tl;dr__ "Race condition: an unfortunate order of execution causes undesirable behaviour."
 
+OpenAI:
 {describe race conditions in computer science}
-
-### Invariants
-
-A good way to reason about your code is to consider the invariants that must be true at any given point in time. If you are deleting an element from a linked list, you must control access to the list whilst you are updating the previous and next pointers.
-
-{describe invariants}
 
 ### Considerations
 
@@ -34,6 +38,7 @@ A good way to reason about your code is to consider the invariants that must be 
 
 ### Deadlocks and livelocks
 
+OpenAI:
 {Compare deadlocks and livelocks}
 
 ### Avoiding deadlocks
@@ -41,6 +46,7 @@ A good way to reason about your code is to consider the invariants that must be 
 Run your code on different numbers of CPUs. It's interesting how the bottlenecks move around depending on the available resources; and it's really easy to write software that doesn't run on one core.
 
 {How to avoid deadlocks}
+OpenAI:
 
 #### See also
 
@@ -56,6 +62,7 @@ Run your code on different numbers of CPUs. It's interesting how the bottlenecks
 
 ### Synchronising threads
 
+OpenAI:
 {Compare mutex and semaphore}
 
 - A mutex is a locking mechanism used to synchronize access to a resource
@@ -67,6 +74,7 @@ See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
 
 __tl;dr__ A thread is a branch of execution. A process can consist of multiple threads.
 
+OpenAI:
 {Compare threads and processes}
 
 ### Thread bests practice

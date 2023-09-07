@@ -16,3 +16,4 @@
 - CRC32: not secure
 - MD5: not efficient, not secure
 - SHA2: stable, uniform, not efficient, secure
+
