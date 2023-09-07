@@ -1,10 +1,21 @@
 ## C++ standards
 
-Features of note since C++11.
+As of 7 September 2023:
+> The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (looking forward to `ranges_to<>'). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
+
+> I've attempted to get into template a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported, and I really like how it finds UB at compile time. However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
+
+> Coroutines are quite high-profile but I haven't got into them yet.
+
+> Finally, the multidimensional array operator should be an interesting addition.
+
+> Things that are in the standard but aren't properly supported: modules haven't yet been implemented sufficiently in gcc or clang. `std::print` is really cool but you still need to install a separate library (`fmtlib`). 
+
+> Notable mentions from C++17 are structured bindings and execution policy.
 
 ### C++23
 
-From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
+See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
 
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
 - Deducing this -- simplify a lot of const ref overloads
@@ -26,7 +37,6 @@ From the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gre
 Not supported in gcc 13.2.
 
 - `std::print`
-- `flat_map` -- map implemented with contiguous storage (vector)
 - New container adapters: `std::flat_map` `std::flat_set`
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
