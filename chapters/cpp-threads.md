@@ -14,7 +14,7 @@ However, remember there is an overhead in creating a thread: if the operation yo
 
 #### `std::async`
 
-Think of it like pushing a calculation into the background. `std::async` executes a function asynchronously and returns a `std::future` that will eventually hold the result of that function call. Quite a nice way to reference the result of calculation executed in another thread.
+Think of it like pushing a calculation into the background. `std::async` executes a function asynchronously and returns a `std::future` that will eventually hold the result of that function call. Quite a nice way to reference the result of a calculation executed in another thread. Also, it manages the issue of creating too many threads -- they will just be executed sequentially -- and exceptions thrown in the asynchronous routine destroy the future and the exception propagates out into the calling `get()` and is rethrown.
 
 <!--
 Quite nice in the simple case, but less intuitive for multiple background operations, see [`std::async`](https://en.cppreference.com/w/cpp/thread/async).

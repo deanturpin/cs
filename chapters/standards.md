@@ -87,6 +87,7 @@ A lot of effort has gone into ranges and views C++23.
 - `std::clamp`
 - `[[maybe_unused]]`
 - `<string_view>`
+- `std::byte`
 
 Also see [cppreference](https://en.cppreference.com/w/cpp/17).
 

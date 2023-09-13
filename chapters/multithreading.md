@@ -17,7 +17,7 @@ OpenAI:
 
 ### Idempotence
 
-A function is idempotent if it can be applied multiple time without changing the outcome. E.g., repeatedly pressing the "on" switch of an "on/off" pair: it's still on. See [Wikipedia](https://en.wikipedia.org/wiki/Idempotence).
+A function is idempotent if it can be applied multiple times without changing the outcome. E.g., repeatedly pressing the "on" switch of an "on/off" pair: it's still on. See [Wikipedia](https://en.wikipedia.org/wiki/Idempotence).
 
 ### Race conditions
 
@@ -38,15 +38,21 @@ OpenAI:
 
 ### Deadlocks and livelocks
 
+See the [Dining philosophers problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem).
+
+A real world example: Ken and Barbie walk over to the barbecue. Ken grabs the last remaining sausage and attempts to acquire the hot sauce; meanwhile, Barbie has already secured the hot sauce and is waiting for the sausage to become available. A sausage cannot be enjoyed without hot sauce, so neither can proceed and remain stuck in a deadlock indefinitely.
+
+A livelock occurs when measures are taken to avoid a deadlock, but the measures themselves do not resolve the conflict. For example, Ken and Barbie both agree to put down their respective items and try again; however, they both pick up the same item agains and the deadlock continues.
+
 OpenAI:
 {Compare deadlocks and livelocks}
 
 ### Avoiding deadlocks
 
-Run your code on different numbers of CPUs. It's interesting how the bottlenecks move around depending on the available resources; and it's really easy to write software that doesn't run on one core.
+Run your code on different numbers of CPUs; it's interesting how the bottlenecks move around depending on the available resources.
 
-{How to avoid deadlocks}
 OpenAI:
+{How to avoid deadlocks}
 
 #### See also
 
@@ -68,7 +74,9 @@ OpenAI:
 - A mutex is a locking mechanism used to synchronize access to a resource
 - A semaphore is signalling mechanism: "I am done, you can carry on"
 
-See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/)
+See [Mutex vs Semaphore](https://www.geeksforgeeks.org/mutex-vs-semaphore/).
+
+This is getting into the weeds, but mutexes and the data they protect can happily be decalared consecutively in the code; so consider what this might mean when both mutex and data are in the same cache line.
 
 ### Threads versus processes
 
