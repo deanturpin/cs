@@ -9,7 +9,7 @@
 - Sequential memory can be very fast due to prefetching
 - Fewer evicted cache lines means more data in hot cache for the rest of the program
 - Mispredicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
-- A dirty cache not a problem for read-only data
+- A dirty cache is not a problem for read-only data
 
 ### Cache coherence
 
