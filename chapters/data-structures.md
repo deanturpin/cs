@@ -20,7 +20,8 @@ auto x = 0uz;
 
 int main() {
     struct fax {
-        // Default constructor and destructor
+
+        // Constructor and destructor
         fax() { std::cout << x << " ctor\n"; }
         ~fax() { std::cout << "\t" << x << " dtor\n"; }
 
@@ -48,7 +49,7 @@ int main() {
 
     for (size_t i = 0; i < 3; ++i) {
         y.push_back(fax{});
-    std::cout << "-- capacity " << y.capacity() << " --\n";
+        std::cout << "-- capacity " << y.capacity() << " --\n";
     }
 
     // fax f1 = fax{};
@@ -148,18 +149,18 @@ Project down, the top of the tree is a smallest element.
 ```bash
        1
    2       3
- 4   5   6   7  
+ 4   5   6   7
 8 9 a b c d e f
 ```
 
 ```bash
        1
-      / \   
-     /   \  
-    /     \ 
+      / \
+     /   \
+    /     \
    2       3
   / \     / \
- 4   5   6   7  
+ 4   5   6   7
 / \ / \ / \ / \
 8 9 a b c d e f
 ```
@@ -184,10 +185,10 @@ Like a singly linked list but we can iterate both ways. It stores a pointer to b
 
 {Markdown table of the C++ Standard Library containers and their complexities}
 
-However, the conventional CS wisdom for when to use a linked list over contiguous storage hasn't applied for years: you have to measure. E.g., if a container fits in the cache, a vector might outperform everything.
+However, the conventional CS wisdom for when to use a linked list over contiguous storage hasn't applied for years: you have to measure. E.g., if a container fits in the cache, a vector might outperform everything else.
 
-- [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/).
-- [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c).
-- Where does O(nlogn) comes from? [Stirling's approximation](https://en.wikipedia.org/wiki/Stirling%27s_approximation) is where.
+- [Time complexities for different data structures](https://www.geeksforgeeks.org/time-complexities-of-different-data-structures/)
+- [Choosing the right container](https://medium.com/@rodrigues.b.nelson/choosing-wisely-c-containers-and-big-oh-complexity-64f9bd1e7e4c)
+- Where does O(nlogn) comes from? [Stirling's approximation](https://en.wikipedia.org/wiki/Stirling%27s_approximation) is where
 - [Data structures and algorithms](https://github.com/sachuverma/DataStructures-Algorithms)
 
