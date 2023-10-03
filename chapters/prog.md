@@ -12,3 +12,4 @@ See [Linux Debuginfo Formats - DWARF, ELF, dwo, dwp - What are They All? - Greg 
 | `.text` | Code |
 
 {Describe the segments found in a binary executable}
+

@@ -30,3 +30,4 @@ It's very easy to optimise the bits your are familiar with but not obvious how m
 - [Moore's law hits the roof](https://www.agner.org/optimize/blog/read.php?i=417)
 - [Accelerated Massive Parallelism](https://en.wikipedia.org/wiki/C%2B%2B_AMP)
 - [Pluralsight - High-performance Computing in C++](https://app.pluralsight.com/library/courses/cpp-high-performance-computing/table-of-contents)
+
