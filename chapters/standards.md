@@ -36,7 +36,7 @@ See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Greg
 Not supported in gcc 13.2.
 
 - `std::print`
-- New container adapters: `std::flat_map` `std::flat_set`
+- New container adapters: `std::flat_map` and `std::flat_set` (contiguous binary search trees)
 - `import <iostream>;` -- modules
 - `ranges_to<>` -- convert a range to a vector (for instance)
 - `join/join_with` -- I've had no luck with these outside of a trivial example
