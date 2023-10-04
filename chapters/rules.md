@@ -4,7 +4,7 @@
 1. It would be nice if a single routine could fit into 1000 lines of code
 1. Ensure comments are ignored by prefixing "todo"
 1. Use consistent formatting; even better, don't bother and let clang-format do it
-1. Make everything constant, it’s _much_ easier to reason about code when the data are immutable
+1. Make things constant: it’s _much_ easier to reason about code when the data are immutable
 1. Unit testing is awesome and will almost certainly catch on
 
 ### Unit testing

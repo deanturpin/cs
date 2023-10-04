@@ -4,7 +4,7 @@ As of 7 September 2023:
 
 The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (looking forward to `ranges_to<>`). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
 
-I've attempted to deep dive into templates a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported, and I really like how it finds UB at compile time. However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
+I've attempted to deep dive into templates a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported; it gives you the readability of "normal" code with the potential performance benefits of compile-time. And it also finds UB! However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
 
 Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator should be an interesting addition.
 
