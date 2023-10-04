@@ -1,17 +1,16 @@
 ## C++ standards
 
 As of 7 September 2023:
-> The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (looking forward to `ranges_to<>'). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
 
-> I've attempted to get into template a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported, and I really like how it finds UB at compile time. However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
+The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (looking forward to `ranges_to<>`). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
 
-> Coroutines are quite high-profile but I haven't got into them yet.
+I've attempted to deep dive into templates a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported, and I really like how it finds UB at compile time. However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
 
-> Finally, the multidimensional array operator should be an interesting addition.
+Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator should be an interesting addition.
 
-> Things that are in the standard but aren't properly supported: modules haven't yet been implemented sufficiently in gcc or clang. `std::print` is really cool but you still need to install a separate library (`fmtlib`). 
+Things that are in the standard but aren't properly supported: modules haven't yet been implemented sufficiently in gcc or clang. `std::print` is really cool but you still need to install a separate library (`fmtlib`). 
 
-> Notable mentions from C++17 are structured bindings and execution policy.
+Notable mentions from C++17 are structured bindings and execution policy.
 
 ### C++23
 
