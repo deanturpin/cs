@@ -61,6 +61,7 @@ Design to get the most value out of every single cacheline that is read. Split a
 
 ### Further reading
 
+- [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
 - [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs)
