@@ -30,6 +30,7 @@ See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Greg
 - `std::ranges::fold_left` (gcc 13.1)
 - `std::views::slide`
 - `std::views::enumerate` (gcc 13.2) -- easily enumerate your range-based for loops, you get a pair of index and the element
+- `[[assume(true)]]` -- help introduce UB into your code with assumptions
 
 #### Not implemented yet
 
