@@ -1,6 +1,15 @@
 ## Caches
 
+A cache is a small amount of unusually fast memory.
+
+A modern multi-core machine will have a multi-level cache hierarchy, where the faster and smaller caches belong to individual processors. When one processor modifies a value in its cache, other processors cannot use the old value any more; and that memory location will be invalidated in all of the caches. Furthermore, since caches operate on the granularity of cache lines and not individual bytes, the entire cache line will be invalidated in all caches.
+
+A multiprocessor is cache consistent if all writes to the same memory location are performed in some sequential order".
+
+OpenAI:
+_
 {Describe processor caches}
+_
 
 - __Assume any pointer indirection is a cache miss__
 - Smaller working data set is better
@@ -8,7 +17,7 @@
 - Doing more work can be faster than doing less
 - Sequential memory can be very fast due to prefetching
 - Fewer evicted cache lines means more data in hot cache for the rest of the program
-- Mispredicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
+- Mis-predicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
 - A dirty cache is not a problem for read-only data
 
 ### Cache coherence
@@ -59,16 +68,22 @@ Design to get the most value out of every single cacheline that is read. Split a
 
 {Describe cache locality}
 
+### Further watching
+
+- [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs)
+- [MIT pipelines](https://www.youtube.com/watch?v=lZ_7FeLgkSE&list=WL&index=140)
+- [Trading at the speed of light](https://www.youtube.com/watch?v=8uAW5FQtcvE)
+- [CPU Caches and Why You Care (1/2)](https://www.youtube.com/watch?v=WDIkqP4JbkE)
+- [CPU Caches and Why You Care (2/2)](https://www.youtube.com/watch?v=WDIkqP4JbkE)
+
 ### Further reading
 
 - [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
-- [What do you mean by "cache friendly"? -- Björn Fahller (code::dive 2019)](https://www.youtube.com/watch?v=Fzbotzi1gYs)
 - [The Effect of Speculative Execution on Cache Performance](http://tnm.engin.umich.edu/wp-content/uploads/sites/353/2017/12/1994.04.The-Effect-Of-Speculative-Execution-On-Cache-Performance_Int_Parallel_Processing_Comp_Arch.pdf)
 - [Crunching bytes](http://msinilo.pl/blog2/post/p425/)
 - [Be nice to your cache](http://msinilo.pl/blog2/post/p614/)
-- [MIT pipelines](https://www.youtube.com/watch?v=lZ_7FeLgkSE&list=WL&index=140)
 - [Pipeline stall](https://en.wikipedia.org/wiki/Pipeline_stall)
 - [Predication]( https://en.wikipedia.org/wiki/Predication_(computer\_architecture))
 - [Vector processor](https://en.wikipedia.org/wiki/Vector_processor)
@@ -77,5 +92,4 @@ Design to get the most value out of every single cacheline that is read. Split a
 - [Gallery of processor cache effects by Igor Ostrovsky](http://igoro.com/archive/gallery-of-processor-cache-effects/)
 - [CPU cache flushing fallacy](https://mechanical-sympathy.blogspot.com/2013/02/cpu-cache-flushing-fallacy.html)
 - [Cache miss penalty on branching](https://stackoverflow.com/questions/22584961/cache-miss-penalty-on-branching)
-- [Trading at the speed of light](https://www.youtube.com/watch?v=8uAW5FQtcvE)
 
