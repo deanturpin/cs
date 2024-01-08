@@ -5,7 +5,9 @@ author: Dean Turpin
 ---
 
 ## Forward
+
 ### An ode to C++
+
 Let's start with a haiku written by a computer.
 
 ```
