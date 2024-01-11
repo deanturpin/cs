@@ -1,14 +1,12 @@
 ## C++ standards
 
-As of 7 September 2023:
-
-The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (looking forward to `ranges_to<>`). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
+The big things for me are ranges and views, so effortlessly express and manipulate ranges of data with zero iterators; they read naturally and are also lazy-evaluated (and gcc 14 brings `ranges::to<>` to the party). Concepts I've used a little, but mostly to narrow the allowed types of an auto parameter: e.g., `std::floating_point auto`.
 
 I've attempted to deep dive into templates a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported; it gives you the readability of "normal" code with the potential performance benefits of compile-time. And it also finds UB! However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
 
-Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator should be an interesting addition.
+Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator seemed like a game changer but I've only used it once!
 
-Things that are in the standard but aren't properly supported: modules haven't yet been implemented sufficiently in gcc or clang. `std::print` is really cool but you still need to install a separate library (`fmtlib`). 
+You'll have to reach into gcc 14 but `std::print` is very welcome; as are modules (which might be available in 13.2 with `-fmodules-fs` flag).
 
 Notable mentions from C++17 are structured bindings and execution policy.
 
@@ -19,25 +17,19 @@ See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Greg
 You've gotta track gcc head to avoid disappointment.
 
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
-- Deducing this -- simplify a lot of const ref overloads
-- `consteval` -- immediate functions: only execute at compile time
 - `uz` literals
-- Unicode assigned name
-- A standard coroutine generator defined in `<generator>`
 - `.contains` for strings and containers
-- `<stack_trace>`
-- `std::expected`
-- `std::byteswap`
 - Extended `constexpr` for `std::optional` and `std::variant`
-- `std::ranges::fold_left` -- gcc 13.1
-- `std::views::slide`
-- `std::views::enumerate` --  gcc 13.2, easily enumerate your range-based for loops, you get a pair of index and the element
 - `[[assume(true)]]` -- introduce UB into your code with assumptions
 - `std::print` and `std::println` -- gcc 14
 - New container adapters: `std::flat_map` and `std::flat_set` (contiguous binary search trees) -- not in gcc 14
 - `import <iostream>;` -- modules, gcc 13 with flag `-fmodules-ts`
-- `ranges_to<>` -- gcc14, convert a range to a vector (for instance)
-- `join/join_with` -- I've had no luck with these outside of a trivial example
+- Deducing this -- simplify a lot of const ref overloads
+- `consteval` -- immediate functions: only execute at compile time
+- A standard coroutine generator defined in `<generator>`
+- `<stack_trace>`
+- `std::expected`
+- `std::byteswap`
 
 ### Ranges and views (part two)
 
@@ -47,10 +39,11 @@ A lot of effort has gone into ranges and views in C++23.
 
 - `starts_with`
 - `shift_left`
-- `ranges::to` -- gcc 14
+- `ranges::to<>` -- gcc14, convert a range to a vector (for instance)
 - `find_if`
 - `contains`
 - `contains_subrange`
+- `std::ranges::fold_left` -- gcc 13.1
 
 #### std::views
 
@@ -61,8 +54,11 @@ A lot of effort has gone into ranges and views in C++23.
 - `slide`
 - `chunk_by`
 - `stride` -- take every nth element
+- `join/join_with` -- I've had no luck with these outside of a trivial example
 - `repeat`
 - `iota` -- infinite views may be more performant as no boundary check
+- `slide` -- love these
+- `enumerate` --  gcc 13.2, easily enumerate your range-based for loops, you get a pair of index and the element
 
 ### C++20
 
