@@ -16,6 +16,8 @@ Notable mentions from C++17 are structured bindings and execution policy.
 
 See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
 
+You've gotta track gcc head to avoid disappointment.
+
 - Multidimensional array operator: `data[x, y, z]` and `std::mdspan`
 - Deducing this -- simplify a lot of const ref overloads
 - `consteval` -- immediate functions: only execute at compile time
@@ -27,30 +29,25 @@ See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Greg
 - `std::expected`
 - `std::byteswap`
 - Extended `constexpr` for `std::optional` and `std::variant`
-- `std::ranges::fold_left` (gcc 13.1)
+- `std::ranges::fold_left` -- gcc 13.1
 - `std::views::slide`
-- `std::views::enumerate` (gcc 13.2) -- easily enumerate your range-based for loops, you get a pair of index and the element
-- `[[assume(true)]]` -- help introduce UB into your code with assumptions
-
-#### Not implemented yet
-
-Not supported in gcc 13.2.
-
-- `std::print`
-- New container adapters: `std::flat_map` and `std::flat_set` (contiguous binary search trees)
-- `import <iostream>;` -- modules
-- `ranges_to<>` -- convert a range to a vector (for instance)
+- `std::views::enumerate` --  gcc 13.2, easily enumerate your range-based for loops, you get a pair of index and the element
+- `[[assume(true)]]` -- introduce UB into your code with assumptions
+- `std::print` and `std::println` -- gcc 14
+- New container adapters: `std::flat_map` and `std::flat_set` (contiguous binary search trees) -- not in gcc 14
+- `import <iostream>;` -- modules, gcc 13 with flag `-fmodules-ts`
+- `ranges_to<>` -- gcc14, convert a range to a vector (for instance)
 - `join/join_with` -- I've had no luck with these outside of a trivial example
 
 ### Ranges and views (part two)
 
-A lot of effort has gone into ranges and views C++23.
+A lot of effort has gone into ranges and views in C++23.
 
 #### std::ranges
 
 - `starts_with`
 - `shift_left`
-- `ranges::to` -- not supported in gcc 13.2
+- `ranges::to` -- gcc 14
 - `find_if`
 - `contains`
 - `contains_subrange`
@@ -74,7 +71,7 @@ A lot of effort has gone into ranges and views C++23.
 - `.starts_with` for strings
 - `std::jthread` -- thread you don't have to explicitly join (it's the same as `std::thread` but joins in the destructor), also has a built-in stop token
 - coroutines
-- modules -- still not available in g++ 13.1
+- modules -- in the standard but slow support
 - concepts -- templates becoming easier each time
 - `std::barrier` for thread synchronisation (like `std::latch` but reusable)
 
