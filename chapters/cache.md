@@ -80,7 +80,7 @@ Design to get the most value out of every single cacheline that is read. Split a
 
 - [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
-- [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf).
+- [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf)
 - [The Effect of Speculative Execution on Cache Performance](http://tnm.engin.umich.edu/wp-content/uploads/sites/353/2017/12/1994.04.The-Effect-Of-Speculative-Execution-On-Cache-Performance_Int_Parallel_Processing_Comp_Arch.pdf)
 - [Crunching bytes](http://msinilo.pl/blog2/post/p425/)
 - [Be nice to your cache](http://msinilo.pl/blog2/post/p614/)
