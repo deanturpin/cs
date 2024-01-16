@@ -11,11 +11,11 @@
 
 A test is _not_ a unit test if it:
 
-- talks to a database
-- communicates across the network
-- touches the file system
-- can't run at the same time as any of your other unit tests
-- does special things to your environment (such as editing config files) to run it
+- Talks to a database
+- Communicates across the network
+- Touches the file system
+- Can't run at the same time as any of your other unit tests
+- Does special things to your environment (such as editing config files) to run it
 
 See the [complete article](https://www.artima.com/weblogs/viewpost.jsp?thread=126923).
 
