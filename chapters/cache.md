@@ -218,6 +218,16 @@ for (int i = 0; i < num_mailboxes; ++i)
 
 See [wiki](https://en.wikipedia.org/wiki/Memory_barrier) and [cppreference](https://en.cppreference.com/w/cpp/atomic/atomic_thread_fence).
 
+### What pushes something out of the cache?
+
+There are several factors that can push something out of the cache:
+
+1. Cache size limitations: Caches have a limited capacity, and if the cache becomes full, the least recently used (LRU) items are typically pushed out to make space for new entries.
+1. Cache eviction policies: Various cache eviction policies determine what gets pushed out when the cache is full. LRU (Least Recently Used) is one of the commonly used policies that evicts the oldest item that has not been accessed recently.
+1. Time-based expiration: Some caches may have a time-based expiration mechanism. If an item remains unused for a certain period of time, it can be automatically removed from the cache to make room for other data.
+1. Size-based eviction: In some cases, if the cache is designed to store items of a fixed size, new entries may replace older items when they exceed the cache's size limit.
+1. Manual cache invalidation: Cache invalidation can be triggered manually by a programmer or system administrator. This is often done to ensure that the cache is up-to-date with the latest data, or to remove specific items from the cache.
+
 ### Further reading
 
 - [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
