@@ -14,15 +14,50 @@ _
 - __Assume any pointer indirection is a cache miss__
 - Smaller working data set is better
 - Use as much of a cache entry as you can: don't read a whole cache line to check one bit
-- Doing more work can be faster than doing less
+- Doing more work can be faster than doing less: sometimes more is more
+- Predictable code
+- Branchless code
 - Sequential memory can be very fast due to prefetching
 - Fewer evicted cache lines means more data in hot cache for the rest of the program
 - Mis-predicted branches can evict cache entries (see [speculative execution](https://en.wikipedia.org/wiki/Speculative_execution))
 - A dirty cache is not a problem for read-only data
 
+### Cache consistency
+
+> A multiprocessor is cache consistent if all writes to the same memory location are performed in some sequential order.
+
 ### Cache coherence
 
+OpenAI:
+_
 {Describe cache coherence}
+_
+
+#### MESI cache coherence protocol
+
+Each cache line has state, tag, data.
+
+- Modified - write back the data before anybody else is allowed to read main memory
+- Exclusive - mark if nobody is sharing, can change with impunity
+- Shared
+- Invalid - unused
+
+#### Snooping
+
+See [bus snooping](https://en.wikipedia.org/wiki/Bus_snooping).
+
+- Write-invalidate (common)
+- Write-update (causes greater bus activity)
+
+#### Directory based coherence
+
+Used for large CPUs.
+
+See [wiki](https://en.wikipedia.org/wiki Directory-based_cache_coherence).
+
+#### Write-back versus write-through
+
+All Intel-compatible CPUs during the last one/two decades used a write-back strategy for caches (which presumes fetching a cache line first to allow partial writes). Of course that's the theory, reality is slightly more complex than that.
 
 ### Cache misses
 
