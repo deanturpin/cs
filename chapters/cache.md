@@ -67,11 +67,14 @@ There are three kinds of cache misses:
 1. Data read miss
 1. Data write miss
 
+OpenAI:
+_
 {Describe cache misses}
+_
 
 ### Data cache
 
-- Straight line code (no branches)
+- Straight line code: no branches
 - Linear array traversal
 
 ### Instruction cache
@@ -90,6 +93,30 @@ The way virtual functions work may cause issues with caching.
 1. Then code of function is called: potential instruction cache miss
 
 But we may be able to use [CRTP](https://en.wikipedia.org/wiki/Curiously_recurring_template_pattern) to avoid the first two.
+
+#### CRTP
+
+> The curiously recurring template pattern (CRTP) is an idiom in C++ in which a class X derives from a class template instantiation using X itself as template argument. More generally it is known as F-bound polymorphism, and it is a form of [static polymorphism](https://en.wikipedia.org/wiki/Static_dispatch).
+
+```cpp
+// Base class template using CRTP
+template<typename Derived>
+class Base {
+public:
+    void foo() {
+        static_cast<Derived*>(this)->fooImpl();
+    }
+};
+
+// Derived class using CRTP
+class Derived : public Base<Derived> {
+public:
+    void fooImpl() {
+        // Implementation of foo specific to Derived
+        std::cout << "Hello from Derived!" << std::endl;
+    }
+};
+```
 
 ### Cache oblivious algorithm design
 

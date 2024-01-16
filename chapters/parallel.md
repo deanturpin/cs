@@ -9,7 +9,7 @@ Typically parallelism makes you think "threads within a process" but it's worth 
 - Data (DLP/SIMD)
 - Task parallelism (TLP/MIMD)
 
-### The iron law of performance!
+### The iron law of performance
 
 See [wikipedia](https://en.wikipedia.org/wiki/Iron_law_of_processor_performance).
 
@@ -21,7 +21,7 @@ time/program = instructions/program * clockCycles/instruction * time/clockCycles
 
 {Describe Amdahl's law}
 
-It's very easy to optimise the bits your are familiar with but not obvious how much your efforts will benefit the overall process: spend your time on the bottlenecks.
+It's very tempting to optimise the parts your are familiar with, but it's not obvious how much your efforts will benefit the overall process. _Spend your time on the bottlenecks._
 
 - [YouTube/MIT - parallel processing](https://www.youtube.com/watch?v=aZqPLM0wrlY).
 - [SSE and AVX](https://www.codingame.com/playgrounds/283/sse-avx-vectorization/what-is-sse-and-avx)
