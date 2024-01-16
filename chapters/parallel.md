@@ -24,8 +24,6 @@ time/program = instructions/program * clockCycles/instruction * time/clockCycles
 It's very easy to optimise the bits your are familiar with but not obvious how much your efforts will benefit the overall process: spend your time on the bottlenecks.
 
 - [YouTube/MIT - parallel processing](https://www.youtube.com/watch?v=aZqPLM0wrlY).
-- [Out-of-order execution - OoO](https://en.wikipedia.org/wiki/Out-of-order_execution) of multiple instructions simultaneously
-- Branch prediction versus branch target prediction
 - [SSE and AVX](https://www.codingame.com/playgrounds/283/sse-avx-vectorization/what-is-sse-and-avx)
 - [Moore's law hits the roof](https://www.agner.org/optimize/blog/read.php?i=417)
 - [Accelerated Massive Parallelism](https://en.wikipedia.org/wiki/C%2B%2B_AMP)

@@ -1,4 +1,4 @@
-# Virtual memory
+## Virtual memory
 
 - Expanded memory capacity
 - Memory isolation

@@ -76,6 +76,21 @@ Design to get the most value out of every single cacheline that is read. Split a
 - [CPU Caches and Why You Care (1/2)](https://www.youtube.com/watch?v=WDIkqP4JbkE)
 - [CPU Caches and Why You Care (2/2)](https://www.youtube.com/watch?v=WDIkqP4JbkE)
 
+### TLB: Translation lookaside buffer
+
+> The Translation Lookaside Buffer (TLB) is a hardware cache that is used in computer systems to improve the efficiency of virtual memory address translation. It is a small, high-speed cache that stores recently used virtual-to-physical address translations.
+
+> When a program references a memory location, the virtual memory address needs to be translated into a physical memory address by the operating system. This translation process involves looking up a page table or a similar data structure. Since this translation operation is performed frequently, it can introduce overhead and impact system performance.
+
+> The TLB acts as a cache for these translations, reducing the need for repeated lookups in the page table. It stores a subset of the most recently used translations, making it faster to access and retrieve the corresponding physical memory address.
+
+> TLBs can be shared between multiple cores or processors, or each core may have its own dedicated TLB.
+
+OpenAI:
+_
+{Describe translation lookaside buffer}
+_
+
 ### Further reading
 
 - [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
