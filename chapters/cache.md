@@ -118,13 +118,49 @@ public:
 };
 ```
 
+### Cache related issues
+
+- Memory banks
+- Associativity
+- Inclusive versus exclusive content
+- Dirty cache not a problem for read-only
+- Hyper-threading
+- [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing)... cache ping pong
+
+### Cache performance evaluate
+
+- Why it's critical
+- Why it's hard
+- Tools?
+
+### Cache associativity
+
+- Direct mapped cache
+- N-way set associative cache
+- Fully associative cache
+
 ### Cache oblivious algorithm design
 
 Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm) works by a recursive divide and conquer algorithm, where the problem is divided into smaller and smaller sub-problems. Eventually, one reaches a sub-problem size that fits into cache, regardless of the cache size.
 
+- [Cache oblivious algorithm](https://en.wikipedia.org/wiki/Cache-oblivious_algorithm)
+- [Loop nest optimisation](https://en.wikipedia.org/wiki/Loop_nest_optimization)
+
+### Profiling
+
+- PGO: profile guided optimisation
+- WPO: whole program optimisation
+- OProfile
+
 ### Data-oriented design
 
 Design to get the most value out of every single cacheline that is read. Split apart the functions and data.
+
+## CPI_stall contributors
+
+- Data hazards
+- Control hazards: branches, exceptions
+- Memory latency: cache misses
 
 ### Cache locality
 
@@ -153,14 +189,46 @@ _
 {Describe translation lookaside buffer}
 _
 
+### Memory fences
+
+> A memory fence (or barrier) is a programming language construct used to enforce an ordering constraint on memory operations issued by a thread of execution on a CPU. This typically means that operations issued prior to the fence are guaranteed to be performed before operations issued after the fence.
+
+```cpp
+const int num_mailboxes = 32;
+std::atomic<int> mailbox_receiver[num_mailboxes];
+std::string mailbox_data[num_mailboxes];
+ 
+// The writer threads update non-atomic shared data 
+// and then update mailbox_receiver[i] as follows:
+mailbox_data[i] = ...;
+std::atomic_store_explicit(&mailbox_receiver[i], receiver_id, std::memory_order_release);
+ 
+// Reader thread needs to check all mailbox[i], but only needs to sync with one.
+for (int i = 0; i < num_mailboxes; ++i)
+    if (std::atomic_load_explicit(&mailbox_receiver[i],
+        std::memory_order_relaxed) == my_id)
+    {
+        // synchronize with just one writer
+        std::atomic_thread_fence(std::memory_order_acquire);
+        // guaranteed to observe everything done in the writer thread
+        // before the atomic_store_explicit()
+        do_work(mailbox_data[i]);
+    }
+```
+
+See [wiki](https://en.wikipedia.org/wiki/Memory_barrier) and [cppreference](https://en.cppreference.com/w/cpp/atomic/atomic_thread_fence).
+
 ### Further reading
 
 - [NUMA](https://en.wikipedia.org/wiki/Non-uniform_memory_access)
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing) -- cache ping pong
 - [What Every Programmer Should Know About Memory](https://akkadia.org/drepper/cpumemory.pdf)
 - [The Effect of Speculative Execution on Cache Performance](http://tnm.engin.umich.edu/wp-content/uploads/sites/353/2017/12/1994.04.The-Effect-Of-Speculative-Execution-On-Cache-Performance_Int_Parallel_Processing_Comp_Arch.pdf)
+- <https://github.com/rollbear/cache-friendly-samples/blob/master/bheap_aux.cpp>
 - [Crunching bytes](http://msinilo.pl/blog2/post/p425/)
 - [Be nice to your cache](http://msinilo.pl/blog2/post/p614/)
+- [Speculative execution](https://en.wikipedia.org/wiki/Speculative_execution)
+- [MIT pipelines](https://www.youtube.com/watch?v=lZ_7FeLgkSE&list=WL&index=140)
 - [Pipeline stall](https://en.wikipedia.org/wiki/Pipeline_stall)
 - [Predication]( https://en.wikipedia.org/wiki/Predication_(computer\_architecture))
 - [Vector processor](https://en.wikipedia.org/wiki/Vector_processor)
@@ -169,4 +237,5 @@ _
 - [Gallery of processor cache effects by Igor Ostrovsky](http://igoro.com/archive/gallery-of-processor-cache-effects/)
 - [CPU cache flushing fallacy](https://mechanical-sympathy.blogspot.com/2013/02/cpu-cache-flushing-fallacy.html)
 - [Cache miss penalty on branching](https://stackoverflow.com/questions/22584961/cache-miss-penalty-on-branching)
-
+- Optimising for instruction caches -- Amir Kleen
+- Memory is not free (more on Vista performance) -- Sergey Solynik
