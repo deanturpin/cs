@@ -10,6 +10,10 @@ You'll have to reach into gcc 14 but `std::print` is very welcome; as are module
 
 Notable mentions from C++17 are structured bindings and execution policy.
 
+### C++26
+
+- `constexpr` cmath
+
 ### C++23
 
 See the [presentation](https://www.youtube.com/watch?v=b0NkuoUkv0M) by Marc Gregoire (CppCon 2022).
