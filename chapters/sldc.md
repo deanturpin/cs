@@ -84,6 +84,8 @@ it has begun.
 
 ### Agile
 
+> Stop doing the things that nobody wants
+
 - TDD - Test driven design
 - BDD - behavioural driven design
 - CI - continuous integration
@@ -104,7 +106,7 @@ behaviour moved, or the test is no longer relevant.
 ### Resources
 
 - [Introducing BDD](https://dannorth.net/introducing-bdd/)
-- [https://lizkeogh.com/2009/11/06/translating-tdd-to-bdd/](Translating TDD to BDD)
+- [Translating TDD to BDD](https://lizkeogh.com/2009/11/06/translating-tdd-to-bdd/)
 
 ### TDD
 
