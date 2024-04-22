@@ -10,6 +10,4 @@
 - Multi-tasking capabilities
 
 OpenAI:
-_
 {Describe the benefits of virtual memory}
-_

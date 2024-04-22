@@ -7,9 +7,7 @@ A modern multi-core machine will have a multi-level cache hierarchy, where the f
 A multiprocessor is cache consistent if all writes to the same memory location are performed in some sequential order".
 
 OpenAI:
-_
 {Describe processor caches}
-_
 
 - __Assume any pointer indirection is a cache miss__
 - Smaller working data set is better
@@ -29,9 +27,7 @@ _
 ### Cache coherence
 
 OpenAI:
-_
 {Describe cache coherence}
-_
 
 #### MESI cache coherence protocol
 
@@ -68,9 +64,7 @@ There are three kinds of cache misses:
 1. Data write miss
 
 OpenAI:
-_
 {Describe cache misses}
-_
 
 ### Data cache
 
