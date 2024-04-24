@@ -84,7 +84,7 @@ See the program output (below), note how the capacity is growing exponentially (
     9 dtor
 ```
 
-For each push we call the default constructor to create a temporary object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ the existing elements into the new container. Not an issue for this simple case, but if the class is expensive to copy there could be trouble ahead. Additionally, if there's a bug in the copy constructor, we may be corrupting existing _valid_ data simply by copying it around.
+For each push we call the default constructor to create a temporary object and then call the copy constructor to populate the new element with its data... so far so good. But crucially, when the vector is resized we must also copy _all_ of the existing elements into the new container. Not an issue for this simple case, but if the class is expensive to copy there could be trouble ahead; also, if there's a bug in the copy constructor, we may be corrupting existing _valid_ data simply by copying it around.
 
 ### Binary search trees
 
