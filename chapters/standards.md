@@ -13,6 +13,7 @@ Notable mentions from C++17 are structured bindings and execution policy.
 ### C++26
 
 - `constexpr` cmath
+- Placeholder variables: "_"
 
 ### C++23
 
