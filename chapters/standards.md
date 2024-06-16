@@ -4,9 +4,9 @@ The big things for me are ranges and views, so effortlessly express and manipula
 
 I've attempted to deep dive into templates a few times and it's really quite an unpleasant language! However, whilst not a recent addition, `constexpr` is becoming increasingly supported; it gives you the readability of "normal" code with the potential performance benefits of compile-time. And it also finds UB! However, you quickly hit the issue where something isn't `constexpr` so you have to either implement it yourself or not bother.
 
-Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator seemed like a game changer but I've only used it once!
+Coroutines are quite high-profile but I haven't got into them yet. Finally, the multidimensional array operator seemed like a game changer but I've only used it once.
 
-You'll have to reach into gcc 14 but `std::print` is very welcome; as are modules (which might be available in 13.2 with `-fmodules-fs` flag).
+You'll have to reach into gcc 14 but `std::print` is very welcome; as are modules (which might actually be available in 13.2 with `-fmodules-fs` flag) but poorly supported and not quite what I'd like yet.
 
 Notable mentions from C++17 are structured bindings and execution policy.
 
@@ -86,6 +86,7 @@ A lot of effort has gone into ranges and views in C++23.
 - `[[maybe_unused]]`
 - `<string_view>`
 - `std::byte`
+- Class Template Argument Deduction (CTAD) enables class template deduction from the constructor call
 
 Also see [cppreference](https://en.cppreference.com/w/cpp/17).
 

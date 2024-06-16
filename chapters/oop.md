@@ -11,6 +11,10 @@ function from an instance of a derived class.
 - Decoupling: removing dependencies on external computations/data.
 - Low coupling, high cohesion
 
+### Differences between a class and a struct
+
+In C++, the only difference between a `class` and a `struct` is the default access level. In a `class`, members are private by default, while in a `struct`, members are public by default. Also, the default inheritance access level is different: `class` uses private inheritance by default, while `struct` uses public inheritance by default.
+
 ### Polymorphism
 
 {Describe the types of polymorphism}
@@ -37,3 +41,6 @@ A virtual class has a size of 8 on a 64-bit machine because there’s a hidden p
 
 {Describe RAII}
 
+### Overloading
+
+{Describe overload resolution strategies}
