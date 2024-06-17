@@ -47,9 +47,7 @@ See [bus snooping](https://en.wikipedia.org/wiki/Bus_snooping).
 
 #### Directory based coherence
 
-Used for large CPUs.
-
-See [wiki](https://en.wikipedia.org/wiki Directory-based_cache_coherence).
+Used for large CPUs. See [wiki](https://en.wikipedia.org/wiki Directory-based_cache_coherence).
 
 #### Write-back versus write-through
 
@@ -120,12 +118,7 @@ public:
 - Dirty cache not a problem for read-only
 - Hyper-threading
 - [False cache line sharing](https://en.wikipedia.org/wiki/False_sharing)... cache ping pong
-
-### Cache performance evaluate
-
-- Why it's critical
-- Why it's hard
-- Tools?
+- What tools are available for understanding cache use?
 
 ### Cache associativity
 
@@ -150,7 +143,7 @@ Typically a [cache-oblivious algorithm](https://en.wikipedia.org/wiki/Cache-obli
 
 Design to get the most value out of every single cacheline that is read. Split apart the functions and data.
 
-## CPI_stall contributors
+## Pipeline stall contributors
 
 - Data hazards
 - Control hazards: branches, exceptions
@@ -179,9 +172,8 @@ Design to get the most value out of every single cacheline that is read. Split a
 > TLBs can be shared between multiple cores or processors, or each core may have its own dedicated TLB.
 
 OpenAI:
-_
+
 {Describe translation lookaside buffer}
-_
 
 ### Memory fences
 
@@ -243,3 +235,4 @@ There are several factors that can push something out of the cache:
 - [Cache miss penalty on branching](https://stackoverflow.com/questions/22584961/cache-miss-penalty-on-branching)
 - Optimising for instruction caches -- Amir Kleen
 - Memory is not free (more on Vista performance) -- Sergey Solynik
+

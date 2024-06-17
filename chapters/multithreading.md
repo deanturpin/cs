@@ -6,7 +6,7 @@ Why use multithreading? For performance and/or separation of concerns.
 
 ### Reentrancy
 
-A routine can be described as reentrant if it can be interrupted without an not leave the operation partially complete: the invariants remain true.
+A routine can be described as reentrant if it can be interrupted and not leave the operation partially complete: __the invariants remain true__.
 
 ### Invariants
 

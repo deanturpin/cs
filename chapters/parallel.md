@@ -23,7 +23,7 @@ time/program = instructions/program * clockCycles/instruction * time/clockCycles
 
 It's very tempting to optimise the parts your are familiar with, but it's not obvious how much your efforts will benefit the overall process. _Spend your time on the bottlenecks._
 
-- [YouTube/MIT - parallel processing](https://www.youtube.com/watch?v=aZqPLM0wrlY).
+- [YouTube/MIT - parallel processing](https://www.youtube.com/watch?v=aZqPLM0wrlY)
 - [SSE and AVX](https://www.codingame.com/playgrounds/283/sse-avx-vectorization/what-is-sse-and-avx)
 - [Moore's law hits the roof](https://www.agner.org/optimize/blog/read.php?i=417)
 - [Accelerated Massive Parallelism](https://en.wikipedia.org/wiki/C%2B%2B_AMP)

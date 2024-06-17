@@ -33,9 +33,7 @@ In derived classes, you should mark overridden methods as `override` to express 
 
 ### Virtual tables
 
-A non-virtual class has a size of 1 because in C++ classes can’t have zero size (objects declared consecutively can't have the same address.)
-
-A virtual class has a size of 8 on a 64-bit machine because there’s a hidden pointer inside it pointing to a vtable. vtables are static translation tables, created for each virtual-class.
+A non-virtual class has a size of 1 because in C++ classes can’t have zero size (objects declared consecutively can't have the same address). A virtual class has a size of 8 on a 64-bit machine because there’s a hidden pointer inside it pointing to a vtable. vtables are static translation tables, created for each virtual-class.
 
 ### RAII
 
