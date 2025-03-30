@@ -1,6 +1,6 @@
 ---
 title: Teach yourself C++ in 45 years
-subtitle: A Computer Science survival guide for C++/Linux developers
+subtitle: A survival guide for C++/Linux developers.
 author: Dean Turpin
 ---
 
